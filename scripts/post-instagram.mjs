@@ -1,8 +1,9 @@
 // Posts each given guide's carousel (rendered by make-carousels.mjs, live on the site under /ig/<slug>/)
 // to Instagram through the Instagram API with Instagram Login. Needs IG_TOKEN (a long-lived token for the
 // account). Skips quietly when IG_TOKEN is unset, so the release job works before the account exists.
-// Two token types work: an Instagram Login token (graph.instagram.com, 60 days, renewed weekly), or, when
-// IG_USER_ID is also set, a Meta business system-user token (graph.facebook.com, set to never expire).
+// Two token types work. A token starting "IG" is an Instagram Login token (graph.instagram.com, 60 days,
+// renewed weekly). Any other token is a Meta system-user token (graph.facebook.com, never expires) and
+// needs IG_USER_ID, the account's Instagram id. IG_USER_ID is optional for Instagram Login tokens.
 // A guide whose path already appears in a recent caption is not posted again, so reruns are safe.
 // Run: IG_TOKEN=... node scripts/post-instagram.mjs --slugs a,b [--site https://garagerecoverylab.com] [--dry-run]
 //      IG_TOKEN=... node scripts/post-instagram.mjs --refresh   (prints a renewed 60-day token)
@@ -14,11 +15,13 @@ const SITE = (opt('--site') ?? 'https://garagerecoverylab.com').replace(/\/$/, '
 const DRY = args.includes('--dry-run');
 const TOKEN = process.env.IG_TOKEN;
 const IG_USER_ID = process.env.IG_USER_ID;
-const API = IG_USER_ID ? 'https://graph.facebook.com/v24.0' : 'https://graph.instagram.com/v24.0';
+const IG_LOGIN = TOKEN?.startsWith('IG');
+const API = IG_LOGIN ? 'https://graph.instagram.com/v24.0' : 'https://graph.facebook.com/v24.0';
 const ME = IG_USER_ID ? `/${IG_USER_ID}` : '/me';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 if (!TOKEN) { console.log('IG_TOKEN not set; skipping Instagram.'); process.exit(0); }
+if (!IG_LOGIN && !IG_USER_ID) { console.error('IG_USER_ID is required with a system-user token.'); process.exit(1); }
 
 async function call(method, path, params = {}) {
   const url = new URL(API + path);
@@ -32,7 +35,7 @@ async function call(method, path, params = {}) {
 }
 
 if (args.includes('--refresh')) {
-  if (IG_USER_ID) { console.log('System-user token: no renewal needed.'); process.exit(0); }
+  if (!IG_LOGIN) { console.log('System-user token: no renewal needed.'); process.exit(0); }
   // Long-lived tokens last 60 days and can be renewed once they are at least 24 hours old.
   const r = await fetch(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${TOKEN}`);
   const j = await r.json();
