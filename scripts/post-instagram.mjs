@@ -46,6 +46,13 @@ if (args.includes('--refresh')) {
   process.exit(0);
 }
 
+if (args.includes('--check')) {
+  // Read-only: proves the token works for this account without posting anything.
+  const me = await call('GET', ME, { fields: 'username,media_count' });
+  console.log(`Token OK for @${me.username} (${me.media_count} posts).`);
+  process.exit(0);
+}
+
 const slugs = (opt('--slugs') ?? '').split(',').filter(Boolean);
 if (!slugs.length) { console.log('No guides to post.'); process.exit(0); }
 

@@ -16,6 +16,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check the token works
+        if: env.IG_TOKEN != ''
+        run: node scripts/post-instagram.mjs --check
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
       - name: Renew
         id: renew
         if: env.IG_TOKEN != '' && env.GH_TOKEN != ''
