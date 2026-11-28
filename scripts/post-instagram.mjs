@@ -1,6 +1,8 @@
 // Posts each given guide's carousel (rendered by make-carousels.mjs, live on the site under /ig/<slug>/)
 // to Instagram through the Instagram API with Instagram Login. Needs IG_TOKEN (a long-lived token for the
 // account). Skips quietly when IG_TOKEN is unset, so the release job works before the account exists.
+// Two token types work: an Instagram Login token (graph.instagram.com, 60 days, renewed weekly), or, when
+// IG_USER_ID is also set, a Meta business system-user token (graph.facebook.com, set to never expire).
 // A guide whose path already appears in a recent caption is not posted again, so reruns are safe.
 // Run: IG_TOKEN=... node scripts/post-instagram.mjs --slugs a,b [--site https://garagerecoverylab.com] [--dry-run]
 //      IG_TOKEN=... node scripts/post-instagram.mjs --refresh   (prints a renewed 60-day token)
@@ -10,8 +12,10 @@ const args = process.argv.slice(2);
 const opt = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : null);
 const SITE = (opt('--site') ?? 'https://garagerecoverylab.com').replace(/\/$/, '');
 const DRY = args.includes('--dry-run');
-const API = 'https://graph.instagram.com/v24.0';
 const TOKEN = process.env.IG_TOKEN;
+const IG_USER_ID = process.env.IG_USER_ID;
+const API = IG_USER_ID ? 'https://graph.facebook.com/v24.0' : 'https://graph.instagram.com/v24.0';
+const ME = IG_USER_ID ? `/${IG_USER_ID}` : '/me';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 if (!TOKEN) { console.log('IG_TOKEN not set; skipping Instagram.'); process.exit(0); }
@@ -28,6 +32,7 @@ async function call(method, path, params = {}) {
 }
 
 if (args.includes('--refresh')) {
+  if (IG_USER_ID) { console.log('System-user token: no renewal needed.'); process.exit(0); }
   // Long-lived tokens last 60 days and can be renewed once they are at least 24 hours old.
   const r = await fetch(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${TOKEN}`);
   const j = await r.json();
@@ -41,7 +46,7 @@ if (args.includes('--refresh')) {
 const slugs = (opt('--slugs') ?? '').split(',').filter(Boolean);
 if (!slugs.length) { console.log('No guides to post.'); process.exit(0); }
 
-const recent = await call('GET', '/me/media', { fields: 'caption', limit: '25' });
+const recent = await call('GET', `${ME}/media`, { fields: 'caption', limit: '25' });
 const host = new URL(SITE).host;
 let failed = 0;
 for (const slug of slugs) {
@@ -56,15 +61,15 @@ for (const slug of slugs) {
     for (const u of urls) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`slide not live: ${u} (${r.status})`); }
     if (DRY) { console.log(`${slug}: would post ${urls.length} slides.\n${caption}`); continue; }
     const children = [];
-    for (const image_url of urls) children.push((await call('POST', '/me/media', { image_url, is_carousel_item: 'true' })).id);
-    const { id } = await call('POST', '/me/media', { media_type: 'CAROUSEL', children: children.join(','), caption });
+    for (const image_url of urls) children.push((await call('POST', `${ME}/media`, { image_url, is_carousel_item: 'true' })).id);
+    const { id } = await call('POST', `${ME}/media`, { media_type: 'CAROUSEL', children: children.join(','), caption });
     for (let i = 0; i < 30; i++) {
       const { status_code } = await call('GET', `/${id}`, { fields: 'status_code' });
       if (status_code === 'FINISHED') break;
       if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`container ${status_code}`);
       await sleep(5000);
     }
-    const post = await call('POST', '/me/media_publish', { creation_id: id });
+    const post = await call('POST', `${ME}/media_publish`, { creation_id: id });
     console.log(`${slug}: posted ${urls.length} slides, media ${post.id}.`);
   } catch (e) {
     console.error(`${slug}: ${e.message}`);
