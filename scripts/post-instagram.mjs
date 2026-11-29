@@ -6,6 +6,7 @@
 // needs IG_USER_ID, the account's Instagram id. IG_USER_ID is optional for Instagram Login tokens.
 // A guide whose path already appears in a recent caption is not posted again, so reruns are safe.
 // Run: IG_TOKEN=... node scripts/post-instagram.mjs --slugs a,b [--site https://garagerecoverylab.com] [--dry-run]
+//      IG_TOKEN=... node scripts/post-instagram.mjs --backfill 1   (posts the oldest live guide not yet on Instagram)
 //      IG_TOKEN=... node scripts/post-instagram.mjs --refresh   (prints a renewed 60-day token)
 import fs from 'node:fs';
 
@@ -53,18 +54,32 @@ if (args.includes('--check')) {
   process.exit(0);
 }
 
-const slugs = (opt('--slugs') ?? '').split(',').filter(Boolean);
+const recent = await call('GET', `${ME}/media`, { fields: 'caption', limit: '100' });
+const host = new URL(SITE).host;
+const posted = (slug) => recent.data.some((m) => m.caption?.includes(`${host}/${slug}/`));
+
+let slugs = (opt('--slugs') ?? '').split(',').filter(Boolean);
+if (opt('--backfill')) {
+  // Catch-up mode: the oldest live guides that have a carousel but were never posted, a few per run.
+  const today = new Date().toISOString().slice(0, 10);
+  slugs = fs.existsSync('public/ig') ? fs.readdirSync('public/ig')
+    .filter((s) => fs.existsSync(`public/ig/${s}/slides.json`))
+    .map((s) => JSON.parse(fs.readFileSync(`public/ig/${s}/slides.json`, 'utf8')))
+    .filter((m) => m.published <= today && !posted(m.slug))
+    .sort((a, b) => a.published.localeCompare(b.published))
+    .slice(0, Number(opt('--backfill')))
+    .map((m) => m.slug) : [];
+  console.log(`Backfill: ${slugs.join(', ') || 'nothing left to post'}.`);
+}
 if (!slugs.length) { console.log('No guides to post.'); process.exit(0); }
 
-const recent = await call('GET', `${ME}/media`, { fields: 'caption', limit: '25' });
-const host = new URL(SITE).host;
 let failed = 0;
 for (const slug of slugs) {
   try {
     const file = `public/ig/${slug}/slides.json`;
     if (!fs.existsSync(file)) { console.log(`${slug}: no carousel rendered, skipped.`); continue; }
     const meta = JSON.parse(fs.readFileSync(file, 'utf8'));
-    if (recent.data.some((m) => m.caption?.includes(`${host}/${slug}/`))) { console.log(`${slug}: already posted.`); continue; }
+    if (posted(slug)) { console.log(`${slug}: already posted.`); continue; }
     // The plain-text path (not clickable on Instagram) also marks the post so it is never posted twice.
     const caption = meta.caption.replace(/\n\n(#.*)$/, `\n\n${host}/${slug}/\n\n$1`);
     const urls = Array.from({ length: meta.count }, (_, i) => `${SITE}/ig/${slug}/${i + 1}.jpg`);
