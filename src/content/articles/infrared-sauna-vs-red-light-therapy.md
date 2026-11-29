@@ -72,6 +72,8 @@ One of the better-known skin trials is Wunsch and Matuschka's 2014 controlled st
 | Weight loss | Neither; sauna weight loss is water, see [sauna for weight loss](/sauna-for-weight-loss/) |
 | Small space, low budget | A red light panel or mask takes far less room than a sauna |
 
+If a sauna fits your goal, our [best home saunas](/best-home-sauna/) guide compares two infrared cabins and one traditional model.
+
 ## Safety
 
 - **Red light:** Cleveland Clinic warns that misusing devices can damage your **skin or eyes** if they are not protected, and long-term safety is not known. Use the goggles that come with panels.

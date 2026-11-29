@@ -75,6 +75,8 @@ One round is fine. Many people do two or three, with a rest between. Visit Tampe
 
 In a gym, follow the posted rules, which often cover clothing, towels and water on the stones. At home you set the rules, but the same safety points apply. If you train first, our guide to [sauna before or after a workout](/sauna-before-or-after-workout/) covers timing.
 
+If you are leaning toward home, our [best home saunas](/best-home-sauna/) guide compares three models on wiring, heat and price.
+
 ## Who should check with a doctor first
 
 The Mayo Clinic Proceedings review says sauna use is safe for most people when done sensibly. It lists these as reasons to avoid it or see a doctor first:

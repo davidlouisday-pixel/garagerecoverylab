@@ -81,6 +81,8 @@ A short plunge before training can make you feel alert. But cold, stiff muscles 
 
 How cold and how long? See our [cold plunge temperature](/cold-plunge-temperature/) guide. Want to alternate hot and cold? Read [contrast therapy](/contrast-therapy/). For everything else the research says, see [cold plunge benefits](/cold-plunge-benefits/).
 
+Choosing a tub for this routine? Our [best cold plunge tubs](/best-cold-plunge/) guide compares chiller models that hold a set temperature with cheaper ice tubs.
+
 ## Cole's take
 
 Cole's post-workout routine is the gym sauna, about **20 minutes at 180 to 190°F**, four or more times a week. He has not tried cold plunging, so he cannot tell you how it feels. Since he trains for strength and size, the research above is the reason he would keep any cold plunge away from his lifting sessions if he started.

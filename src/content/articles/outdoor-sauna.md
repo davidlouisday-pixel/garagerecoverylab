@@ -89,6 +89,8 @@ HomeGuide puts outdoor prefab saunas at **$5,500 to $14,500 installed**. Our [sa
 
 Most outdoor saunas use traditional heaters, which run in the 150 to 195°F range Cleveland Clinic describes for traditional saunas and let you pour water on the stones. Some infrared units are rated for outdoor use, but infrared runs much cooler. Our [infrared vs traditional sauna](/infrared-vs-traditional-sauna/) guide compares the two, and [how hot should a sauna be](/how-hot-should-a-sauna-be/) covers the temperatures used in the research.
 
+For more indoor and outdoor options, see our [best home saunas](/best-home-sauna/) guide.
+
 ## Sources
 
 Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. We name them here but do not link to them until we can recommend specific products.

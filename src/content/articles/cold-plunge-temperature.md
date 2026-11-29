@@ -78,6 +78,8 @@ The research above was done on healthy, supervised volunteers. For a home plunge
 4. **Add time before you lower the temperature.** The soreness research gives no reason to go below about 52°F.
 5. **Get out** if you shiver hard, feel numb, lose coordination or feel unwell.
 
+Holding one temperature session after session is easiest with a chiller. Our [best cold plunge tubs](/best-cold-plunge/) guide compares chiller tubs with cheaper ice options.
+
 ## Safety: who should not plunge
 
 A 2017 review by Tipton and colleagues, titled "Cold water immersion: kill or cure?", describes cold water immersion as a known precursor to drowning, cardiac arrest and hypothermia, and says the evidence for many claimed benefits is varied and sometimes only anecdotal.

@@ -76,6 +76,8 @@ If you want to test an evening sauna, this routine follows the warm-bath researc
 
 Note how long it takes you to fall asleep for a couple of weeks with and without the sauna. That will tell you more than any average.
 
+An evening session is much easier with a sauna at home. Our [best home saunas](/best-home-sauna/) guide compares three models on wiring, heat and price.
+
 ## Cole's experience
 
 Cole uses his gym's sauna **four or more times a week**, for about **20 minutes at 180 to 190°F**, right after training rather than at night. He says he **falls asleep more easily** on those days. That is one person's experience, and training itself affects sleep, so it does not show what the sauna alone does.

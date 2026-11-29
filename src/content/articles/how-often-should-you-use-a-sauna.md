@@ -90,6 +90,8 @@ Cole uses his gym's electric sauna **four or more times a week**, for about **20
 
 If you use it after lifting, our guides on [sauna before or after a workout](/sauna-before-or-after-workout/) and [sauna for muscle recovery](/sauna-for-muscle-recovery/) cover the timing research.
 
+Going four or more times a week is far easier when the sauna is at home. Our [best home saunas](/best-home-sauna/) guide compares three models on wiring, heat and real cost.
+
 ## When to skip a session
 
 The 2018 Mayo Clinic Proceedings review calls sauna bathing safe for most people when used sensibly, but lists reasons to avoid it or check with a doctor first: unstable angina, a recent heart attack, severe aortic stenosis, uncontrolled high blood pressure, decompensated heart failure, and fever or acute infection. It also warns against combining sauna and alcohol. Frequency does not change those rules.

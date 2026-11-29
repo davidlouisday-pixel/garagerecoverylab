@@ -71,6 +71,8 @@ The large Finnish studies on heart health, blood pressure and dementia followed 
 - **You want lower heat:** a steam room runs about 122°F, and an infrared sauna runs about 110 to 135°F. See [infrared vs traditional sauna](/infrared-vs-traditional-sauna/).
 - **You are building at home:** a stone heater gives you both dry and wet in one room. A steam room needs a sealed, waterproof enclosure and a steam generator.
 
+If you want to pour water on the stones, you need a traditional heater. Our [best home saunas](/best-home-sauna/) guide includes one traditional model that reaches 180°F, alongside two infrared picks.
+
 ## Tips for adding steam
 
 1. **Use small amounts.** A ladle at a time is enough.

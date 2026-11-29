@@ -86,6 +86,8 @@ We cover this in detail in [sauna for weight loss](/sauna-for-weight-loss/).
 - want to sit up, read or share the session
 - train at a gym that already has a sauna
 
+If you want the kind of heat the sauna studies actually used, compare real cabins in our [best home saunas](/best-home-sauna/) guide, starting with a plug-in model at about $1,899.
+
 ## Using one safely
 
 - Follow the maker's **time and temperature limits**. Start low and short.

@@ -90,6 +90,8 @@ Safety rules that matter more than the protocol:
 - **Ask a doctor first** if you have heart disease, uncontrolled blood pressure or are pregnant.
 - **Lifting for size?** Keep the cold part away from your strength sessions, for example on rest days or at least several hours later.
 
+Setting this up at home? See our [best home saunas](/best-home-sauna/) and [best cold plunge tubs](/best-cold-plunge/) guides for models, wiring needs and real costs.
+
 ## Cole's take
 
 Cole's routine is sauna only: about **20 minutes at 180 to 190°F**, right after training, four or more times a week. He says it leaves him loose and clear-headed. He has not tried contrast therapy, so he cannot tell you how the cold side feels. If you are deciding between the two, our [cold plunge benefits](/cold-plunge-benefits/) guide covers the cold-only research.
