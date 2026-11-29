@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the studies listed at the end. It is general information, not medical advice. If you are unsure whether you are well enough for heat, ask your doctor.
+People swear by "sweating out" a cold. The research doesn't really back that up; what evidence there is points to prevention, not cure. This is general information from the studies at the end, not medical advice. If you're not sure you're well enough for heat, ask your doctor.
 
-## The short answer
+## Five questions, five answers
 
 | Question | What the evidence says |
 | --- | --- |
@@ -61,7 +61,7 @@ These are observational findings in Finnish men using traditional saunas. Men wh
 
 ## Using a sauna when you are already sick
 
-We could not find a good trial testing whether a sauna helps once a cold has started. So the practical advice comes down to how sick you are.
+I couldn't find a good trial testing whether a sauna helps once a cold has started. So the practical advice comes down to how sick you are.
 
 ### Probably fine: a mild head cold
 
@@ -86,9 +86,9 @@ Skip the sauna if you have:
 
 A fever already raises your core temperature and heart rate. A sauna piles more heat and sweat loss on top of that. Wait until you are fever-free and feel close to normal, then start back with shorter sessions. The 2018 *Mayo Clinic Proceedings* sauna review also warns against combining sauna with alcohol, which some people reach for when they feel rough.
 
-## Cole's experience
+## My routine (and why it isn't evidence)
 
-Cole uses his gym's sauna **four or more times a week** for about **20 minutes at 180 to 190°F**, right after training. That is a habit for feeling loose and clear-headed, not a cold remedy, and we have no data on whether it has changed how often he gets sick. One person's routine is not evidence.
+I use my gym's sauna **four or more times a week**, about **20 minutes at 180 to 190°F**, after training. I do it to feel loose and clear-headed, not to avoid colds, and I honestly have no idea whether it's changed how often I get sick. One person's routine can't answer that.
 
 For the wider research, see our guide to [how often to use a sauna](/how-often-should-you-use-a-sauna/), which covers the KIHD frequency findings, and [how long to stay in a sauna](/how-long-should-you-stay-in-a-sauna/). New to saunas? Read [how to use a sauna](/how-to-use-a-sauna/) first.
 

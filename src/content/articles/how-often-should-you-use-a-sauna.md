@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on published studies, listed at the end. Cole uses the sauna at his gym four or more times a week after training, and his routine is labeled separately below.
+I'm in the sauna four or more times a week, which happens to be the top group in the Finnish studies everyone cites. Here's what that research says about frequency, where my habit fits in it, and what it can't tell you. The studies are linked at the end.
 
-## The short answer
+## Sessions per week and what the research found
 
 | Sessions per week | What the Finnish research linked it with, compared with once a week |
 | --- | --- |
@@ -78,9 +78,9 @@ These are observational studies. People who can sauna most days may be healthier
 
 The honest summary: more frequent sauna use is consistently linked with better outcomes, and the pattern repeats across heart, brain and lung results. Nobody has run a long trial that randomly assigned people to 1 or 5 sessions a week.
 
-## Cole's routine
+## My routine
 
-Cole uses his gym's electric sauna **four or more times a week**, for about **20 minutes** at **180 to 190°F**, right after training. That puts him in the most frequent group in the Finnish studies, with longer and hotter sessions than their average. He says it leaves him looser and more clear-minded, and helps him sleep. That is one person's experience, not evidence.
+I use my gym's electric sauna **four or more times a week**, about **20 minutes** at **180 to 190°F**, right after training. That puts me in the most frequent group in the Finnish studies, with longer, hotter sessions than their average. It leaves me looser and clearer, and I sleep better on those days. That's my experience, not evidence that it would do the same for you.
 
 ## How to build up
 

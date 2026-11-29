@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the sources listed at the end. We have not tested infrared saunas or red light devices, and we do not link to any yet. Cole uses a traditional electric sauna at his gym, not an infrared one.
+These two get lumped together because both say "infrared" on the box. They do different things. I haven't used either one; my sauna is a traditional electric heater at the gym. I don't link to any devices yet, and the sources are at the end.
 
-## The short answer
+## How they differ
 
 | | Infrared sauna | Red light therapy |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ The two overlap in one way: both can involve near-infrared wavelengths. But a sa
 
 ### Infrared saunas
 
-The strongest sauna evidence, such as the Finnish KIHD cohort, comes from **traditional** saunas. A 2018 systematic review of dry sauna studies by Hussain and Cohen concluded regular dry sauna bathing **has potential health benefits**, but most studies were small and few were randomized trials. We cover infrared-specific studies in [infrared sauna benefits](/infrared-sauna-benefits/).
+The strongest sauna evidence, such as the Finnish KIHD cohort, comes from **traditional** saunas. A 2018 systematic review of dry sauna studies by Hussain and Cohen concluded regular dry sauna bathing **has potential health benefits**, but most studies were small and few were randomized trials. I cover infrared-specific studies in [infrared sauna benefits](/infrared-sauna-benefits/).
 
 ### Red light therapy
 
@@ -79,9 +79,9 @@ If a sauna fits your goal, our [best home saunas](/best-home-sauna/) guide compa
 - **Red light:** Cleveland Clinic warns that misusing devices can damage your **skin or eyes** if they are not protected, and long-term safety is not known. Use the goggles that come with panels.
 - **Infrared sauna:** the usual sauna rules apply. Drink water, skip alcohol, and ask a doctor first if you have heart disease, low blood pressure or are pregnant.
 
-## Cole's take
+## Which I'd try first
 
-Cole's routine is a traditional electric sauna with rocks at his gym, about **20 minutes at 180 to 190°F**, four or more times a week. He says it leaves him relaxed and loose. He has not used red light therapy or an infrared sauna, so this comparison relies on the research above.
+If I were buying one, the sauna, and not close. I get what I want from heat: about **20 minutes at 180 to 190°F** at the gym, four or more times a week, and I come out relaxed and loose. I haven't used red light therapy or an infrared cabin, so this comparison rests on the research above, and red light's evidence is mostly about skin.
 
 ## Sources
 

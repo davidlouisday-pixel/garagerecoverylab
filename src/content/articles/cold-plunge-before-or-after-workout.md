@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the studies listed at the end. Cole trains seven days a week and uses a sauna after training, but he **does not cold plunge**, so everything here about the cold comes from research.
+I lift seven days a week and I don't cold plunge, so I came to this question as a skeptic with no habit to defend. The research turned out to be clearer than I expected, at least for anyone training for size. Studies are listed at the end.
 
-## The short answer
+## When to plunge, by goal
 
 | Your main goal | When to plunge |
 | --- | --- |
@@ -83,9 +83,9 @@ How cold and how long? See our [cold plunge temperature](/cold-plunge-temperatur
 
 Choosing a tub for this routine? Our [best cold plunge tubs](/best-cold-plunge/) guide compares chiller models that hold a set temperature with cheaper ice tubs.
 
-## Cole's take
+## Why I'd keep it away from lifting
 
-Cole's post-workout routine is the gym sauna, about **20 minutes at 180 to 190°F**, four or more times a week. He has not tried cold plunging, so he cannot tell you how it feels. Since he trains for strength and size, the research above is the reason he would keep any cold plunge away from his lifting sessions if he started.
+After training I sit in the gym sauna, about **20 minutes at 180 to 190°F**, four or more times a week. I've never cold plunged, so I can't tell you how it feels. But I train for strength and size, and if I started plunging, the studies above are the reason I'd do it on a different part of the day from my lifting, not straight after.
 
 ## Sources
 

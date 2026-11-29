@@ -13,7 +13,7 @@ const { cat } = Astro.props;
 const articles = (await getCollection('articles', ({ data }) => isLive(data) && data.category === cat.key))
   .sort((a, b) => b.data.updated.valueOf() - a.data.updated.valueOf());
 ---
-<Base title={`${cat.title}: Reviews and Buying Guides`} description={cat.blurb} image={cat.hero && pexelsSrc(cat.hero.pexelsId)}>
+<Base title={`${cat.title}: Buying Guides`} description={cat.blurb} image={cat.hero && pexelsSrc(cat.hero.pexelsId)}>
   <section class="container hub" data-temp={cat.temp}>
     <div class="hub-head">
       <div>

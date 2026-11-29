@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the medical sources and reviews listed at the end. Cole uses a dry sauna with a rock heater at his gym, and does not use steam rooms regularly, so there is no first-hand steam section here.
+My gym has a dry sauna with a rock heater, and that's what I use. I don't use steam rooms regularly, so I can't give you a fair first-hand comparison. What I can tell you is that almost all the long-term research is on the dry side, and that matters if health is why you're asking. Sources at the end.
 
-## The short answer
+## Sauna and steam room side by side
 
 | | Sauna (dry) | Steam room |
 | --- | --- | --- |
@@ -44,11 +44,11 @@ A steam room fills the air with water vapor. At close to 100% humidity, sweat ca
 
 ## What the research actually covers
 
-**Saunas.** The best-known research comes from the Kuopio Ischemic Heart Disease study in eastern Finland, which followed **2,315 middle-aged men** for about **20 years**. Men who used a sauna 4 to 7 times a week had about a **63% lower risk of sudden cardiac death** than men who went once a week. Later papers from the same group linked frequent sauna use with lower rates of dementia, stroke and high blood pressure. These saunas were traditional Finnish saunas, averaging about **174°F** with low humidity. We cover these studies in detail in [how hot should a sauna be](/how-hot-should-a-sauna-be/).
+**Saunas.** The best-known research comes from the Kuopio Ischemic Heart Disease study in eastern Finland, which followed **2,315 middle-aged men** for about **20 years**. Men who used a sauna 4 to 7 times a week had about a **63% lower risk of sudden cardiac death** than men who went once a week. Later papers from the same group linked frequent sauna use with lower rates of dementia, stroke and high blood pressure. These saunas were traditional Finnish saunas, averaging about **174°F** with low humidity. I cover these studies in detail in [how hot should a sauna be](/how-hot-should-a-sauna-be/).
 
 Those are observational studies, so they show an association, not proof that the sauna caused the benefit.
 
-**Steam rooms.** We could not find long-term studies of steam rooms comparable to the Finnish sauna research. A 2018 systematic review of dry sauna studies, which pulled together 40 clinical studies, specifically excluded steam and wet saunas. Health sites list benefits such as clearing congestion, skin health and relaxation, but WebMD's summary of steam room benefits does not cite study figures for them.
+**Steam rooms.** I couldn't find long-term studies of steam rooms comparable to the Finnish sauna research. A 2018 systematic review of dry sauna studies, which pulled together 40 clinical studies, specifically excluded steam and wet saunas. Health sites list benefits such as clearing congestion, skin health and relaxation, but WebMD's summary of steam room benefits does not cite study figures for them.
 
 That does not mean steam rooms do nothing. It means the strong evidence people quote about "sauna benefits" comes from dry saunas, and should not be assumed to transfer to steam.
 

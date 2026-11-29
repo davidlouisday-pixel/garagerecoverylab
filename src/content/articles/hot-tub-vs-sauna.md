@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the research and public health sources listed at the end. Cole uses a sauna at his gym four or more times a week. He does not own a hot tub, so the hot tub side is research only.
+I'm a sauna person, so I'll say up front which side I lean toward. I use a sauna at my gym four or more times a week and I've never owned a hot tub, so the hot tub side is research only. I tried to be fair to it anyway; there are real reasons to pick one. Sources are at the end.
 
-## The short answer
+## Sauna and hot tub side by side
 
 | | Sauna | Hot tub |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ This guide is based on the research and public health sources listed at the end.
 
 ### Sauna
 
-The best-known evidence is the Kuopio study in eastern Finland. In **2,315 middle-aged men** followed for about **20 years**, 4 to 7 sauna sessions a week was linked to about a **63% lower risk of sudden cardiac death** and a **66% lower risk of dementia** than one session a week. Related papers linked frequent use with lower rates of stroke, high blood pressure and pneumonia. These are observational studies, so they show an association, not proof. We cover them in [how often should you use a sauna](/how-often-should-you-use-a-sauna/).
+The best-known evidence is the Kuopio study in eastern Finland. In **2,315 middle-aged men** followed for about **20 years**, 4 to 7 sauna sessions a week was linked to about a **63% lower risk of sudden cardiac death** and a **66% lower risk of dementia** than one session a week. Related papers linked frequent use with lower rates of stroke, high blood pressure and pneumonia. These are observational studies, so they show an association, not proof. I cover them in [how often should you use a sauna](/how-often-should-you-use-a-sauna/).
 
 ### Hot tub
 

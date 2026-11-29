@@ -5,10 +5,10 @@ description: "Sauna blankets make you hot and sweaty, but almost no research tes
 type: guide
 category: sauna
 targetKeyword: sauna blanket
-quickAnswer: "A sauna blanket will heat you up and make you sweat, so it can feel like a sauna. But we found no published trials testing sauna blankets themselves. The health findings people quote come from traditional Finnish saunas used for years, and a 2018 systematic review of dry sauna studies called the benefits potential, with mostly small studies. Weight lost in a blanket is water, and it comes back when you drink."
+quickAnswer: "A sauna blanket will heat you up and make you sweat, so it can feel like a sauna. But I found no published trials testing sauna blankets themselves. The health findings people quote come from traditional Finnish saunas used for years, and a 2018 systematic review of dry sauna studies called the benefits potential, with mostly small studies. Weight lost in a blanket is water, and it comes back when you drink."
 faq:
   - q: "Do sauna blankets actually work?"
-    a: "They do raise your body temperature and make you sweat. Whether they deliver the same benefits as a traditional sauna is unknown, because we found no published trials of sauna blankets. The best sauna research is on traditional Finnish saunas."
+    a: "They do raise your body temperature and make you sweat. Whether they deliver the same benefits as a traditional sauna is unknown, because I found no published trials of sauna blankets. The best sauna research is on traditional Finnish saunas."
   - q: "Can a sauna blanket help you lose weight?"
     a: "Not fat. The weight you lose in a sauna blanket is sweat, and you regain it when you rehydrate. Sweating does burn some calories, but not enough to matter for fat loss."
   - q: "Is a sauna blanket as good as a sauna?"
@@ -26,14 +26,14 @@ hero:
 draft: false
 ---
 
-This guide is based on the research listed at the end. We have not tested sauna blankets, and we do not link to any yet. Cole uses a traditional electric sauna at his gym, not a blanket.
+I've never used a sauna blanket. I use a big rock-heater sauna at my gym, which is close to what the research studied, and I was curious whether a blanket gets you any of the same thing. I couldn't find a single published trial on blankets themselves, which tells you a lot. What I did find is linked at the end, and I don't link to any blankets yet.
 
-## The short answer
+## Do they work? Five quick answers
 
 | Question | Answer |
 | --- | --- |
 | Will it make you hot and sweaty? | Yes |
-| Are there trials on sauna blankets? | We could not find any published ones |
+| Are there trials on sauna blankets? | I couldn't find any published ones |
 | Does the sauna research apply? | Only loosely; it is mostly traditional Finnish saunas |
 | Fat loss? | No; the weight lost is water |
 | Good for? | A cheap, foldable sweat session at home |
@@ -60,7 +60,7 @@ A 2018 systematic review by Hussain and Cohen looked at clinical studies of regu
 - Few studies were randomized controlled trials, and **most were small (under 40 people)**.
 - More and better data are needed on side effects, and on the best frequency and duration for different types of sauna.
 
-If the evidence for whole-room saunas is still called "potential," the evidence for blankets, which have not been studied directly as far as we could find, is weaker still. For infrared specifically, see our [infrared sauna benefits](/infrared-sauna-benefits/) guide.
+If the evidence for whole-room saunas is still called "potential," the evidence for blankets, which have not been studied directly as far as I could find, is weaker still. For infrared specifically, see our [infrared sauna benefits](/infrared-sauna-benefits/) guide.
 
 ## The weight loss claim
 
@@ -70,7 +70,7 @@ Sauna blanket marketing often mentions weight loss. What actually happens:
 - You **regain it** when you drink, which you should.
 - Sitting in heat raises your heart rate, but the calories burned are small next to exercise or diet.
 
-We cover this in detail in [sauna for weight loss](/sauna-for-weight-loss/).
+I cover this in detail in [sauna for weight loss](/sauna-for-weight-loss/).
 
 ## Who a sauna blanket suits
 
@@ -97,9 +97,9 @@ If you want the kind of heat the sauna studies actually used, compare real cabin
 - Ask a doctor first if you have **heart disease, low or high blood pressure**, or are **pregnant**.
 - Stop if you feel dizzy, sick or overheated.
 
-## Cole's take
+## Would I buy one?
 
-Cole's sauna is a big electric unit with rocks at his gym, about **20 minutes at 180 to 190°F**, four or more times a week. He has never used a sauna blanket, so he cannot compare the two first-hand. If your goal is to copy what the research studied, he would point you toward a traditional sauna. If you just want a cheap way to sweat at home, a blanket is a reasonable thing to try.
+Probably not, but I'm not the target buyer. I already get **20 minutes at 180 to 190°F** at the gym four or more times a week. If your goal is to copy what the research studied, I'd save toward a traditional sauna instead. If you just want a cheap way to sweat at home and you know that's all it is, a blanket is a reasonable thing to try.
 
 ## Sources
 

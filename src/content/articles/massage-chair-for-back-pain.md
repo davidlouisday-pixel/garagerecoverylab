@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the research listed at the end. It is general information, not medical advice. We have not tested massage chairs ourselves and we do not link to any yet.
+Back pain is the main reason people look at massage chairs, and it's also where the marketing gets furthest ahead of the evidence. I haven't tested a massage chair and I don't link to any yet. This is general information from the research at the end, not medical advice.
 
-## The short answer
+## What the evidence says
 
 | Question | What the evidence says |
 | --- | --- |
@@ -95,9 +95,9 @@ Do not rely on a chair if your back pain:
 - comes with **fever** or **unexplained weight loss**
 - is getting **worse** instead of better over a few weeks
 
-## Cole's take
+## What I use instead
 
-Cole trains seven days a week. His go-to for stiffness is the gym sauna after training, which he says leaves him looser and less stiff, as covered in [sauna for muscle recovery](/sauna-for-muscle-recovery/). He has not owned or tested a massage chair, so this guide relies on the research above rather than his experience.
+I train seven days a week, and my answer to stiffness is the gym sauna after training. It leaves me looser, which I wrote about in [sauna for muscle recovery](/sauna-for-muscle-recovery/). I've never owned a massage chair, so I can't compare them, and this guide leans on research rather than my experience.
 
 ## Sources
 

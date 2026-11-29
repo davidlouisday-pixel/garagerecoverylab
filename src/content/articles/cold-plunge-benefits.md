@@ -25,9 +25,9 @@ hero:
 draft: false
 ---
 
-This guide is based on published studies and reviews, listed at the end. Cole does not cold plunge himself, so nothing here is first-hand.
+I don't cold plunge, and I'll admit part of the reason is that the hype made me suspicious. So I went through the studies to see which claims hold up. A few do. Most are thinner than the videos suggest. Sources are at the end.
 
-## The short answer
+## Each claim, graded
 
 | Claimed benefit | How strong is the evidence? |
 | --- | --- |

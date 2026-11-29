@@ -10,7 +10,7 @@ faq:
   - q: "How long should a beginner stay in a sauna?"
     a: "Start with 5 to 10 minutes and get out sooner if you feel light-headed. Finnish tourism guides describe rounds of about 10 to 15 minutes with a cool-down between, and Columbia University's health service gives 5 to 20 minutes for a traditional sauna."
   - q: "Should you shower before a sauna?"
-    a: "Yes. Every Finnish sauna guide we checked says to shower before you go in, and many say to shower after as well. It keeps the sauna clean and helps you start sweating sooner."
+    a: "Yes. Every Finnish sauna guide I checked says to shower before you go in, and many say to shower after as well. It keeps the sauna clean and helps you start sweating sooner."
   - q: "What do you wear in a sauna?"
     a: "In Finland, private saunas are often nude, but a swimsuit or towel is fine, and mixed public saunas usually expect swimwear. Whatever you wear, sit on a towel. At a gym, follow the gym's rules."
   - q: "Should you drink water during a sauna?"
@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide combines Finnish tourism and sauna guidance with the health sources listed at the end. Cole uses a traditional electric sauna with rocks at his gym, so the steps below are written for that kind of sauna.
+The first time in a sauna is mostly about not doing something awkward, and staying too long. I use a traditional electric sauna with rocks at my gym, so the steps are written for that kind. They're built on Finnish sauna and tourism guidance plus the health sources at the end.
 
-## The short version
+## The whole routine in six steps
 
 | Step | What to do |
 | --- | --- |
@@ -87,9 +87,9 @@ The Mayo Clinic Proceedings review says sauna use is safe for most people when d
 
 Cleveland Clinic adds that you should talk to a doctor first if you are pregnant.
 
-## Cole's routine
+## What I do
 
-Cole uses his gym's sauna **four or more times a week**, right after training. He stays about **20 minutes at 180 to 190°F**. That is longer and hotter than where a beginner should start. Work up to it over weeks, not days.
+I go **four or more times a week**, right after training, and stay about **20 minutes at 180 to 190°F**. That's longer and hotter than where a beginner should start. Work up to it over weeks, not days.
 
 For how often to go, see [how often should you use a sauna](/how-often-should-you-use-a-sauna/). Choosing between heat types? See [sauna vs steam room](/sauna-vs-steam-room/) and [infrared vs traditional sauna](/infrared-vs-traditional-sauna/).
 

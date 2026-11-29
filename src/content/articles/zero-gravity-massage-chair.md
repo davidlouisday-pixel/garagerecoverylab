@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on NASA's own summary of the research and on manufacturer and consumer explainers, listed at the end. Cole has not tested a massage chair hands-on, so there is no first-hand section here. Where a claim comes from a chair maker, we say so.
+"Zero gravity" sounds like a technology. It's mostly a reclined position, and I wanted to know how much NASA actually had to do with it. I haven't tested a massage chair, so I went to NASA's own summary of the research plus maker and consumer explainers. Where a claim comes from a chair maker, I say so.
 
-## The short answer
+## Zero gravity in five answers
 
 | Question | Answer |
 | --- | --- |
@@ -34,7 +34,7 @@ This guide is based on NASA's own summary of the research and on manufacturer an
 | Does it make you weightless? | No. It spreads your weight across the chair |
 | Is it from NASA? | Loosely, from NASA research on relaxed body posture in space |
 | Is there a single correct angle? | No. NASA describes a range of postures |
-| Does it have proven health effects? | Not in massage chair studies we could find |
+| Does it have proven health effects? | Not in massage chair studies I could find |
 
 ## Where the idea comes from
 
@@ -64,7 +64,7 @@ Chair makers often say zero gravity:
 - Improves circulation
 - Deepens relaxation and massage
 
-Raising the legs above the heart is a common general recommendation for swelling and vein health, and HowStuffWorks notes this. But we found **no study testing whether a zero gravity setting on a massage chair improves health outcomes** compared with a normal recline. Specific percentages you may see, such as large reductions in spinal compression or muscle soreness, appear on maker sites without a traceable study.
+Raising the legs above the heart is a common general recommendation for swelling and vein health, and HowStuffWorks notes this. But I found **no study testing whether a zero gravity setting on a massage chair improves health outcomes** compared with a normal recline. Specific percentages you may see, such as large reductions in spinal compression or muscle soreness, appear on maker sites without a traceable study.
 
 For what massage chairs themselves have been shown to do, see our guide to [whether massage chairs are good for you](/are-massage-chairs-good-for-you/). The best direct trial found modest drops in stress and neck and back pain.
 

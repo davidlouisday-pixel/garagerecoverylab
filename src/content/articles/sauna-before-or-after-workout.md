@@ -26,22 +26,22 @@ hero:
 draft: false
 ---
 
-## The short answer
+## Before or after, side by side
 
 Go **after** you train. Every study below put the sauna after exercise, and doing it first means you start your workout already hot, sweating and with a raised heart rate.
 
 | | Sauna before workout | Sauna after workout |
 | --- | --- | --- |
-| Heart rate going into training | Already elevated | Normal |
+| Heart rate going into training | Already raised | Normal |
 | Fluid loss before you lift or run | Yes | No |
 | How the studies used it | Not tested in the trials below | 15 to 30 minutes post-exercise |
 | Best use | Skip it; do a light warm-up instead | Cool-down and recovery routine |
 
-## Cole's routine
+## Why I go after
 
-Cole trains seven days a week and uses the sauna after training, four or more times a week. It is the electric sauna at his gym: a large room with a rock heater, usually somewhere between 180 and 190°F. He stays about 20 minutes.
+I train seven days a week and use the sauna after, four or more times a week. It's the electric sauna at my gym: a big room with a rock heater, usually somewhere between 180 and 190°F. I stay about 20 minutes.
 
-In his words, he comes out feeling "euphoric, relaxed, positive" and "clear minded," looser and less stiff, with easier sleep and recovery. That is one person's experience, not a study result, so the research below is what to weigh.
+I come out feeling a bit euphoric, relaxed and clear-headed, looser and less stiff, and I sleep and recover more easily. Doing it before training would waste all of that on the walk to the squat rack. That's my experience, not a study result, so weigh the research below more.
 
 ## What the research found
 

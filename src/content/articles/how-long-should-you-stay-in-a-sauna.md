@@ -25,7 +25,7 @@ hero:
 draft: false
 ---
 
-This guide is based on published research and medical guidance. Cole uses the sauna at his gym four or more times a week, usually about 20 minutes at 180 to 190°F after training. The guidance below comes from the sources listed at the end.
+My sessions are about 20 minutes at 180 to 190°F, after training, four or more times a week. I didn't start there, and I wouldn't tell a beginner to. Here's what the research and medical guidance say about time, with sources at the end.
 
 ## Quick guide
 

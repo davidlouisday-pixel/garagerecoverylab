@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the US Department of Energy's space heater guidance and the US Consumer Product Safety Commission's carbon monoxide warnings, listed at the end. We do not link to specific heaters yet. Anything hardwired or gas-fired is a job for a licensed electrician or gas fitter, and your local code decides what is allowed in an attached garage.
+Training in a cold garage is miserable, and the fixes people reach for first (a propane heater, an extension cord) are the dangerous ones. The safety numbers below come from the US Department of Energy and the Consumer Product Safety Commission, linked at the end. I don't link to specific heaters yet. Anything hardwired or gas-fired is a job for a licensed electrician or gas fitter, and your local code decides what's allowed in an attached garage.
 
-## The short answer
+## What to use, by garage
 
 | Garage | Good choice | Watch out for |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ A mini-split heats and cools, so it also makes a summer garage gym bearable. It 
 
 ## Sizing: how big a heater?
 
-Honest answer: it depends on insulation, ceiling height and how cold your winters get, and we cannot give one number that fits every garage. Use the manufacturer's coverage rating (square feet at a given temperature rise) and size up if your garage is poorly insulated.
+Honest answer: it depends on insulation, ceiling height and how cold your winters get, and I can't give one number that fits every garage. Use the manufacturer's coverage rating (square feet at a given temperature rise) and size up if your garage is poorly insulated.
 
 The Department of Energy also warns against buying an oversized heater, since it wastes energy and cycles on and off.
 
@@ -101,7 +101,7 @@ A rough guide to output:
 
 Warm the space 20 to 30 minutes before you start, then turn the heater down once you are moving. Keep your warm-up longer than usual and layer clothes you can peel off. Cold barbells and dumbbells are hard on the hands, so a heater aimed at the rack area helps more than heating the whole room.
 
-Cole trained in a home gym for years before moving to a commercial gym, and he still trains seven days a week. He knows the cold-garage problem first-hand, but he has not tested any of the heaters in this guide.
+I trained in a home gym for years before moving to a commercial gym, and I still train seven days a week, so I know the cold-garage problem. I haven't tested any of the heaters in this guide, though, so the recommendations rest on the sources.
 
 If you are thinking about adding a sauna to the garage too, our [sauna heater size calculator](/sauna-heater-size-calculator/) shows how much power one would need. Electric heaters and a sauna can compete for the same panel capacity, so plan both with your electrician.
 

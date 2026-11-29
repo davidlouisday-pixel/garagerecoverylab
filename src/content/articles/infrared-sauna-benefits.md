@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on published studies and reviews, listed at the end. Cole uses a traditional rock-heater sauna at his gym, not an infrared one, so there is no first-hand infrared section here.
+I use a traditional rock-heater sauna, not an infrared one, so I have nothing first-hand to add here. What I can add is a warning: most of the famous sauna statistics come from traditional saunas, and infrared brands borrow them. Below is what's been studied on infrared specifically. Sources at the end.
 
-## The short answer
+## What infrared has (and hasn't) been shown to do
 
 - **Best evidence for infrared:** small trials in people with heart failure and other cardiovascular conditions, chronic pain, chronic fatigue and a few other conditions, mostly with positive results.
 - **Some evidence:** small post-workout recovery trials.
@@ -59,13 +59,13 @@ The authors concluded that regular dry sauna bathing "has potential health benef
 Two small trials from Finland looked at infrared saunas after training:
 
 - **Mero and colleagues, 2015:** **10 active men** sat in a far-infrared sauna for **30 minutes at about 95 to 122°F** after strength or endurance sessions. After the endurance session, jump height at 30 minutes of recovery was slightly better than without the sauna. After strength training, there was no clear difference. The project was partly funded by the sauna manufacturer Harvia.
-- **Ahokas and colleagues, 2023:** a post-exercise infrared session at about 109 to 122°F improved recovery of neuromuscular performance and reduced soreness after resistance training. We cover this in [sauna for muscle recovery](/sauna-for-muscle-recovery/).
+- **Ahokas and colleagues, 2023:** a post-exercise infrared session at about 109 to 122°F improved recovery of neuromuscular performance and reduced soreness after resistance training. I cover this in [sauna for muscle recovery](/sauna-for-muscle-recovery/).
 
 Mero's team also described the infrared session as a very light load on the body. Heart rate after infrared averaged **71 beats per minute**, against **92** after a traditional sauna session in the same study.
 
 ### What infrared research does not show
 
-The famous Finnish results, such as **63% lower risk of sudden cardiac death** and **66% lower risk of dementia** with 4 to 7 sessions a week, come from traditional saunas averaging about 174°F. We cover those in [how hot should a sauna be](/how-hot-should-a-sauna-be/). No comparable long-term study has followed infrared users for decades. Infrared may well share some of those effects, but that has not been shown.
+The famous Finnish results, such as **63% lower risk of sudden cardiac death** and **66% lower risk of dementia** with 4 to 7 sessions a week, come from traditional saunas averaging about 174°F. I cover those in [how hot should a sauna be](/how-hot-should-a-sauna-be/). No comparable long-term study has followed infrared users for decades. Infrared may well share some of those effects, but that has not been shown.
 
 ## Are infrared saunas safe?
 

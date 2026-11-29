@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the studies listed at the end. A note on experience: Cole uses a sauna four or more times a week, but he **does not cold plunge**, so everything about the cold side here comes from research, not from him.
+I do half of contrast therapy. The sauna part is a near-daily habit for me; the cold part I've never done. So everything about the cold side here comes from the research linked at the end, not from me.
 
-## The short answer
+## Does it work? The evidence in five questions
 
 | Question | What the evidence says |
 | --- | --- |
@@ -52,7 +52,7 @@ In research, it is usually called **contrast water therapy (CWT)**: people switc
 
 ### Soreness and strength after exercise
 
-The best summary we found is a 2013 systematic review and meta-analysis by Bieuzen and colleagues in *PLoS One*. The authors concluded:
+The best summary I found is a 2013 systematic review and meta-analysis by Bieuzen and colleagues in *PLoS One*. The authors concluded:
 
 - Contrast water therapy **reduced muscle soreness and strength loss** after exercise compared with **passive recovery or rest**.
 - Compared with **cold water immersion, warm water immersion, compression, active recovery and stretching**, there was **little evidence** that contrast therapy was better.
@@ -67,11 +67,11 @@ If your goal is muscle size and strength, timing matters.
 - **Roberts et al., 2015.** 21 active men strength-trained twice a week for **12 weeks**, with either **10 minutes of cold water immersion** or active recovery after each session. Strength and muscle mass increased **more in the active recovery group**.
 - **Malta et al., 2021.** A meta-analysis concluded that regular cold water immersion used alongside exercise programs **has a harmful effect on resistance training adaptations**, but did not appear to affect aerobic performance.
 
-These studies tested cold water, not saunas. We will cover the timing question in more detail in a guide on whether to cold plunge before or after a workout, coming later this month.
+These studies tested cold water, not saunas. I'll cover the timing question in more detail in a guide on whether to cold plunge before or after a workout, coming later this month.
 
 ### What about long-term health?
 
-The long-term health data people quote for saunas, such as the Finnish KIHD cohort, is about **regular sauna use**, not contrast therapy. We cover that in [sauna benefits](/sauna-benefits/). We did not find comparable long-term data for alternating heat and cold.
+The long-term health data people quote for saunas, such as the Finnish KIHD cohort, is about **regular sauna use**, not contrast therapy. I cover that in [sauna benefits](/sauna-benefits/). I didn't find comparable long-term data for alternating heat and cold.
 
 ## How to try it
 
@@ -92,9 +92,9 @@ Safety rules that matter more than the protocol:
 
 Setting this up at home? See our [best home saunas](/best-home-sauna/) and [best cold plunge tubs](/best-cold-plunge/) guides for models, wiring needs and real costs.
 
-## Cole's take
+## Where I land
 
-Cole's routine is sauna only: about **20 minutes at 180 to 190°F**, right after training, four or more times a week. He says it leaves him loose and clear-headed. He has not tried contrast therapy, so he cannot tell you how the cold side feels. If you are deciding between the two, our [cold plunge benefits](/cold-plunge-benefits/) guide covers the cold-only research.
+My routine is sauna only: about **20 minutes at 180 to 190°F**, right after training, four or more times a week. I come out loose and clear-headed, and that's enough for me right now. I haven't tried adding the cold, so I can't tell you what it adds in practice. If you're choosing between the two, my [cold plunge benefits](/cold-plunge-benefits/) guide covers the cold-only research.
 
 ## Sources
 

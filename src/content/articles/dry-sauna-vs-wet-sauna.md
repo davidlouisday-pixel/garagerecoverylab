@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the sources listed at the end. Cole uses a traditional electric sauna with rocks at his gym, the kind that can run dry or with water on the stones.
+The sauna I use at my gym is both of these. It's a traditional electric heater with rocks: leave the rocks dry and it's a dry sauna, ladle water on and it turns into a wet one for a few minutes. People treat "dry vs wet" like two products. Mostly it's one room used two ways. Sources are at the end.
 
-## The short answer
+## Dry, wet and steam side by side
 
 | | Dry sauna | Wet sauna (water on stones) | Steam room |
 | --- | --- | --- | --- |

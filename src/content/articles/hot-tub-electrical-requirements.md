@@ -25,9 +25,9 @@ hero:
 draft: false
 ---
 
-This guide summarizes the National Electrical Code (NEC) rules for hot tubs, using local code-requirement sheets that cite the 2017 NEC and 2018 International Residential Code. It is not a substitute for your local code, your permit office or a licensed electrician. Water and electricity are a fatal combination when they are done wrong.
+Water and electricity are a fatal combination when they're done wrong, which is why the hot tub section of the National Electrical Code is so specific. I've pulled the main rules together from local code sheets that cite the 2017 NEC and 2018 International Residential Code. I'm not an electrician. Treat this as the checklist you bring to one, not a substitute for your permit office.
 
-## The short answer
+## The rules in one table
 
 | Requirement | Rule | Code section |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ Receptacles **6 to 20 feet** from the tub must also be GFCI-protected under NEC 
 
 ## The disconnect
 
-You need a way to cut power to the tub that someone standing near it can see and reach. The code sheets we reviewed require the disconnect to be:
+You need a way to cut power to the tub that someone standing near it can see and reach. The code sheets I reviewed require the disconnect to be:
 
 - **Within sight** of the tub
 - **Readily accessible**

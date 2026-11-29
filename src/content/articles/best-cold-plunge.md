@@ -2,7 +2,7 @@
 # Research-only page: Cole does not cold plunge, so nothing here claims hands-on use.
 # Prices were checked 2026-11-24 and 2026-11-25 during Black Friday sales; re-check on the publish date.
 title: "Best Cold Plunge Tubs of 2026: Chiller vs Ice, Compared"
-description: "We compared three cold plunges on cooling, temperature range, water care and warranty, from a $1,449 ice tub to a $6,990 all-in-one."
+description: "I compared three cold plunges on cooling, temperature range, water care and warranty, from a $1,449 ice tub to a $6,990 all-in-one."
 type: roundup
 category: cold-plunge
 targetKeyword: best cold plunge
@@ -35,9 +35,9 @@ draft: false
 - **Best all-in-one: Plunge All-In Gen 2.** The chiller is built into the tub, with app control.
 - **Best budget: Ice Barrel 300.** An insulated, made-in-USA tub for $1,449. You supply the ice.
 
-## How we chose
+## How I picked these
 
-**This is a research roundup.** Cole, who writes this site, uses a sauna several times a week but does not cold plunge, so nothing here is hands-on. We compared manufacturer product pages, checked prices on November 24 and 25, 2026, and ranked on cooling method, temperature range, water care, safety certification and warranty. See [how we test](/how-we-test/).
+**This is a research roundup, and I want to be upfront about why.** I use a sauna most days but I don't cold plunge, so I can't tell you how any of these feel at 37°F. I compared manufacturer product pages, checked prices on November 24 and 25, 2026, and ranked on the things that are hardest to fix after you buy: cooling method, temperature range, water care, safety certification and warranty. See [how I research](/how-we-test/).
 
 ## 1. Canuck Cold tub + chiller: best overall
 
@@ -79,9 +79,9 @@ It weighs 61 lb empty and about 700 lb filled, and it sits upright, so it takes 
 
 **Health.** Cold water raises heart rate and blood pressure fast. Talk to a doctor first if you have a heart condition.
 
-## Bottom line
+## If I had to pick one
 
-Buy the **Canuck Cold tub + chiller** for the most capable setup per dollar. Choose the **Plunge All-In** if you want everything in one cabinet and catch it on sale, and the **Ice Barrel 300** if you want to try daily plunging before spending $5,000 or more.
+I'd start with the **Ice Barrel 300**, honestly. Most people don't know yet whether they'll plunge every day, and $1,449 is a cheaper way to find out than $6,000. If you already know you will, the **Canuck Cold tub + chiller** is the most capable setup per dollar. The **Plunge All-In** only makes sense on sale.
 
 ## Sources
 

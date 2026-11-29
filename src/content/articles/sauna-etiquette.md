@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on Finnish sauna and tourism guidance, listed at the end. Cole uses a shared sauna at his gym four or more times a week, which is where these rules come up most.
+I share a sauna with strangers at my gym four or more times a week, so these rules aren't abstract to me. The specifics below come from Finnish sauna and tourism guidance, linked at the end. Nearly all of them come down to one thing: don't make it about you.
 
-## The short version
+## The one rule behind all the others
 
 The Finnish Sauna Society says traditional sauna customs are built on respecting other people's peace in the sauna. Almost every rule below comes back to that.
 

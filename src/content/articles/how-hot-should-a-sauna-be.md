@@ -28,9 +28,9 @@ pin: /pins/sauna-temperature-chart.png
 draft: false
 ---
 
-This guide is based on published studies and medical reviews, listed at the end. Cole uses an electric sauna with a rock heater at his gym, and his routine is labeled separately below.
+I run hotter than most guides recommend: 180 to 190°F, most days of the week. That made me want to check what the research actually used, and whether I'm overdoing it. The studies and reviews are linked at the end.
 
-## The short answer
+## Typical temperatures, and what the research used
 
 | Sauna type | Typical temperature | What the research used |
 | --- | --- | --- |
@@ -86,11 +86,11 @@ Almost all of the long-term heart research used traditional saunas. If those stu
 
 A Finnish sauna is a dry heat. Pouring water on the stones (called *löyly* in Finnish) briefly raises the humidity, and your skin feels much hotter even though the thermometer barely moves. If 190°F feels fine dry but brutal after a ladle of water, that is normal. Add water a little at a time.
 
-## Cole's experience
+## Where I sit, and why
 
-Cole uses his gym's sauna, a large electric heater with rocks, at **180 to 190°F** for about **20 minutes**, four or more times a week, right after training. That is hotter than the 174°F average in the Finnish study and well within the traditional range in the Mayo review.
+My gym's sauna is a large electric heater with rocks. I use it at **180 to 190°F** for about **20 minutes**, four or more times a week, right after training. That's hotter than the 174°F average in the Finnish study, and still inside the traditional range in the Mayo review.
 
-In his words, he comes out "loose and less stiff" and "clear minded," and sleeps more easily. That is one person's experience, not a study result. He did not start at 190°F, and nobody needs to.
+I come out loose, less stiff and clear-minded, and I fall asleep more easily. That's one person, not a study. I also didn't start at 190°F, and you don't need to.
 
 ## How to set your sauna temperature
 

@@ -27,9 +27,9 @@ hero:
 draft: false
 ---
 
-This guide pulls together the research behind the sauna guides on this site. Every figure links to its source at the end. Cole uses an electric rock-heater sauna at his gym four or more times a week, and his experience is labeled separately below.
+This is the page I'd send a friend who asks whether saunas are actually good for you. It pulls together the research behind every sauna guide on this site, with each figure linked at the end. I use an electric rock-heater sauna at my gym most days, and my experience is kept separate from the evidence below.
 
-## The short answer
+## Every benefit, with how strong the evidence is
 
 | Benefit | Strength of evidence | Key finding |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ The full frequency breakdown is in [how often should you use a sauna](/how-often
 
 ## 6. Muscle recovery
 
-The recovery research is newer and much smaller, and mostly uses infrared saunas. A 2023 trial found a post-workout infrared session improved recovery of performance and reduced soreness after resistance training. A 2015 trial of 10 men found slightly better jump performance after an endurance session. We cover both, and the timing question, in [sauna for muscle recovery](/sauna-for-muscle-recovery/) and [sauna before or after a workout](/sauna-before-or-after-workout/).
+The recovery research is newer and much smaller, and mostly uses infrared saunas. A 2023 trial found a post-workout infrared session improved recovery of performance and reduced soreness after resistance training. A 2015 trial of 10 men found slightly better jump performance after an endurance session. I cover both, and the timing question, in [sauna for muscle recovery](/sauna-for-muscle-recovery/) and [sauna before or after a workout](/sauna-before-or-after-workout/).
 
 Heat is a useful contrast to cold here. A 12-week trial found regular cold plunges straight after strength training reduced muscle and strength gains. See [cold plunge benefits](/cold-plunge-benefits/).
 
@@ -90,9 +90,9 @@ A 2018 systematic review by Hussain and Cohen found **40 clinical studies with 3
 - **Prove cause and effect.** The long-term results are observational. People who sauna most days may differ in health, income and free time in ways the researchers could not fully adjust for.
 - **Carry over automatically.** The long-term studies were mostly middle-aged Finnish men in traditional saunas. The results may differ for women, younger people, infrared saunas or [steam rooms](/sauna-vs-steam-room/).
 
-## Cole's experience
+## Why I keep going
 
-Cole uses his gym's sauna **four or more times a week**, for about **20 minutes** at **180 to 190°F**, right after training. He describes coming out relaxed, clear-minded and less stiff, and finds he sleeps more easily. That is one person's experience, not a study result.
+I use my gym's sauna **four or more times a week**, about **20 minutes** at **180 to 190°F**, right after training. I come out relaxed, clear-minded and less stiff, and I fall asleep more easily. None of that is in the table above, and it doesn't need to be. It's why I keep doing it, and the research is a bonus I can't personally verify.
 
 ## Who should be careful
 

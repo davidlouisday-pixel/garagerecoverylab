@@ -26,7 +26,7 @@ hero:
 draft: false
 ---
 
-This guide uses the US Centers for Disease Control and Prevention's hot tub guidance for the water numbers. Cleaning and draining intervals vary by model, so we label those as common practice and your owner's manual has the final say. We do not own a hot tub and do not link to products yet.
+I don't own a hot tub. The water numbers here are the CDC's, which is the one source I'd trust over a dealer's handout. Cleaning and draining intervals vary by model, so I label those as common practice; your owner's manual has the final say. No product links yet.
 
 ## The numbers that matter
 
@@ -77,11 +77,11 @@ If you live somewhere cold, the biggest risk is freezing. Keep the tub running a
 
 ## Costs to expect
 
-Chemicals, filters and electricity are the running costs. We break down the upfront and running costs in [how much a hot tub costs](/how-much-does-a-hot-tub-cost/), and the wiring side in [hot tub electrical requirements](/hot-tub-electrical-requirements/).
+Chemicals, filters and electricity are the running costs. I break down the upfront and running costs in [how much a hot tub costs](/how-much-does-a-hot-tub-cost/), and the wiring side in [hot tub electrical requirements](/hot-tub-electrical-requirements/).
 
 ## Hot tub or sauna?
 
-A sauna has none of this water chemistry to manage, which is one reason some people pick one over a hot tub. We compare the two in [hot tub vs sauna](/hot-tub-vs-sauna/). Cole uses a sauna at his gym four or more times a week and has never owned a hot tub, so this guide relies on CDC guidance rather than his experience.
+A sauna has none of this water chemistry, which is one reason some people pick a sauna instead. I compare the two in [hot tub vs sauna](/hot-tub-vs-sauna/). I've never owned a hot tub, so everything above leans on CDC guidance, not my experience.
 
 ## Sources
 

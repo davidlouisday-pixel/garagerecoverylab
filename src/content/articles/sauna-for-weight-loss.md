@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the studies listed at the end. Cole uses his gym's sauna four or more times a week, and has not used it for weight loss, so there is no first-hand section here.
+If you weigh yourself after a sauna, you'll be lighter. I use one four or more times a week and I've never treated it as a weight loss tool, because the lighter number comes back as soon as you drink. Here's what the studies, linked at the end, say about the rest.
 
-## The short answer
+## Four things to know
 
 - **The scale drops** after a sauna, usually by around a pound.
 - **That weight is sweat.** It comes back when you drink.
@@ -37,7 +37,7 @@ This guide is based on the studies listed at the end. Cole uses his gym's sauna 
 
 ### How much weight a session takes off
 
-The largest study we found is by Podstawski and colleagues, published in 2014. They weighed **674 sedentary university students** (326 women and 348 men, aged 19 to 20) before and after a dry sauna at **194°F (90°C)** and 35% humidity: two **10-minute** sessions with a 5-minute break.
+The largest study I found is by Podstawski and colleagues, published in 2014. They weighed **674 sedentary university students** (326 women and 348 men, aged 19 to 20) before and after a dry sauna at **194°F (90°C)** and 35% humidity: two **10-minute** sessions with a 5-minute break.
 
 | Group | Average weight lost | Highest single loss |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ That matches basic physiology. A sauna makes you sweat heavily, and sweat is wat
 
 ### What about calories and fat?
 
-Your heart rate rises in a sauna and your body works to cool itself, so you do use some extra energy. But we did not find a quality study showing that sauna sessions on their own lead to meaningful fat loss over time.
+Your heart rate rises in a sauna and your body works to cool itself, so you do use some extra energy. But I didn't find a quality study showing that sauna sessions on their own lead to meaningful fat loss over time.
 
 A 2018 systematic review of 40 dry sauna studies included one small far-infrared study in people with obesity and other heart disease risk factors that reported benefits. One small study is not enough to recommend a sauna as a weight-loss tool.
 

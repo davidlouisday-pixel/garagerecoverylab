@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on manufacturer and retailer specifications and published cost data, checked on November 27, 2026. We have not tested these saunas. Cole uses a large electric sauna at his gym, not an outdoor one. Prices change often and sales are common.
+An outdoor sauna keeps the heat and the humidity out of the house, which is the main reason I'd look at one. I haven't owned one. My sauna is a big electric room at the gym. The specs and costs below were checked on November 27, 2026, and sales are common, so expect the prices to move.
 
-## The short answer
+## Barrel, cabin or cube
 
 | Type | Typical list price | Best for |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ All prices here are regular list prices for the sauna itself. Budget extra for w
 
 ## Models compared
 
-These are popular outdoor saunas with their listed specs. List prices are regular prices; most were on sale when we checked.
+These are popular outdoor saunas with their listed specs. List prices are regular prices; most were on sale when I checked.
 
 | Model | Type and size | Heater | Electrical | Wood | List price |
 | --- | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ These are popular outdoor saunas with their listed specs. List prices are regula
 A few things stand out:
 
 - **Heater included or not.** The two Almost Heaven barrels include a Harvia heater. The Dundalk barrels do not, so add the cost of a heater, which HomeGuide puts at $700 to $3,800 for electric.
-- **Sales change the order.** When we checked, the Shenandoah was 30% off at $7,455, cheaper than its list price suggests.
+- **Sales change the order.** When I checked, the Shenandoah was 30% off at $7,455, cheaper than its list price suggests.
 - **Shipping.** The Watoga listing added $699 for freight, and the Shenandoah $1,499.
 
 ## What to check before you buy
@@ -70,7 +70,7 @@ A few things stand out:
 3. **Interior size, not just seat count.** Seat counts vary between listings for the same model. The Dundalk Serenity's title says 3 to 4 people while its description says five. Compare interior dimensions instead.
 4. **Base.** You need a level, solid base such as a concrete pad, pavers or a deck rated for the weight. The SaunaLife G4 kit ships at 1,650 pounds.
 5. **Assembly.** Many barrels are DIY kits that take two people a day or two. Check what tools are needed and whether professional assembly is available in your area.
-6. **Warranty.** Read the actual terms. Retailer pages are not always clear, and one page we checked listed two different warranty lengths for the same sauna.
+6. **Warranty.** Read the actual terms. Retailer pages are not always clear, and one page I checked listed two different warranty lengths for the same sauna.
 7. **Permits.** Check with your town about permits for the structure and the electrical work.
 
 ## The full cost
@@ -93,7 +93,7 @@ For more indoor and outdoor options, see our [best home saunas](/best-home-sauna
 
 ## Sources
 
-Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. We name them here but do not link to them until we can recommend specific products.
+Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. I name them here but won't link to them until I can recommend specific products.
 
 
 - Almost Heaven: Outdoor saunas (Salem, Watoga, Shenandoah list prices)

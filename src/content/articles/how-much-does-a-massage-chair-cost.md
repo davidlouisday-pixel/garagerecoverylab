@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on published cost data and manufacturer and retailer pages, checked on November 27, 2026. Each source is labeled as a cost site, manufacturer or retailer, because those have different incentives. We have not bought or tested these chairs.
+Massage chair prices run from under $1,000 to more than a used car, and the sources that publish them all have a reason to nudge you up or down. So I label each one as a cost site, manufacturer or retailer. Everything was checked on November 27, 2026. I haven't bought or tested these chairs.
 
-## The short answer
+## Price tiers
 
 | Tier | Typical price | What you usually get |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ That depends on how often you will use it and what you expect from it. A 2025 tr
 
 ## Sources
 
-Prices were checked on November 27, 2026. We name retailers and manufacturers but do not link to product pages until we can recommend specific chairs.
+Prices were checked on November 27, 2026. I name retailers and manufacturers but won't link to product pages until I can recommend specific chairs.
 
 - [LatestCost: Electric massage chair cost and price ranges](https://latestcost.com/electric-massage-chair-cost-price-ranges/) (cost site)
 - [LatestCost: Massage chair repair cost](https://latestcost.com/massage-chair-repair-cost-typical-prices-repair-options/) (cost site)
