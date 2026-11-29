@@ -100,6 +100,8 @@ In his words, he comes out "loose and less stiff" and "clear minded," and sleeps
 4. **Let a traditional heater fully preheat.** A larger traditional heater can take 30 minutes or more to reach temperature. Our [sauna running cost calculator](/sauna-running-cost-calculator/) shows what that preheat costs on your electricity rate.
 5. **Get out early if you feel dizzy, sick or get a headache.** Temperature targets are not worth pushing through that.
 
+Shopping for one? Our [best home saunas](/best-home-sauna/) guide lists the maximum temperature of each pick, from 140°F infrared up to 180°F traditional.
+
 ## Who should be careful
 
 The 2018 Mayo Clinic Proceedings review calls sauna bathing safe for most people, including people with stable heart disease, when it is used sensibly. It lists these as reasons to avoid the sauna or check with a doctor first:

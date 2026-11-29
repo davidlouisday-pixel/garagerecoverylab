@@ -88,6 +88,8 @@ Talk to your doctor first if you are pregnant, trying to conceive, have a heart 
 
 Read [how we evaluate saunas](/how-we-test/) for the criteria we use in our reviews.
 
+For specific models on each side, see our [best home saunas](/best-home-sauna/) guide.
+
 ## Sources
 
 - [Cleveland Clinic: Infrared sauna benefits](https://health.clevelandclinic.org/infrared-sauna-benefits/) (temperatures, health research, cautions)

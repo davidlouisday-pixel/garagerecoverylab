@@ -65,7 +65,7 @@ Cleveland Clinic advises against sauna use if you have had a recent heart attack
 
 ## Want a sauna at home?
 
-If you train at home or want to sauna on rest days without a gym trip, see our guide to [infrared vs traditional saunas](/infrared-vs-traditional-sauna/) and our [sauna buying guides](/saunas/).
+If you train at home or want to sauna on rest days without a gym trip, see our guide to [infrared vs traditional saunas](/infrared-vs-traditional-sauna/), our [best home saunas](/best-home-sauna/) picks, and the rest of our [sauna buying guides](/saunas/).
 
 ## Sources
 

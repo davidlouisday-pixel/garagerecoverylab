@@ -65,6 +65,8 @@ This is where the choice is usually made for you.
 
 For most garages, a sauna is the realistic option. If you want a burst of humid heat, a traditional sauna gives you that whenever you ladle water on the stones.
 
+For specific sauna models and their wiring needs, see our [best home saunas](/best-home-sauna/) guide.
+
 ## Who should be careful with either
 
 The same cautions apply to both. Cleveland Clinic advises avoiding saunas after a recent heart attack or stroke and after drinking alcohol, and checking with a doctor first if you are pregnant, over 65, have a heart condition or high or low blood pressure, epilepsy, or take regular medication. WebMD gives similar advice for steam rooms, including low blood pressure, heart disease, a past stroke and heart rhythm problems. Drink water before and after either one.

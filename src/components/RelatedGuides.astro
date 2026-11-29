@@ -1,5 +1,7 @@
 ---
-// Links each article to up to three others: same category first, newest first.
+// Links each article to up to three others: same category first. Within the category,
+// buying pages come first (roundups, then versus pages) so every guide passes link weight
+// to the pages that earn money; ties go newest first.
 import { getCollection } from 'astro:content';
 import { isLive } from '../data/live';
 import { tempOf } from '../data/categories';
@@ -9,8 +11,11 @@ interface Props { id: string; category: string }
 const { id, category } = Astro.props;
 const all = (await getCollection('articles', ({ data }) => isLive(data))).filter((a) => a.id !== id);
 const byDate = (a: (typeof all)[number], b: (typeof all)[number]) => b.data.updated.valueOf() - a.data.updated.valueOf();
+const rank: Record<string, number> = { roundup: 0, versus: 1 };
+const byIntent = (a: (typeof all)[number], b: (typeof all)[number]) =>
+  (rank[a.data.type] ?? 2) - (rank[b.data.type] ?? 2) || byDate(a, b);
 const picks = [
-  ...all.filter((a) => a.data.category === category).sort(byDate),
+  ...all.filter((a) => a.data.category === category).sort(byIntent),
   ...all.filter((a) => a.data.category !== category).sort(byDate),
 ].slice(0, 3);
 ---
