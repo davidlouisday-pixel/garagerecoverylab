@@ -1,0 +1,73 @@
+# Fills a new Instagram account with guides that went live before posting was set up: one older guide
+# per run, three runs a day, oldest first. Once every live guide is on Instagram, each run posts nothing.
+# Renders any missing carousel first and waits for the site to serve it, since Instagram fetches slides by URL.
+name: Instagram backfill
+on:
+  schedule:
+    - cron: '17 15,19,23 * * *' # 10:17 AM, 2:17 PM, 6:17 PM Eastern
+  workflow_dispatch:
+permissions:
+  contents: write
+  checks: read
+concurrency:
+  group: instagram-backfill
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Find live guides without a carousel
+        id: missing
+        run: |
+          today=$(date -u +%F)
+          missing=""
+          for f in src/content/articles/*.md; do
+            s=$(basename "$f" .md); case "$s" in _*) continue;; esac
+            grep -q -E '^draft: true' "$f" && continue
+            p=$(grep -m1 -E '^published:' "$f" | awk '{print $2}')
+            [ -n "$p" ] && [ "$p" \> "$today" ] && continue
+            [ -f "public/ig/$s/slides.json" ] || missing="$missing,$s"
+          done
+          echo "only=${missing#,}" >> "$GITHUB_OUTPUT"
+          echo "Missing: ${missing#,}"
+      - name: Render them
+        if: steps.missing.outputs.only != ''
+        continue-on-error: true
+        run: |
+          npm ci --no-audit --no-fund
+          npm i --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          node scripts/make-carousels.mjs --only "${{ steps.missing.outputs.only }}"
+      - name: Push the new carousels
+        id: push
+        run: |
+          git add public/ig
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Instagram carousels for older guides"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Wait for the Cloudflare deploy
+        if: env.sha != ''
+        run: |
+          for i in $(seq 1 40); do
+            state=$(gh api repos/${{ github.repository }}/commits/$sha/check-runs \
+              -q '[.check_runs[] | select(.name | startswith("Workers Builds")) | .conclusion] | first // "pending"')
+            echo "attempt $i: $state"
+            if [ "$state" = "success" ]; then exit 0; fi
+            if [ "$state" = "failure" ] || [ "$state" = "cancelled" ]; then echo "Deploy failed."; exit 1; fi
+            sleep 30
+          done
+          echo "Timed out waiting for the deploy."; exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Post the oldest guide not yet on Instagram
+        run: node scripts/post-instagram.mjs --backfill 1
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
