@@ -14,7 +14,7 @@ faq:
   - q: "Does sauna help build muscle?"
     a: "Not directly, based on current evidence. In a 2025 six-week study, athletes who used an infrared sauna after training gained the same muscle as those who did not, though their jump power improved more."
   - q: "Is it better to use a sauna or a cold plunge for recovery?"
-    a: "They do different things. Cold water is mainly used to blunt soreness and inflammation, while heat increases blood flow and loosens tissue. The sauna studies above found less soreness without the concern, raised in some research, that regular cold plunging right after lifting may blunt strength gains. We cover cold plunges separately."
+    a: "They do different things. Cold water is mainly used to blunt soreness and inflammation, while heat increases blood flow and loosens tissue. The sauna studies above found less soreness without the concern, raised in some research, that regular cold plunging right after lifting may blunt strength gains. I cover cold plunges separately."
   - q: "Should I use the sauna right after a workout or later?"
     a: "Right after is how the recovery studies did it. In the 2017 heat study, heat applied immediately after exercise reduced soreness more than heat applied 24 hours later."
 author: Cole Garrison
@@ -26,11 +26,11 @@ hero:
 draft: false
 ---
 
-This guide is based on published studies. Cole uses the sauna at his gym after training, four or more times a week, and his experience is labeled separately below.
+I sit in a sauna after most of my training sessions, so I had a stake in this one. The research supports it more than I expected, though not by as much as the people selling saunas claim. My own experience is in its own section, kept apart from the studies.
 
-## The short answer
+## What the studies measured
 
-A sauna after training is likely to make you feel less sore and may help explosive strength bounce back faster. The evidence comes from small trials, mostly with athletes, so the effect is real but modest.
+A sauna after training will probably make you feel less sore and may help explosive strength bounce back faster. The evidence is from small trials, mostly with athletes, so the effect looks real but modest.
 
 | What was measured | What the studies found |
 | --- | --- |
@@ -58,11 +58,11 @@ The studies point to a few likely reasons, though none of them proves the mechan
 - **Looser tissue.** Heat increases flexibility, which matches the "less stiff" feeling many people report.
 - **Relaxation.** Players in the 2023 trial rated their recovery higher, and feeling recovered affects how you train next.
 
-## Cole's experience
+## What I notice
 
-Cole trains seven days a week and sits in his gym's electric sauna after training, four or more times a week, for about 20 minutes at 180 to 190°F. That is a traditional sauna, much hotter than the infrared saunas in the studies above.
+I train seven days a week and sit in my gym's electric sauna afterward, four or more times a week, for about 20 minutes at 180 to 190°F. That's a traditional sauna and a lot hotter than the infrared ones in the studies above.
 
-In his words, he comes out feeling "loose and less stiff," "clear minded," and finds sleep and recovery easier. That is one person's experience, not a study result, but it lines up with what the 2023 trial measured: less soreness and better perceived recovery.
+I come out loose, less stiff and clear-minded, and recovery and sleep feel easier. That's one person, not a study result. It does line up with what the 2023 trial measured, though: less soreness and better perceived recovery. What I can't tell you is how much of it is the heat and how much is just sitting still for 20 minutes.
 
 ## How to use a sauna for recovery
 

@@ -25,7 +25,7 @@ hero:
 draft: false
 ---
 
-This guide is based on research, not hands-on testing: we compared published price data from manufacturers and home-services cost guides. Ranges vary by region and dealer. Sources are listed at the end.
+The sticker price is the part of a hot tub that people plan for. The wiring, the pad and the monthly bill are the parts that surprise them. I pulled the numbers from manufacturers and home-services cost guides, linked at the end. I haven't bought one, and ranges vary a lot by region and dealer.
 
 ## Total cost at a glance
 

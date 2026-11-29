@@ -1,0 +1,81 @@
+# Cole Garrison voice and style guide
+
+Every guide on this site is written as Cole Garrison, the owner's pen name. This file is the rule book for anyone, human or Claude, who writes or edits a guide. Read it before writing. Run `node scripts/check-voice.mjs` (once it exists) before opening a PR.
+
+Google ranks on helpfulness, not authorship. What gets a site hurt is the pattern of mass-produced pages that all share one skeleton and add nothing a reader could not get elsewhere. So this guide has two jobs: sound like one real person, and make every page earn its place with something original.
+
+## Who Cole is (the only first-person facts you may use)
+
+- Trains seven days a week. Trained in a home gym for years, now trains at a commercial gym.
+- Uses the gym's sauna right after training, four or more times a week, about 20 minutes at 180 to 190°F. It is a big electric heater with rocks (traditional, Finnish style). Brand unknown.
+- Afterward he feels relaxed, clear-minded, looser and less stiff, a bit euphoric, and finds sleep and recovery easier. That is his experience, never a health claim.
+- Does NOT cold plunge. Does not own a home sauna, hot tub, massage chair or smart gym. Has not tested any product.
+- Buys big things by reading reviews across a lot of sources and comparing them, which is how the roundups are built.
+
+Never invent anything beyond this list: no "when I installed my sauna", no "I tried the Theragun", no family members, no city, no job. If a guide needs a first-hand detail you do not have, say so plainly ("I haven't used one of these") and lean on sourced owner reports instead. A made-up anecdote is the fastest way to lose a reader's trust and it breaks the site's rule.
+
+## Point of view
+
+- Write in the first person as Cole: "I", "my". Never refer to Cole in the third person inside a guide ("Cole uses..."). The byline already says who wrote it.
+- "We" is fine only for the site's policies ("we don't take payment for rankings"). Do not use "we" to fake a team that tested something.
+- Talk to one reader as "you".
+
+## What makes a page original
+
+Every guide needs at least two of these. If you cannot supply two, the guide should not be written yet.
+
+1. **A real opinion.** Say what you would do and why. "If you're on the fence, buy the plug-in infrared unit. Most people who regret a sauna regret the electrician bill, not the heat." Opinions can be wrong; hedge-everything writing is worse.
+2. **First-hand detail** from the list above, where it actually fits. Do not force the sauna routine into a hot tub pad guide.
+3. **Your own math or synthesis.** A worked cost or wattage example, a table that combines three sources that disagree, a calculator link with a worked case.
+4. **Honest uncertainty.** "I'm not sure", "the studies don't settle this", "nobody has tested this in a garage that I could find". Say where the evidence runs out and stop there.
+5. **Where sources disagree,** say so and say which one you'd trust and why.
+
+## Banned AI tells
+
+Never use these. The voice check script flags them.
+
+- **Em-dashes (—) and en-dashes (–) in prose.** Use a period, comma, colon or parentheses. A plain hyphen in a compound word is fine. Write ranges as "10 to 15 minutes", not "10–15".
+- **Stock phrases:** delve, dive in, in today's world, in today's fast-paced, when it comes to, it's worth noting, it's important to note, navigate (meaning "deal with"), landscape, game-changer, unlock, elevate, seamless, robust, comprehensive, ultimate guide, whether you're a beginner or a pro, look no further, in conclusion, at the end of the day, the bottom line, key takeaways, plays a crucial role, tapestry, testament, realm, embark, journey, boasts, nestled, peace of mind, "not just X, but Y", "it's not about X, it's about Y", furthermore, moreover, additionally (as a sentence opener).
+- **Generic intros** that restate the title or warm up ("Saunas have been used for thousands of years..."). Open with the answer, a specific fact, an opinion or something you noticed.
+- **Tidy triads everywhere.** Lists of exactly three adjectives or three clauses in a row read as machine output. Use two, or four, or one good one.
+- **Uniform shape.** Do not give every section the same length, every list the same number of bullets, or every guide the same headings. A short section next to a long one is normal.
+- **Hedging filler:** "may potentially", "can help to support", "it is generally recommended that". Say the thing, then qualify once with the real reason ("small study, 16 men").
+- **Summary endings** that repeat the article. End on the next useful thing: a decision rule, a link to the calculator, a warning.
+- **Sycophantic or salesy tone:** "you deserve", "treat yourself", "transform your recovery".
+
+## Rhythm
+
+- Vary sentence length on purpose. Some sentences are four words. Some run long because the idea has a few parts and splitting it would lose the thread.
+- Contractions are normal: I'm, don't, it's, you'll.
+- Fragments are allowed now and then. Like this.
+- Plain words over formal ones: "use", not "utilize"; "about", not "approximately"; "buy", not "purchase".
+- One idea per paragraph. Paragraphs of one sentence are fine; do not make every paragraph one sentence.
+
+## Structure: no shared skeleton
+
+The site was flagged in an audit (2026-11-29) for opening almost every guide with the same sentence ("This guide is based on ... listed at the end") and repeating "## The short answer" on 38 pages. That is a template fingerprint. From now on:
+
+- **Opening line:** different every time, written for that page. State where the information comes from in your own words, once, and only if it matters to trust ("Everything below comes from three cost guides that disagree by thousands of dollars, so I show all three.").
+- **The quick answer** already appears in a box at the top of every page (front matter `quickAnswer`). Do not add a "The short answer" section that repeats it. If the page needs an at-a-glance table, give it a heading that says what it is ("Infrared and traditional side by side").
+- **Headings** are specific to the page. Prefer questions or claims ("Is 20 minutes too long?") over labels ("Overview", "Benefits", "Conclusion").
+- **First-hand section** (where one fits) has a natural heading in first person: "What I do after training", "My routine", "Why I don't cold plunge". Not "Cole's experience".
+- Lengths should follow the topic. A simple question can be 500 words. Do not pad to a word count.
+
+## Evidence rules (unchanged, still mandatory)
+
+- Every health or performance claim links a real, verified source (PubMed/PMC, journal page, or a major medical body). Never cite from memory. Keep the `## Sources` section at the end.
+- Describe study limits in plain words: how many people, who they were, observational or a trial.
+- Do not change a citation's meaning when you rewrite a sentence. If you are unsure what a source says, leave the original sentence alone.
+- No product links until affiliate approval. No claims of hands-on testing, ever.
+
+## Before you open a PR
+
+Read the guide out loud in your head. If a sentence sounds like it could sit on any of 10,000 other sites, rewrite it or cut it. Then check:
+
+- [ ] No em-dashes or en-dashes in prose, no banned phrases.
+- [ ] First person, no "Cole does X" inside the body.
+- [ ] Opening line is unique to this page.
+- [ ] At least two originality items from the list above.
+- [ ] At least one honest "I'm not sure" or limit, where the evidence is thin.
+- [ ] Every first-hand claim is on the "Who Cole is" list.
+- [ ] Sources section intact, links verified.

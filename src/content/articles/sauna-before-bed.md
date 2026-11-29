@@ -24,13 +24,13 @@ hero:
 draft: false
 ---
 
-This guide is based on the sources listed at the end, plus Cole's own routine, labeled as such. Most of the research here is about warm baths, not saunas, and we say so where it matters.
+I sleep better on sauna days. I wanted to know if there's research behind that, and the honest answer is: not much that's specific to saunas. Most of what exists is about warm baths, and I say so where it matters. Sources are at the end.
 
-## The short answer
+## Sauna and sleep in four questions
 
 | Question | What the evidence says |
 | --- | --- |
-| Does a sauna improve sleep? | Plausible, but there are no solid sauna-specific trials in healthy adults that we could find |
+| Does a sauna improve sleep? | Plausible, but there are no solid sauna-specific trials in healthy adults that I could find |
 | What is the best indirect evidence? | A 2019 meta-analysis of warm baths and showers before bed |
 | How long before bed? | 1 to 2 hours, about 90 minutes in the researchers' summary |
 | What can backfire? | Going to bed hot, dehydrated, or after alcohol |
@@ -55,17 +55,17 @@ The flip side matters. A 2012 review by Okamoto-Mizuno and Mizuno in the *Journa
 
 ## What about saunas specifically?
 
-The direct evidence is weak, and we would rather say that than overstate it:
+The direct evidence is weak, and I would rather say that than overstate it:
 
 - **Surveys.** You may see "83% of people sleep better after a sauna." That figure comes from a survey of how people perceive their sleep, not from measured sleep.
 - **Wearable data.** The ring maker Ultrahuman analyzed **180** of its users and found sleep efficiency about **0.9 percentage points** higher on sauna nights. The company called this observational, not causal, and estimated deep sleep was slightly lower.
-- **Trials.** We could not find a published randomized trial of sauna use and sleep in healthy adults.
+- **Trials.** I couldn't find a published randomized trial of sauna use and sleep in healthy adults.
 
 A sauna is also a bigger heat load than a bath. In research reported by the University of Jyväskylä in 2026, heart rate in **50 adults** rose from about **79 to 121 beats per minute** over a 10-minute sauna session, and more humid air raised the load further. That is another reason to leave time to settle before bed.
 
 ## How to try it
 
-If you want to test an evening sauna, this routine follows the warm-bath research. It is our suggestion, not a tested sauna protocol:
+If you want to test an evening sauna, this routine follows the warm-bath research. It is my suggestion, not a tested sauna protocol:
 
 1. **Finish 1 to 2 hours before bed.** Aim for about 90 minutes.
 2. **Keep the session moderate.** 15 to 20 minutes is plenty. See [how long to stay in a sauna](/how-long-should-you-stay-in-a-sauna/).
@@ -78,9 +78,9 @@ Note how long it takes you to fall asleep for a couple of weeks with and without
 
 An evening session is much easier with a sauna at home. Our [best home saunas](/best-home-sauna/) guide compares three models on wiring, heat and price.
 
-## Cole's experience
+## My own experience
 
-Cole uses his gym's sauna **four or more times a week**, for about **20 minutes at 180 to 190°F**, right after training rather than at night. He says he **falls asleep more easily** on those days. That is one person's experience, and training itself affects sleep, so it does not show what the sauna alone does.
+I use the gym sauna **four or more times a week**, about **20 minutes at 180 to 190°F**, right after training, not at night. I **fall asleep more easily** on those days. But I also train on those days, and training affects sleep too, so I can't separate the two. Take it as a hint, not proof.
 
 For the wider evidence on heat and health, see our guide to [sauna benefits](/sauna-benefits/). New to saunas? Start with [how to use a sauna](/how-to-use-a-sauna/).
 

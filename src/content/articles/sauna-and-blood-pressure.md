@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the studies listed at the end. It is general information, not medical advice. If you have high or low blood pressure, or take medication for it, talk to your doctor before using a sauna.
+The blood pressure research is some of the more interesting sauna science, because there are both short-term lab measurements and a 25-year follow-up. It's also an area where you should talk to your doctor before trying anything, especially if you take blood pressure medication. This is general information, not medical advice. Studies are at the end.
 
-## The short answer
+## What the research shows, in brief
 
 | Question | What the research shows |
 | --- | --- |
@@ -87,9 +87,9 @@ Practical steps that follow from the studies above:
 4. **Drink water.** You lose fluid through sweat, and dehydration lowers blood pressure further.
 5. **Do not stop medication** or change your treatment because of sauna use.
 
-## Cole's experience
+## What I can and can't tell you
 
-Cole uses his gym's sauna **four or more times a week**, for about **20 minutes at 180 to 190°F**, right after training. He has not measured his blood pressure before and after, so this guide does not include a personal blood pressure claim.
+I use the gym sauna **four or more times a week**, about **20 minutes at 180 to 190°F**, after training. I haven't measured my blood pressure before and after, so I won't make a personal claim either way. If I did, it would be a sample of one.
 
 For the full picture of what sauna research shows, see our guide to [sauna benefits](/sauna-benefits/), and for the temperatures used in these studies, see [how hot should a sauna be](/how-hot-should-a-sauna-be/).
 

@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on heater manufacturers' sizing and construction guidance and published cost data, listed at the end. Cole trained in a home gym for years before moving to a commercial gym, and now uses a sauna at his gym. He has not built a garage sauna, so this is a planning guide, not a build log.
+I haven't built a garage sauna. I trained in a garage-style home gym for years and I use a sauna at my gym most days, and putting the two together is the obvious idea. So this is a planning guide, not a build log. The sizing rules come from heater manufacturers and the costs from published guides, all linked at the end.
 
-## The short answer
+## The key decisions at a glance
 
 | Decision | Typical choice |
 | --- | --- |
@@ -102,7 +102,7 @@ A garage often already holds a home gym, and a sauna right after training is an 
 
 ## Sources
 
-Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. We name them here but do not link to them until we can recommend specific products.
+Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. I name them here but won't link to them until I can recommend specific products.
 
 
 - [Harvia: How do I select the correct heater power](https://support.harvia.com/hc/en-gb/articles/22158995674524-How-do-I-select-the-correct-heater-power) (1 kW per cubic meter, 1.2 m³ per m² of cold surface)

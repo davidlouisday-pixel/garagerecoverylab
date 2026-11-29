@@ -26,16 +26,16 @@ pin: /pins/cold-plunge-chart.png
 draft: false
 ---
 
-This guide is based on published studies and reviews, listed at the end. Cole does not cold plunge himself, so nothing here is first-hand.
+Nobody I could find agrees on one "right" cold plunge temperature, and I don't plunge myself, so I wanted to see what temperatures the studies actually used. That's a different question from what influencers recommend, and the answers don't always match. Every study is linked at the end.
 
-## The short answer
+## Temperatures and times the studies used
 
 | Goal | Temperature in the research | Time in the research |
 | --- | --- | --- |
 | Less muscle soreness after hard exercise | 52 to 59°F (11 to 15°C) | 11 to 15 minutes |
 | "Cold water immersion" in the Cochrane review | Below 59°F (15°C) | Varied by trial |
 | Habit of experienced winter swimmers | Cold open water | About 11 minutes per week in total |
-| Starting out (our suggestion, not a study dose) | 55 to 60°F | 1 to 3 minutes |
+| Starting out (my suggestion, not a study dose) | 55 to 60°F | 1 to 3 minutes |
 
 ![Chart of cold plunge research: 52 to 59°F and 11 to 15 minutes best for soreness, winter swimmers about 11 minutes a week, beginners 1 to 3 minutes, wait after lifting](/pins/cold-plunge-chart.png)
 
@@ -70,7 +70,7 @@ An hour at 57°F in a lab is far beyond a normal home plunge. The point is that 
 
 ## A sensible way to start
 
-The research above was done on healthy, supervised volunteers. For a home plunge, this is a cautious starting point (our suggestion, not a study protocol):
+The research above was done on healthy, supervised volunteers. For a home plunge, this is a cautious starting point (my suggestion, not a study protocol):
 
 1. **Start around 55 to 60°F** for **1 to 3 minutes**.
 2. **Breathe slowly** through the first moments. The initial gasp and fast breathing are the most dangerous part.
@@ -92,7 +92,7 @@ Practical rules that follow from that:
 
 ## If you lift weights
 
-Timing matters more than temperature here. A 2015 study found that regular cold plunges straight after strength training reduced gains in muscle size and strength. We cover that, and the other claimed benefits, in our guide to [cold plunge benefits](/cold-plunge-benefits/).
+Timing matters more than temperature here. A 2015 study found that regular cold plunges straight after strength training reduced gains in muscle size and strength. I cover that, and the other claimed benefits, in our guide to [cold plunge benefits](/cold-plunge-benefits/).
 
 ## Sources
 

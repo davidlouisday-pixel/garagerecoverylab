@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on the research and safety sources listed at the end. Cole has not reviewed a massage chair hands-on, so there is no first-hand section here.
+I don't own a massage chair and I've never sat in one long enough to judge it, so I won't pretend otherwise. What I can do is read the research and the safety warnings, which turn out to be more specific than the marketing. Everything is linked at the end.
 
-## The short answer
+## What the evidence says, question by question
 
 | Question | What the evidence says |
 | --- | --- |

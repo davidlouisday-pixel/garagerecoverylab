@@ -9,7 +9,7 @@ faq:
   - q: "Is an infrared sauna as good as a traditional sauna?"
     a: "They deliver heat differently rather than one being better. Infrared warms your body directly at lower air temperatures, while a traditional sauna heats the air to 150°F or more. Research claiming infrared has superior health benefits is still inconclusive, so choose on the experience, install and running cost you prefer."
   - q: "Which sauna is cheaper to run?"
-    a: "Infrared is usually cheaper. A typical two-person infrared unit draws about 1.5 to 1.7 kW, while a two-person traditional heater is about 4.5 kW and needs 30 to 40 minutes to preheat. Our estimate is roughly $0.20 to $0.30 per infrared session versus $0.50 to $0.70 for traditional at 18 cents per kWh."
+    a: "Infrared is usually cheaper. A typical two-person infrared unit draws about 1.5 to 1.7 kW, while a two-person traditional heater is about 4.5 kW and needs 30 to 40 minutes to preheat. My estimate is roughly $0.20 to $0.30 per infrared session versus $0.50 to $0.70 for traditional at 18 cents per kWh."
   - q: "Can I plug a sauna into a regular outlet?"
     a: "Many one- and two-person infrared saunas run on a standard 120V, 15 or 20 amp circuit. Traditional saunas almost always need a dedicated 240V circuit installed by an electrician."
   - q: "How long does each type take to heat up?"
@@ -25,9 +25,9 @@ hero:
 draft: false
 ---
 
-This guide is based on research, not hands-on testing: we compared manufacturer specifications, published cost data and medical guidance. Sources are listed at the end.
+I use a traditional sauna, so I'm biased toward heat and steam. That said, I'd tell most people buying their first home sauna to look hard at infrared, mostly because of the wiring. I haven't tested either type at home; the numbers come from spec sheets, cost data and medical guidance listed at the end.
 
-## The short version
+## Infrared and traditional side by side
 
 | | Infrared sauna | Traditional sauna |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ This guide is based on research, not hands-on testing: we compared manufacturer 
 | Typical price | About $1,500 to $7,000 | Kits from a few thousand; built-in rooms $10,000+ |
 | Est. energy per session* | $0.20 to $0.30 | $0.50 to $0.70 |
 
-*Our estimate: a 1.6 kW infrared unit running 45 minutes uses about 1.2 kWh; a 4.5 kW traditional heater preheating for 35 minutes and cycling through a 30-minute session uses about 3 to 4 kWh. Priced at the U.S. average residential rate of about 18 cents per kWh. Your rate may be higher or lower.
+*My estimate: a 1.6 kW infrared unit running 45 minutes uses about 1.2 kWh; a 4.5 kW traditional heater preheating for 35 minutes and cycling through a 30-minute session uses about 3 to 4 kWh. Priced at the U.S. average residential rate of about 18 cents per kWh. Your rate may be higher or lower.
 
 ## How each one heats you
 
@@ -51,7 +51,7 @@ That difference drives everything else on this page: temperature, install, runni
 
 ## Install and electrical: the deciding factor for many buyers
 
-This is where people get surprised.
+This is the part I'd think about before anything else.
 
 - **Infrared:** many one- and two-person units plug into a standard 120V, 15 amp outlet. Larger three- and four-person cabins often need a dedicated 20 amp or 240V circuit. Check the spec sheet before you order.
 - **Traditional:** a two-person room with a 4.5 kW heater typically needs a dedicated 240V circuit (about 19 amps). Bigger rooms use 6 to 9 kW heaters. Plan on hiring a licensed electrician, and budget for a panel upgrade if your panel is already full.
@@ -60,7 +60,7 @@ If you rent, have an older electrical panel, or want the sauna in a spare bedroo
 
 ## The experience
 
-People who grew up with Finnish saunas often find infrared underwhelming: the air is cooler and there is no steam. People who dislike intense heat often find infrared easier to stay in for 20 to 30 minutes.
+People who grew up with Finnish saunas often find infrared underwhelming: the air is cooler and there's no steam. I suspect I would too. People who dislike intense heat often find infrared easier to stay in for 20 to 30 minutes, and that's a real advantage if it means you actually use it.
 
 Traditional saunas also suit groups and social use better, since the whole room is hot. Infrared panels heat what is in front of them, so seat position matters.
 
@@ -86,7 +86,7 @@ Talk to your doctor first if you are pregnant, trying to conceive, have a heart 
 
 **Hybrid saunas** combine a traditional heater with infrared panels. They cost more but let you switch between both experiences.
 
-Read [how we evaluate saunas](/how-we-test/) for the criteria we use in our reviews.
+My research criteria are on [how I research](/how-we-test/).
 
 For specific models on each side, see our [best home saunas](/best-home-sauna/) guide.
 

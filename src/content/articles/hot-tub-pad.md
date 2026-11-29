@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on three hot tub makers' published installation guides: Master Spas, Caldera Spas and Bullfrog Spas, listed at the end. We have not poured a hot tub pad ourselves. Your tub's own installation manual is the one that counts for its warranty, so read it before you build.
+I haven't poured a hot tub pad. What I did was read the installation guides from three makers, Master Spas, Caldera and Bullfrog, and they agree more than I expected. Your own tub's manual is the one that counts for its warranty, so read it before you build.
 
-## The short answer
+## Which bases work
 
 | Base | Works? | Notes |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ Both Master Spas and Caldera say to have a **contractor or structural engineer**
 
 ## Cost and upkeep
 
-The base adds to the price of the tub itself. We cover the full picture in [how much a hot tub costs](/how-much-does-a-hot-tub-cost/). Once it is in, see our [hot tub maintenance](/hot-tub-maintenance/) routine for keeping the water safe.
+The base adds to the price of the tub itself. I cover the full picture in [how much a hot tub costs](/how-much-does-a-hot-tub-cost/). Once it is in, see our [hot tub maintenance](/hot-tub-maintenance/) routine for keeping the water safe.
 
 ## Sources
 

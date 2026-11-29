@@ -5,7 +5,7 @@ description: "Most garage gyms use 3/4-inch rubber stall mats, about 100 pounds 
 type: guide
 category: garage-gym
 targetKeyword: garage gym flooring
-quickAnswer: "For most garage gyms, 3/4-inch rubber stall mats are the best value: each 4 by 6 foot mat covers 24 square feet, weighs about 100 pounds and cost about $60 to $65 when we checked. They protect concrete and cut noise from dropped weights. Interlocking rubber tiles are easier to handle and look neater, rolls give fewer seams, and foam tiles are not suitable for free weights."
+quickAnswer: "For most garage gyms, 3/4-inch rubber stall mats are the best value: each 4 by 6 foot mat covers 24 square feet, weighs about 100 pounds and cost about $60 to $65 when I checked. They protect concrete and cut noise from dropped weights. Interlocking rubber tiles are easier to handle and look neater, rolls give fewer seams, and foam tiles are not suitable for free weights."
 faq:
   - q: "What is the best flooring for a garage gym?"
     a: "For free weights, 3/4-inch rubber is the usual choice. Horse stall mats are the cheapest way to get it. Interlocking rubber tiles cost more but are lighter to handle and fit together neatly. Greatmats says foam tiles cannot be used with free weights."
@@ -24,9 +24,9 @@ hero:
 draft: false
 ---
 
-This guide is based on manufacturer specifications and published reviews, checked on November 27, 2026, and listed at the end. Cole trained in a home gym for years before moving to a commercial gym. We have not tested the specific mats named here.
+I trained in a home gym for years, and flooring is the part I'd tell anyone to get right first, because a dropped plate on bare concrete is expensive in two directions. I haven't tested the specific mats named here. The specs and reviews I used were checked on November 27, 2026, and are listed at the end.
 
-## The short answer
+## The four main options
 
 | Option | Thickness | Good for | Watch out for |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ A garage slab is hard on dropped weights, hard on the weights themselves, and lo
 
 This is what most garage gyms use, because it is the cheapest way to get thick rubber.
 
-From the listings we checked:
+From the listings I checked:
 
 - **Size:** 4 by 6 feet, **24 square feet** per mat
 - **Thickness:** 3/4 inch
@@ -77,7 +77,7 @@ Foam puzzle tiles are fine for stretching or bodyweight work, but Greatmats says
 | Half a bay, 10 x 20 ft | 200 | 9 |
 | Two-car bay, 20 x 20 ft | 400 | 17 |
 
-Add one or two mats for cuts and edges. These counts are our arithmetic from the 24 square feet per mat.
+Add one or two mats for cuts and edges. These counts are my arithmetic from the 24 square feet per mat.
 
 ## How to lay stall mats
 
@@ -96,13 +96,13 @@ Mats alone take a lot of punishment from repeated heavy deadlifts. Many lifters 
 
 If your garage also holds a cold plunge or sauna, keep gym mats out of the wet zone or use drainable mats there. Our [garage gym ideas](/garage-gym-ideas/) guide covers layouts, and the [garage sauna](/garage-sauna/) guide covers building a sauna next to the gym.
 
-## About Cole
+## Where this comes from
 
-Cole trained in a home gym for years before moving to a commercial gym, and now trains seven days a week. This guide is based on the sources below, not a hands-on test of these mats.
+I trained at home for years before moving to a commercial gym, and I still train seven days a week. The recommendations here come from the sources below, not from a hands-on test of these exact mats.
 
 ## Sources
 
-Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. We name them here but do not link to product pages until we can recommend specific products.
+Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. I name them here but won't link to product pages until I can recommend specific products.
 
 - Garage Gym Reviews: Tractor Supply 3/4-inch rubber stall mats (size, weight, price, pros and cons)
 - Greatmats: Sundance 3/4-inch 4x6 rubber stall mat (specs, price, odor, cutting)

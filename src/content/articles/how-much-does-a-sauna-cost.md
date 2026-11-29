@@ -26,9 +26,9 @@ hero:
 draft: false
 ---
 
-This guide is based on published cost data from three home-services cost guides and list prices from retailer pages, checked on November 27, 2026. We have not bought these saunas. Prices change often, and saunas go on sale frequently, so treat model prices as a guide.
+Three big cost guides put the typical home sauna anywhere from $2,500 to $10,000, which is not a helpful range. Below I show where they agree, where they don't, and what actually moves the price. Sources and retailer prices were checked on November 27, 2026. I haven't bought these saunas, and they go on sale constantly, so treat model prices as a snapshot.
 
-## The short answer
+## Cost by sauna type
 
 | Sauna type | Typical cost | Notes |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ Across all types, HomeGuide puts the typical installed cost at **$3,000 to $10,0
 
 ### 1. The sauna itself
 
-Real list prices give a better feel than ranges. These are regular (non-sale) prices we checked for popular outdoor barrel and cabin saunas:
+Real list prices give a better feel than ranges. These are regular (non-sale) prices I checked for popular outdoor barrel and cabin saunas:
 
 | Model | Size | Heater | List price |
 | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Real list prices give a better feel than ranges. These are regular (non-sale) pr
 
 Two things change the real price a lot:
 
-- **Sales.** When we checked, both retailers selling Almost Heaven had Black Friday discounts of 10 to 30%. The Watoga was $4,665 instead of $5,184.
+- **Sales.** When I checked, both retailers selling Almost Heaven had Black Friday discounts of 10 to 30%. The Watoga was $4,665 instead of $5,184.
 - **What is included.** Some saunas come with a heater, and some do not. Shipping can add hundreds of dollars. The Watoga listing added $699 for freight.
 
 ### 2. The heater
@@ -111,7 +111,7 @@ These combine the figures above. They are estimates, not quotes.
 
 ## How to spend less
 
-1. **Buy during a sale.** Discounts of 10 to 30% were common when we checked.
+1. **Buy during a sale.** Discounts of 10 to 30% were common when I checked.
 2. **Go infrared** if you do not need traditional heat, to skip the 240V circuit.
 3. **Put it close to your panel.** Shorter wire runs cost less.
 4. **Assemble a kit yourself,** but hire a licensed electrician for the heater connection.
@@ -120,7 +120,7 @@ For our current picks, see [best home saunas](/best-home-sauna/).
 
 ## Sources
 
-Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. We name them here but do not link to them until we can recommend specific products.
+Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. I name them here but won't link to them until I can recommend specific products.
 
 
 - [HomeGuide: How much does a sauna cost?](https://www.homeguide.com/costs/sauna-cost) (installed costs by type, heater, electrical, labor and running costs)

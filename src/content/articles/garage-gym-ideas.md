@@ -24,7 +24,7 @@ hero:
 draft: false
 ---
 
-Cole trained in a home gym for years before moving to a commercial gym, and still trains seven days a week. This guide covers how to plan a garage gym. It is not a product review, and it does not recommend specific brands.
+I trained in a home gym for years before moving to a commercial gym, and I still train every day. If I set one up again, this is how I'd plan it. It isn't a product review and I don't recommend specific brands here.
 
 ## Start with what the training needs
 
@@ -92,9 +92,9 @@ Garages get cold in winter and hot in summer. A few things make training in one 
 
 Buying in that order means every step makes the gym more useful, and you never own a sauna before you own a barbell.
 
-## About Cole
+## Where this advice comes from
 
-Cole trained in a home gym for years, and now trains at a commercial gym seven days a week, using the sauna there after training four or more times a week. The ideas above are general planning advice, not a tour of his setup.
+I trained at home for years and now train at a commercial gym seven days a week, using the sauna there after most sessions. The ideas above are general planning advice, not a tour of my old setup.
 
 ## Sources
 
