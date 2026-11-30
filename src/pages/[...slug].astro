@@ -1,6 +1,6 @@
 ---
 // Renders every published article at /<slug>/.
-import { getCollection, render } from 'astro:content';
+import { getCollection, getEntries, render } from 'astro:content';
 import { isLive } from '../data/live';
 import Base from '../layouts/Base.astro';
 import Disclosure from '../components/Disclosure.astro';
@@ -10,6 +10,7 @@ import Faq from '../components/Faq.astro';
 import AuthorBox from '../components/AuthorBox.astro';
 import RelatedGuides from '../components/RelatedGuides.astro';
 import Hero, { pexelsSrc } from '../components/Hero.astro';
+import { authorRef, breadcrumbs, itemList, ids } from '../data/schema';
 import { typeLabel, fmtDate } from '../data/labels';
 import { categories, tempOf } from '../data/categories';
 
@@ -26,18 +27,38 @@ const cat = categories.find((c) => c.key === d.category);
 const toc = headings.filter((h) => h.depth === 2);
 const temp = tempOf(d.category);
 
+const site = Astro.site!;
+const images = [d.hero && pexelsSrc(d.hero.pexelsId), d.pin && new URL(d.pin, site).toString()].filter(Boolean);
 const jsonLd: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: d.title,
     description: d.description,
+    ...(images.length && { image: images }),
     datePublished: d.published.toISOString(),
     dateModified: d.updated.toISOString(),
-    author: { '@type': 'Person', name: d.author },
+    inLanguage: 'en-US',
+    author: authorRef(site, d.author),
+    publisher: { '@id': ids(site).org },
+    isPartOf: { '@id': ids(site).website },
     mainEntityOfPage: url,
+    ...(cat && { articleSection: cat.title }),
+    keywords: d.targetKeyword,
+    // The quick-answer box and headings are the parts a voice or AI answer should read.
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.quick .answer'] },
   },
+  breadcrumbs(site, [
+    { name: 'Home', path: '/' },
+    ...(cat ? [{ name: cat.title, path: `/${cat.slug}/` }] : []),
+    { name: d.title, path: `/${entry.id}/` },
+  ]),
 ];
+if (d.products.length) {
+  const items = await getEntries(d.products);
+  const names = items.map((p) => (p.data.name.startsWith(p.data.brand) ? p.data.name : `${p.data.brand} ${p.data.name}`));
+  jsonLd.push(itemList(d.title, names));
+}
 if (d.faq.length) {
   jsonLd.push({
     '@context': 'https://schema.org',

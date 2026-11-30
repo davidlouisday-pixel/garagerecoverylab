@@ -33,7 +33,17 @@ The CDC's guidance for adults is a useful target for what a home gym should make
 - **At least 150 minutes a week** of moderate aerobic activity, or 75 minutes of vigorous activity
 - **At least 2 days a week** of muscle-strengthening work that hits all the major muscle groups: **legs, hips, back, abdomen, chest, shoulders and arms**
 
-A barbell, rack and bench cover the strength side on their own. Squats and deadlifts train legs, hips and back. Bench and overhead presses train chest, shoulders and arms. Rows and chin-ups cover the upper back. Everything else in a garage gym is a convenience or an extra.
+A barbell, rack and bench cover the strength side on their own. Squats and deadlifts train the legs and hips, plus the back. Bench and overhead presses train chest, shoulders and arms. Rows and chin-ups cover the upper back. Everything else in a garage gym is a convenience or an extra.
+
+## The three layouts side by side
+
+| Layout | Space it takes | What it adds |
+|---|---|---|
+| One-wall setup | One wall, often beside a parked car | Rack, bar, plates, a bench that tucks away, rubber floor |
+| Full-bay gym | A whole garage bay | Deadlift platform, a cardio machine, dumbbells, pull-up bar |
+| Gym plus recovery corner | A bay plus about 4 by 6 feet for a two-person sauna | Sauna or cold plunge, usually a new 240V circuit for a traditional heater |
+
+Pick by the space you can give up for good, not the space you have on a Saturday.
 
 ## Idea 1: the one-wall setup
 
@@ -84,7 +94,7 @@ Garages get cold in winter and hot in summer. A few things make training in one 
 ## What to buy first
 
 1. **Flooring.** Protects everything else.
-2. **Rack, barbell and plates.** The core of the gym.
+2. **A rack, then a barbell with plates.** The core of the gym.
 3. **Adjustable bench.** Adds pressing and rows.
 4. **Storage.** Plates and bars off the floor.
 5. **Conditioning.** A rower or bike for the aerobic minutes.

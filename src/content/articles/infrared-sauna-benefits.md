@@ -28,10 +28,15 @@ I use a traditional rock-heater sauna, not an infrared one, so I have nothing fi
 
 ## What infrared has (and hasn't) been shown to do
 
-- **Best evidence for infrared:** small trials in people with heart failure and other cardiovascular conditions, chronic pain, chronic fatigue and a few other conditions, mostly with positive results.
-- **Some evidence:** small post-workout recovery trials.
-- **Not shown for infrared:** the large long-term findings on heart disease, dementia and stroke. Those came from traditional saunas.
-- **Safety:** side effects reported in studies were mostly mild, such as heat discomfort.
+| Claim | Studied in infrared saunas? | How strong |
+|---|---|---|
+| Helps heart failure and other heart conditions | Yes, mostly far-infrared, often in hospital patients | Small trials, mostly positive |
+| Eases chronic pain, fatigue or fibromyalgia | Yes | Small trials, mostly positive |
+| Speeds recovery after training | Two small Finnish trials (2015, 2023) | Mixed to modest |
+| Lowers long-term risk of cardiac death, dementia or stroke | No | Those numbers come from traditional saunas |
+| Safe for most healthy adults | Side effects in studies were mostly mild heat discomfort | Reasonable, with the usual cautions below |
+
+Real evidence, then. Small, though, and none of it decades long.
 
 ## How infrared differs
 

@@ -5,7 +5,7 @@ description: "Regular sauna use is linked to fewer colds and less pneumonia, but
 type: guide
 category: sauna
 targetKeyword: sauna when sick
-quickAnswer: "The research is about prevention, not cure. A small 1990 trial found people who used a sauna regularly had about half as many colds in the last three months of the study, and Finnish cohort data link 2 or more sessions a week with lower pneumonia risk. No good study shows a sauna shortens a cold you already have. With a mild head cold, a short, cooler session is usually fine; with a fever, body aches, vomiting or diarrhea, skip it."
+quickAnswer: "The research is about prevention, not cure. In a small 1990 trial, regular sauna users had about half as many colds over the final three months, and Finnish cohort data link 2 or more sessions a week with lower pneumonia risk. No good study shows it shortens a cold you already have. With a mild head cold a short, cooler session is usually fine, but skip it with a fever, body aches, vomiting or diarrhea."
 faq:
   - q: "Is it good to sit in a sauna when you have a cold?"
     a: "There is no solid evidence that it shortens a cold. Many people find warm air eases a stuffy nose. If you only have mild head-cold symptoms, a short session at a lower temperature is reasonable. Stop if you feel dizzy or worse."
@@ -48,7 +48,7 @@ In 1990, Edzard Ernst and colleagues published a small trial in *Annals of Medic
 - In the **last three months**, the sauna group had roughly **half as many** colds as the controls.
 - Colds lasted about as long and felt about as bad in both groups.
 
-The authors' own conclusion was careful: regular sauna use "probably" reduces colds, and more studies are needed. Ernst later noted that the trial was small and was not randomized. Treat it as a hint, not proof.
+The authors' own conclusion was careful: regular sauna use "probably" reduces colds, and more studies are needed. Ernst later noted that the trial was small and was not randomized. Treat it as a hint. Not proof.
 
 ### The Finnish pneumonia and lung disease data
 
@@ -57,11 +57,11 @@ The Kuopio Ischaemic Heart Disease Risk Factor Study (KIHD) followed middle-aged
 - **Pneumonia.** Among **2,210 men** aged 42 to 61, followed for a median of **25.6 years**, there were **375** hospital-diagnosed cases of pneumonia. Compared with men who used a sauna once a week or less, the risk was **31 percent lower** with 2 to 3 sessions a week and **44 percent lower** with 4 or more, after adjusting for major risk factors (hazard ratios 0.69 and 0.56).
 - **Respiratory disease overall** (COPD, asthma or pneumonia). Among **1,935 men**, the risk was **27 percent lower** with 2 to 3 sessions a week and **41 percent lower** with 4 or more (hazard ratios 0.73 and 0.59).
 
-These are observational findings in Finnish men using traditional saunas. Men who use a sauna often may differ in other ways, and the researchers adjusted for what they could measure. It shows a link, not cause and effect.
+These are observational findings in Finnish men using traditional saunas. Men who use a sauna often may differ in other ways, and the researchers adjusted for what they could measure. It shows a link, not cause and effect. Still, it's the best long-term data there is.
 
 ## Using a sauna when you are already sick
 
-I couldn't find a good trial testing whether a sauna helps once a cold has started. So the practical advice comes down to how sick you are.
+I couldn't find a good trial testing whether a sauna helps once a cold has started. So the practical advice comes down to how sick you are. Here's how I'd split it.
 
 ### Probably fine: a mild head cold
 
