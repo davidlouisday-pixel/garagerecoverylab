@@ -39,6 +39,9 @@ const articles = defineCollection({
     published: z.coerce.date(),
     updated: z.coerce.date(),
     draft: z.boolean().default(true),
+    // Human review record (VOICE.md "Human review"). `added` says what the reviewer checked, fixed or
+    // contributed. Not shown on the page; scripts/check-voice.mjs enforces it.
+    review: z.object({ by: z.string(), date: z.coerce.date(), added: z.string() }).optional(),
     // Header photo from Pexels (free commercial license). Mood shots only, never shown as a specific product.
     hero: z.object({ pexelsId: z.number(), alt: z.string() }).optional(),
     // Our own tall Pinterest graphic in public/pins/ (made by scripts/make-pins.mjs). Used as the RSS image when set.

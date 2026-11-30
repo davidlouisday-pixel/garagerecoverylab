@@ -17,7 +17,7 @@ faq:
     a: "Start with one or two short sessions a week, 5 to 10 minutes each at the lower end of the temperature range. Add sessions before you add heat or time."
 author: Cole Garrison
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 hero:
   pexelsId: 17227605
   alt: "A cozy wooden sauna interior with empty benches"
@@ -40,37 +40,19 @@ If you are starting out, one or two sessions a week is plenty. If you are alread
 
 Almost all of the frequency data comes from one long-running project: the **Kuopio Ischemic Heart Disease Risk Factor study** in eastern Finland. Researchers recorded how often middle-aged men used a sauna, then followed them for 20 years or more. In the main paper, the average participant went about **2 times a week** for about **14 minutes**, at an average of about **174°F**.
 
-Here is what the papers found when they compared frequent users with once-a-week users.
+The question this page cares about is narrower than "is sauna good for you". It's whether the middle group, 2 to 3 sessions, gets you most of the way, or whether the gains only show up near daily use. The papers answer that differently depending on the outcome.
 
-### Heart: sudden cardiac death
+### Outcomes where only the top group stood out
 
-In **2,315 men** followed for a median of **20.7 years**, 4 to 7 sessions a week was linked to about a **63% lower risk of sudden cardiac death** than one session a week (*JAMA Internal Medicine*, 2015). Fatal heart disease and death from any cause followed the same pattern.
+For sudden cardiac death, dementia and stroke, the headline numbers all belong to the **4 to 7 sessions** group: a 63% lower risk of sudden cardiac death (*JAMA Internal Medicine*, 2015), 66% lower dementia risk (*Age and Ageing*, 2017) and 61% fewer strokes in a 2018 follow-up that, unusually for this series, included women. Each of those is one long-term result, mostly in Finnish men, and this page is about frequency, so I'm not going to walk through them one by one.
 
-### Brain: dementia
+Blood pressure is the clearest case of "more is where it shows up". Among **1,621 men** who started without high blood pressure and were tracked for a median **24.7 years**, the near-daily group had a hazard ratio of **0.54**, roughly 46% lower risk, and it survived extra adjustment. The 2 to 3 sessions group came in at **0.76**, but its confidence interval crossed 1, so the study can't say it was any different from once a week (*American Journal of Hypertension*, 2017).
 
-In the same men, 4 to 7 sessions a week was linked to a **66% lower risk of dementia** and a **65% lower risk of Alzheimer's disease** (*Age and Ageing*, 2017).
+### Outcomes where 2 to 3 sessions already counted
 
-### Blood pressure
+Lungs are the exception. In **1,935 men** followed for a median **25.6 years**, the 2 to 3 sessions group had about **27% fewer** hospital-diagnosed respiratory illnesses (COPD, asthma, pneumonia) than men who went once a week or less. Going 4 or more times moved that to about **41% fewer**. A second look at **2,210 men** put pneumonia risk about **31% lower** at 2 to 3 sessions and **44% lower** at 4 or more, after adjusting for major risk factors.
 
-In **1,621 men** without high blood pressure at the start, followed for a median of **24.7 years**:
-
-- **4 to 7 sessions a week** was linked to about **46% lower risk** of developing high blood pressure (hazard ratio 0.54), and the link held after further adjustment.
-- **2 to 3 sessions a week** showed a smaller reduction that was **not statistically clear** (hazard ratio 0.76, with a confidence interval that crossed 1).
-
-That second point matters. In this study, the benefit only clearly showed up in the most frequent group (*American Journal of Hypertension*, 2017).
-
-### Lungs: respiratory illness and pneumonia
-
-In **1,935 men** followed for a median of **25.6 years**, compared with once a week or less:
-
-- **2 to 3 sessions a week** was linked to about **27% fewer** hospital-diagnosed respiratory illnesses such as COPD, asthma and pneumonia.
-- **4 or more** sessions a week was linked to about **41% fewer**.
-
-A separate analysis of **2,210 men** found about **31% lower pneumonia risk** at 2 to 3 sessions and **44% lower** at 4 or more, after adjusting for major risk factors.
-
-### Stroke
-
-In **1,628 men and women** aged 53 to 74 followed for 15 years, 4 to 7 sessions a week was linked to people being **61% less likely to have a stroke** than once-a-week users, according to the University of Eastern Finland. This is one of the few results in the series that included women.
+So if you can only manage two or three a week, the research doesn't say you're wasting your time. It says the largest associations sit in the near-daily group, and for blood pressure that's the only group where one showed up clearly.
 
 ## What this does not prove
 
