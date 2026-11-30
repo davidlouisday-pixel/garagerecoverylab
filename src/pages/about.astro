@@ -1,8 +1,11 @@
 ---
 // Bio uses only facts the owner confirmed (2026-11-26). Add a photo when one exists; keep every claim true.
 import Page from '../layouts/Page.astro';
+import { authorPerson } from '../data/schema';
+const person = authorPerson(Astro.site!);
+const jsonLd = [person, { '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: { '@id': person['@id'] }, url: person.url }];
 ---
-<Page title="About GarageRecoveryLab" description="Who runs GarageRecoveryLab, what we cover, and how we stay independent.">
+<Page title="About GarageRecoveryLab" description="Who runs GarageRecoveryLab, what we cover, and how we stay independent." jsonLd={jsonLd}>
   <p>GarageRecoveryLab helps people buy expensive home recovery equipment without regret: saunas, cold plunges, hot tubs, swim spas, massage chairs, and the garage gym gear that goes with them.</p>
   <h2>Why this site exists</h2>
   <p>Most "best sauna" lists are written by retailers selling the products or by publishers who never mention running costs, wiring, or what happens when a heater fails in year three. We focus on the questions buyers actually ask before spending $3,000 to $15,000.</p>

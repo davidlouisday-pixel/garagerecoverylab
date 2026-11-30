@@ -1,9 +1,9 @@
 ---
 import Base from './Base.astro';
-interface Props { title: string; description: string; updated?: string }
-const { title, description, updated } = Astro.props;
+interface Props { title: string; description: string; updated?: string; jsonLd?: Record<string, unknown>[] }
+const { title, description, updated, jsonLd } = Astro.props;
 ---
-<Base title={title} description={description}>
+<Base title={title} description={description} jsonLd={jsonLd}>
   <article class="container page">
     <h1>{title}</h1>
     {updated && <p class="label updated">Last updated {updated}</p>}

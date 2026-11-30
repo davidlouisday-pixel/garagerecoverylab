@@ -5,7 +5,7 @@ description: "One 30-minute sauna session lowered blood pressure in a 2018 study
 type: guide
 category: sauna
 targetKeyword: sauna and blood pressure
-quickAnswer: "In a 2018 study of 102 adults, a 30-minute traditional sauna session at about 163°F lowered average blood pressure from 137/82 to 130/75 mmHg, and systolic pressure was still lower 30 minutes later. In a Finnish study that followed 1,621 men for a median of 24.7 years, 4 to 7 sessions a week was linked to about half the risk of developing high blood pressure. That is an association, not proof, and people with uncontrolled blood pressure should check with a doctor first."
+quickAnswer: "A single 30-minute sauna session at about 163°F lowered average blood pressure from 137/82 to 130/75 mmHg in a 2018 study of 102 adults, and it was still lower 30 minutes later. A Finnish study that followed 1,621 men for a median of 24.7 years linked 4 to 7 sessions a week with about half the risk of high blood pressure. That is an association, not proof. If yours is uncontrolled, ask a doctor first."
 faq:
   - q: "Does a sauna lower blood pressure?"
     a: "Temporarily, yes, in the research so far. In a 2018 study, average blood pressure fell from 137/82 to 130/75 mmHg right after a 30-minute session. Systolic pressure was still about 130 mmHg 30 minutes later, while diastolic had mostly returned to its starting level."
@@ -46,7 +46,7 @@ The clearest direct evidence comes from a 2018 study in the *Journal of Human Hy
 | Heart rate (median) | 64 bpm | 79 bpm | 65 bpm |
 | Pulse wave velocity (artery stiffness) | 9.8 m/s | 8.6 m/s | 9.0 m/s |
 
-So systolic pressure fell by about **4%** and stayed down through the 30-minute recovery period, diastolic pressure dipped and then mostly came back, and arteries were measurably less stiff. Heart rate rose during the heat, roughly as it would with light exercise, then settled.
+So systolic pressure fell by about **4%** and stayed down through the 30-minute recovery period, diastolic pressure dipped and then mostly came back, and arteries were measurably less stiff. Heart rate rose during the heat, roughly as it would with light exercise, then settled. That's a real effect. It's also one session.
 
 The authors noted the limits plainly: there was **no control group**, it was a **single session**, and the results apply to a hot, dry Finnish sauna, not to cooler saunas or hot water.
 

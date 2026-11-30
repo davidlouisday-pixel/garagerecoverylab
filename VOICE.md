@@ -61,6 +61,19 @@ The site was flagged in an audit (2026-11-29) for opening almost every guide wit
 - **First-hand section** (where one fits) has a natural heading in first person: "What I do after training", "My routine", "Why I don't cold plunge". Not "Cole's experience".
 - Lengths should follow the topic. A simple question can be 500 words. Do not pad to a word count.
 
+## Answers that AI can quote (AEO/GEO)
+
+Google's AI Overviews, ChatGPT search, Perplexity and Copilot lift short, self-contained passages. The template already emits Article, author (Person), BreadcrumbList, FAQPage and, for pages with `products`, an ItemList. Your job is the words:
+
+- **`quickAnswer`: 40 to 75 words, answer first.** The first sentence is the number, verdict or yes/no ("Four hours." "For a fridge, lights and phones, buy an inverter."). Then the main condition or limit. It must make sense if it is the only thing someone reads, so name the subject instead of writing "it" or "this". Still Cole's voice: plain, specific, no hedging opener like "It depends" or "There are many factors".
+- **FAQ: 3 to 6 real follow-up questions** a reader would type, not rewordings of the H1. Each answer is 2 to 4 sentences, opens with the answer and holds one concrete number or condition. FAQ answers are also shown on the page, so they follow every rule in this file.
+- **One quotable table when the page compares options or numbers** (roundup, versus, cost, sizing, safety limits). Plain Markdown, one claim per row, units in the cells, a heading that says what it is. Do not force a table onto a page that has nothing to compare (etiquette, a single how-to). Roundups and versus pages with `products` get the product table automatically.
+- **Headings people would ask.** At least a few H2s should be the question in the reader's words ("Can you run a generator in a garage with the door open?"), answered in the first sentence under it. Not every heading; vary them.
+- **Numbers carry their source in the same sentence** ("the CDC says 4 hours", "a 2018 study of 102 adults"). AI answers cite the passage, not the Sources list.
+- **Never** add Review, rating or Product schema, star ratings, "tested" or "hands-on" wording. Cole does not test products.
+
+`check-voice` warns on a `quickAnswer` over 75 or under 20 words, a hedge opener, fewer than 3 FAQs, and a roundup or versus page with no table.
+
 ## Evidence rules (unchanged, still mandatory)
 
 - Every health or performance claim links a real, verified source (PubMed/PMC, journal page, or a major medical body). Never cite from memory. Keep the `## Sources` section at the end.
@@ -79,3 +92,4 @@ Read the guide out loud in your head. If a sentence sounds like it could sit on 
 - [ ] At least one honest "I'm not sure" or limit, where the evidence is thin.
 - [ ] Every first-hand claim is on the "Who Cole is" list.
 - [ ] Sources section intact, links verified.
+- [ ] `quickAnswer` 40 to 75 words, answer first; 3 to 6 FAQs; a table if the page compares anything.

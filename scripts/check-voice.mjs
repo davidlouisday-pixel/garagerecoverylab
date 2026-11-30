@@ -52,6 +52,19 @@ for (const f of files) {
   const first = prose.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith('#') && !l.startsWith('|') && !l.startsWith('<'));
   if (first && SHARED_OPENERS.some((r) => r.test(first))) report(f, 'error', `template opener: "${first.slice(0, 60)}..."`);
 
+  // Answer-engine readiness (AEO/GEO). See VOICE.md, "Answers that AI can quote".
+  const qa = (front.match(/^quickAnswer:\s*"?(.*?)"?\s*$/m) || [])[1] || '';
+  const qaWords = qa.split(/\s+/).filter(Boolean).length;
+  if (!qa) report(f, 'error', 'missing quickAnswer');
+  else if (qaWords > 75) report(f, 'warn', `quickAnswer is ${qaWords} words; keep it to 75 or fewer so it can be quoted whole`);
+  else if (qaWords < 20) report(f, 'warn', `quickAnswer is only ${qaWords} words; give the number or verdict and the main condition`);
+  if (/^(it depends|there are (many|several)|when it comes|many people)/i.test(qa)) report(f, 'warn', 'quickAnswer should open with the answer itself, not a hedge');
+  const faqN = (front.match(/^\s*-\s*q:/gm) || []).length;
+  if (faqN < 3) report(f, 'warn', `${faqN} FAQ entries; add 3 to 6 real follow-up questions`);
+  const comparison = /^type:\s*(roundup|versus)\b/m.test(front);
+  const hasProducts = /^products:\s*\n\s+-/m.test(front);
+  if (comparison && !hasProducts && !/^\|.*\|\s*$/m.test(body)) report(f, 'warn', 'comparison page with no side-by-side table');
+
   const heads = [...body.matchAll(/^## (.+)$/gm)].map((m) => m[1].trim());
   for (const h of heads) {
     if (BANNED_HEADINGS.some((r) => r.test(h))) report(f, 'error', `generic heading "## ${h}"`);
