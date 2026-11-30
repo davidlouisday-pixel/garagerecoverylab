@@ -5,10 +5,11 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/check-schedule.mjs && node scripts/check-voice.mjs && astro build",
-    "voice": "node scripts/check-voice.mjs --strict",
+    "build": "node scripts/check-schedule.mjs && node scripts/check-voice.mjs && node scripts/check-originality.mjs && astro build",
+    "voice": "node scripts/check-voice.mjs --strict && node scripts/check-originality.mjs --strict",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "originality": "node scripts/check-originality.mjs --strict"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

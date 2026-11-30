@@ -17,7 +17,7 @@ faq:
     a: "Yes, if you have the space and power. A two-person sauna needs a footprint of about 4 by 6 feet, and most traditional heaters need a dedicated 240V circuit. Our sauna heater size calculator shows what heater a room that size needs."
 author: Cole Garrison
 published: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-30
 hero:
   pexelsId: 38965744
   alt: "A home gym with a squat rack, bench and weight plates on rubber flooring"
@@ -109,3 +109,4 @@ I trained at home for years and now train at a commercial gym seven days a week,
 ## Sources
 
 - [CDC: Adult activity, an overview](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) (150 minutes a week, 2 days of muscle strengthening, major muscle groups)
+- [Greatmats: What is the best 3/4-inch rubber flooring for gyms?](https://www.greatmats.com/what-is-the-best-3-4-inch-rubber-flooring-for-gyms.php) (rubber mats, tiles and rolls for a home gym floor)

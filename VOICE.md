@@ -74,6 +74,32 @@ Google's AI Overviews, ChatGPT search, Perplexity and Copilot lift short, self-c
 
 `check-voice` warns on a `quickAnswer` over 75 or under 20 words, a hedge opener, fewer than 3 FAQs, and a roundup or versus page with no table.
 
+## Staying on the right side of Google (read this before scaling anything)
+
+Google does not penalize a page for being written with AI. It penalizes pages that exist to rank and add nothing, "no matter how it's created", and it names the pattern: "using generative AI tools or other similar tools to generate many pages without adding value for users" ([spam policies](https://developers.google.com/search/docs/essentials/spam-policies), [generative AI guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)). Its own self-check asks whether content is "spread across a large network of sites" and calls AI text produced "without manual oversight or curation" little to no effort ([helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)).
+
+So the goal is never "undetectable". Detector scores are not a Google ranking signal we know of, and humanizer tools make text worse. The goal is that every page would still deserve to exist if a reader knew exactly how it was made. Concretely:
+
+- **Information gain.** Before writing, name what this page will have that the current top 5 results do not: a worked calculation, a table that reconciles sources that disagree, a clear verdict, a limit nobody else states. Write it in the PR description. If there isn't one, don't write the page.
+- **One topic, one page.** Do not re-tell the same study, spec table or cost breakdown on several pages. Pick the page that owns it, summarize in one line elsewhere and link. `check-originality` errors at 15% shared phrasing inside a site.
+- **Nothing shared across our sites.** Each site has its own headings, openers and phrasing. No sentence may appear on two of our sites, and no site links to another. `check-originality` checks sibling repos when they are cloned next to this one.
+- **Roundups and "best" pages need more than spec sheets.** Google's review guidance asks for evidence "beyond what the manufacturer says" and first-hand support for best-of picks ([reviews guidance](https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews)). Cole can't test, so a roundup needs at least three independent sources per product (owner reviews on more than one site, forum threads, an independent test lab or publication), linked, plus a clear statement of what wasn't tested. Brand homepages alone do not count.
+- **No made-up people or proof.** No fake headshots, credentials, testing photos, star ratings or "we tested". Google lists "AI-generated headshots, made-up names, or false credentials" as deceptive authorship. Cole is a pen name with a true bio; keep it that way.
+- **Trust pages must be true today.** The disclosure, about and research pages describe what is actually happening now (for example, no affiliate programs yet). Update them the day something changes.
+
+## Human review
+
+Every guide gets a real person's pass before it goes live, recorded in front matter:
+
+```yaml
+review:
+  by: David
+  date: 2026-12-01
+  added: "Checked the two cost sources; added the note about my gym's heater; cut the duplicate study paragraph."
+```
+
+`added` is what the reviewer actually checked, fixed or contributed, in a sentence. "Looks good" doesn't count. Claude never fills in this block for a human. `check-voice` warns when it is missing and errors with `--require-review` (or `REQUIRE_REVIEW=1`).
+
 ## Evidence rules (unchanged, still mandatory)
 
 - Every health or performance claim links a real, verified source (PubMed/PMC, journal page, or a major medical body). Never cite from memory. Keep the `## Sources` section at the end.
@@ -92,4 +118,7 @@ Read the guide out loud in your head. If a sentence sounds like it could sit on 
 - [ ] At least one honest "I'm not sure" or limit, where the evidence is thin.
 - [ ] Every first-hand claim is on the "Who Cole is" list.
 - [ ] Sources section intact, links verified.
+- [ ] Information gain named in the PR description; `npm run originality` clean.
+- [ ] No testing or ownership claims; at least 2 linked sources; no unnamed "studies show".
+- [ ] `review:` block filled in by the human who reviewed it.
 - [ ] `quickAnswer` 40 to 75 words, answer first; 3 to 6 FAQs; a table if the page compares anything.

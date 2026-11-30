@@ -102,9 +102,9 @@ I trained at home for years before moving to a commercial gym, and I still train
 
 ## Sources
 
-Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. I name them here but won't link to product pages until I can recommend specific products.
+Model prices and specs come from manufacturer and retailer listings checked on November 27, 2026. I link the reviews and explainers I used, but not the product pages, until I can recommend specific products.
 
-- Garage Gym Reviews: Tractor Supply 3/4-inch rubber stall mats (size, weight, price, pros and cons)
+- Garage Gym Reviews: [Tractor Supply 3/4-inch rubber stall mats](https://www.garagegymreviews.com/equipment/tractor-supply-3-4-rubber-stall-mats) (size, weight, price, pros and cons)
 - Greatmats: Sundance 3/4-inch 4x6 rubber stall mat (specs, price, odor, cutting)
-- Greatmats: What is the best 3/4-inch rubber flooring for gyms? (tile, roll and foam options)
-- Greatmats: How thick should horse stall mats be? (standard thickness, material)
+- Greatmats: [What is the best 3/4-inch rubber flooring for gyms?](https://www.greatmats.com/what-is-the-best-3-4-inch-rubber-flooring-for-gyms.php) (tile, roll and foam options)
+- Greatmats: [How thick should horse stall mats be?](https://www.greatmats.com/horse-stall-mats/how-thick-should-horse-stall-mats-be.php) (standard thickness, material)

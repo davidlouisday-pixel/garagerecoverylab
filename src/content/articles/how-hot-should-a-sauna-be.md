@@ -20,7 +20,7 @@ faq:
     a: "Yes. A Finnish sauna is dry, usually 10 to 20% relative humidity. Pouring water on the hot stones raises the humidity for a few minutes, which makes the same temperature feel much hotter."
 author: Cole Garrison
 published: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-30
 hero:
   pexelsId: 18285438
   alt: "Water being poured over the hot stones of a sauna heater"
@@ -54,10 +54,7 @@ What the saunas were like:
 
 What it found: men who used a sauna **4 to 7 times a week** had about a **63% lower risk of sudden cardiac death** than men who went once a week, after adjusting for other risk factors. The paper reports similar lower risks for fatal heart disease and death from any cause. Men whose sessions lasted **more than 19 minutes** also did better than those under 11 minutes.
 
-Later papers from the same research group found similar patterns:
-
-- **Dementia (2017, *Age and Ageing*).** In the same 2,315 men, 4 to 7 sessions a week was linked with a **66% lower risk of dementia** and a **65% lower risk of Alzheimer's disease** than once a week.
-- **Stroke (2018, *Neurology*).** In **1,628 men and women aged 53 to 74** followed for 15 years, people who used a sauna 4 to 7 times a week were **61% less likely to have a stroke** than once-a-week users, according to the University of Eastern Finland.
+The same research group later reported lower dementia and stroke risk in frequent users too. Those results are about how often people went, not how hot the room was, so they don't help with the temperature question.
 
 ### What it does not prove
 
