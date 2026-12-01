@@ -24,7 +24,7 @@ hero:
 draft: false
 ---
 
-Two machines, one decision that most comparison pages skip: do you want to pay a monthly fee forever? I trained for years in a plate-and-barbell home gym before moving to a commercial gym, and I've never used either of these machines. So rather than pretend I tested them, I read both brands' spec and pricing pages on November 30, 2026, put the numbers side by side, and did the cost math myself.
+Two machines, one decision that most comparison pages skip: do you want to pay a monthly fee forever? I trained for years in a plate-and-barbell home gym before moving to a commercial gym, and I've never used either of these machines. So instead of guessing how they feel, I read both brands' spec and pricing pages on November 30, 2026, put the numbers side by side, and did the cost math myself.
 
 If you're still deciding whether a motor-driven machine fits your training at all, start with my explainer on [what a smart home gym is](/what-is-a-smart-home-gym/).
 
