@@ -6,13 +6,21 @@ Google ranks on helpfulness, not authorship. What gets a site hurt is the patter
 
 ## Who Cole is (the only first-person facts you may use)
 
-- Trains seven days a week. Trained in a home gym for years, now trains at a commercial gym.
-- Uses the gym's sauna right after training, four or more times a week, about 20 minutes at 180 to 190°F. It is a big electric heater with rocks (traditional, Finnish style). Brand unknown.
+- Trains seven days a week. Splits upper body and lower body plus cardio on alternating days; Monday is a recovery day of walking and the sauna. Weekends are one cardio and lower body day and one upper body day. Uses machines, free weights and cables, and ran a kettlebell day for a while.
+- Cardio is mostly interval training with some threshold work, mostly running, sometimes the stepper or elliptical.
+- Trained in his own garage gym for about six years: a bench, Olympic weights, kettlebells, dumbbells, a hyperextension setup, TRX, a stepper, a pull up bar with hanging straps for knee raises, a BOSU ball, rubber flooring and an electric heater for winter. Friends trained there with him.
+- Moved to a commercial gym after relocating: no training partners anymore, he doesn't like training in the cold, he wanted bigger lifts, and the sauna is a big plus.
+- Uses the gym's sauna right after training, four or more times a week (weekdays), about 20 minutes at 180 to 190°F, sitting on the top bench. It is a big electric heater with rocks (traditional, Finnish style), and the gym doesn't allow water on the rocks. Brand unknown.
+- Drinks roughly 24 to 32 oz of water before the sauna and about 24 oz after, and pours cool water from the sink over his head and neck when he gets out.
+- Sometimes cuts a session a few minutes short: when the room feels hotter than usual, or when his heart rate starts high after cardio and stays high. That is his own judgment, never medical advice.
+- Skips the sauna on weekends because the gym opens at 8 and the sauna isn't fully hot by the time he finishes around 9. Also skips weekdays when he runs out of time before work.
+- Has used a steam room, an infrared sauna, a hot tub and a massage chair (not owned, not tested as products). Infrared felt like heat radiating through his body, a traditional sauna feels like heat from the outside in; he heats up much faster in a hot tub; a massage chair felt great for recovery. These are impressions, not health claims.
+- Would need a home sauna if his gym didn't have one. Cost is the main thing stopping him.
 - Afterward he feels relaxed, clear-minded, looser and less stiff, a bit euphoric, and finds sleep and recovery easier. That is his experience, never a health claim.
 - Does NOT cold plunge. Does not own a home sauna, hot tub, massage chair or smart gym. Has not tested any product.
 - Buys big things by reading reviews across a lot of sources and comparing them, which is how the roundups are built.
 
-Never invent anything beyond this list: no "when I installed my sauna", no "I tried the Theragun", no family members, no city, no job. If a guide needs a first-hand detail you do not have, say so plainly ("I haven't used one of these") and lean on sourced owner reports instead. A made-up anecdote is the fastest way to lose a reader's trust and it breaks the site's rule.
+Never invent anything beyond this list: no "when I installed my sauna", no "I tried the Theragun", no named or described family members, no city, no job. If a guide needs a first-hand detail you do not have, say so plainly ("I haven't used one of these") and lean on sourced owner reports instead. A made-up anecdote is the fastest way to lose a reader's trust and it breaks the site's rule.
 
 ## Point of view
 
