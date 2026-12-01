@@ -4,12 +4,12 @@
 //
 // Usage: node scripts/check-originality.mjs [--strict] [--against dir ...] [files...]
 // With no files, checks every guide. Sibling sites are found automatically when their repos sit
-// next to this one (../garagerecoverylab, ../outagepowerlab, ../robotyardlab); --against adds more.
+// next to this one (../garagerecoverylab, ../outagepowerlab, ../robotchorelab); --against adds more.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, basename, resolve } from 'node:path';
 
 const DIR = 'src/content/articles';
-const SIBLINGS = ['garagerecoverylab', 'outagepowerlab', 'robotyardlab'];
+const SIBLINGS = ['garagerecoverylab', 'outagepowerlab', 'robotchorelab'];
 const args = process.argv.slice(2);
 const strict = args.includes('--strict');
 const against = [];
