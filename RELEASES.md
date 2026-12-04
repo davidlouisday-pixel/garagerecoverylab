@@ -7,3 +7,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-01: cold-plunge-benefits,cold-plunge-temperature
 - 2026-12-02: how-much-does-a-sauna-cost
 - 2026-12-03: zero-gravity-massage-chair
+- 2026-12-04: infrared-sauna-benefits
