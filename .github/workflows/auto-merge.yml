@@ -40,10 +40,17 @@ jobs:
           path: ${{ github.event.repository.name }}
           fetch-depth: 2
       - name: Clone the sibling sites (cross-site originality check)
+        # Two of the sites are private, so this needs a read-only token in the SIBLINGS_TOKEN secret.
+        # Without it the cross-site part of the originality check is skipped, with a warning.
         working-directory: .
+        env:
+          TOKEN: ${{ secrets.SIBLINGS_TOKEN }}
         run: |
           for s in garagerecoverylab outagepowerlab robotchorelab; do
-            [ "$s" = "${{ github.event.repository.name }}" ] || git clone -q --depth 1 "https://github.com/davidlouisday-pixel/$s.git" "$s"
+            [ "$s" = "${{ github.event.repository.name }}" ] && continue
+            url="https://github.com/davidlouisday-pixel/$s.git"
+            [ -n "$TOKEN" ] && url="https://x-access-token:$TOKEN@github.com/davidlouisday-pixel/$s.git"
+            GIT_TERMINAL_PROMPT=0 git clone -q --depth 1 "$url" "$s" || echo "::warning::Could not clone $s, so the cross-site originality check skips it. Add the SIBLINGS_TOKEN secret."
           done
       - uses: actions/setup-node@v4
         with:
