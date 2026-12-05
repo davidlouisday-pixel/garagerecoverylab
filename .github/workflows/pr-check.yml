@@ -1,0 +1,25 @@
+# Blocks a bad build before merge: every pull request runs the full production build,
+# which includes the schedule check (no links to unreleased pages), the voice lint and,
+# where present, the originality check. A red check means do not merge.
+name: PR build check
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Built pages exist
+        run: |
+          test -f dist/index.html
+          test -f dist/sitemap-index.xml
+          echo "Built $(find dist -name index.html | wc -l) pages."
