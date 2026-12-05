@@ -1,0 +1,183 @@
+# Merges Claude's pull requests by itself once they prove the site still works, so no session
+# or person has to click merge. Runs alongside "PR build check" (pr-check.yml), with a stricter gate.
+#
+# Which PRs: branches named claude/* in this repo, not drafts, not labelled "hold".
+# Never auto-merged: anything touching the guardrails themselves (workflows, check scripts,
+# dependencies, Node version, Astro or Cloudflare config, the worker). Those get the
+# "needs-david" label and wait for a human merge.
+#
+# Gate before merge: full production build, strict voice + originality lint on the guides the PR
+# changes (warnings allowed, errors block), every internal link/image in the built site resolves,
+# every sitemap URL was built, and the live site is healthy right now.
+# After merge: wait for Cloudflare to deploy, smoke-test the live site including the changed pages.
+# If the deploy or the smoke test fails, the merge is reverted automatically and an issue is opened
+# (GitHub emails the owner). Then IndexNow is pinged, because merges made by this workflow do not
+# trigger the other push workflows.
+name: Auto-merge
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled]
+concurrency:
+  group: auto-merge-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+env:
+  SITE: https://garagerecoverylab.com
+  REPO: ${{ github.repository }}
+  PR: ${{ github.event.pull_request.number }}
+jobs:
+  gate:
+    name: Merge gate
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ${{ github.event.repository.name }}
+          fetch-depth: 2
+      - name: Clone the sibling sites (cross-site originality check)
+        # Two of the sites are private, so this needs a read-only token in the SIBLINGS_TOKEN secret.
+        # Without it the cross-site part of the originality check is skipped, with a warning.
+        working-directory: .
+        env:
+          TOKEN: ${{ secrets.SIBLINGS_TOKEN }}
+        run: |
+          for s in garagerecoverylab outagepowerlab robotchorelab; do
+            [ "$s" = "${{ github.event.repository.name }}" ] && continue
+            url="https://github.com/davidlouisday-pixel/$s.git"
+            [ -n "$TOKEN" ] && url="https://x-access-token:$TOKEN@github.com/davidlouisday-pixel/$s.git"
+            GIT_TERMINAL_PROMPT=0 git clone -q --depth 1 "$url" "$s" || echo "::warning::Could not clone $s, so the cross-site originality check skips it. Add the SIBLINGS_TOKEN secret."
+          done
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Built site has no broken internal links
+        run: node scripts/check-dist.mjs
+      - name: Strict lint on the guides this PR changes
+        run: |
+          files=$(git diff --name-only --diff-filter=AM HEAD^1 HEAD -- src/content/articles | grep -E '\.md$' | grep -v '/_' || true)
+          if [ -z "$files" ]; then echo "No guides changed."; exit 0; fi
+          echo "$files"
+          node scripts/check-voice.mjs --strict $files
+          if [ -f scripts/check-originality.mjs ]; then node scripts/check-originality.mjs --strict $files; fi
+
+  merge:
+    name: Merge, verify live, revert if broken
+    needs: gate
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'claude/') &&
+      !github.event.pull_request.draft &&
+      !contains(github.event.pull_request.labels.*.name, 'hold')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      checks: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Hold guardrail changes for David
+        id: guard
+        run: |
+          files=""
+          for page in 1 2 3; do
+            files="$files$(gh api "repos/$REPO/pulls/$PR/files?per_page=100&page=$page" --jq '.[].filename')"$'\n'
+          done
+          hits=$(echo "$files" | grep -E '^(\.github/|scripts/(check-|smoke|indexnow)|package(-lock)?\.json$|\.nvmrc$|astro\.config\.mjs$|wrangler\.jsonc$|worker/)' || true)
+          if [ -n "$hits" ]; then
+            echo "Touches guardrail files, waiting for David:"; echo "$hits"
+            gh api -X POST "repos/$REPO/issues/$PR/labels" -f 'labels[]=needs-david' >/dev/null
+            { echo "### Not auto-merged: needs David"; echo '```'; echo "$hits"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Live site is healthy before merging
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          if ! node scripts/smoke.mjs "$SITE"; then
+            gh api -X POST "repos/$REPO/issues/$PR/labels" -f 'labels[]=live-site-down' >/dev/null
+            echo "The live site is already failing, so nothing was merged." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - name: Merge
+        id: merge
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          sha=$(gh api -X PUT "repos/$REPO/pulls/$PR/merge" -f merge_method=squash -f sha="$HEAD_SHA" --jq .sha)
+          echo "Merged as $sha"
+          git fetch -q origin main
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "before=$(git rev-parse "$sha^")" >> "$GITHUB_OUTPUT"
+      - name: Wait for the Cloudflare deploy
+        id: deploy
+        if: steps.merge.outputs.sha != ''
+        env:
+          SHA: ${{ steps.merge.outputs.sha }}
+        run: |
+          for i in $(seq 1 40); do
+            state=$(gh api "repos/$REPO/commits/$SHA/check-runs" \
+              -q '[.check_runs[] | select(.name | startswith("Workers Builds")) | .conclusion] | first // "pending"')
+            echo "attempt $i: $state"
+            if [ "$state" = "success" ]; then sleep 30; echo "result=ok" >> "$GITHUB_OUTPUT"; exit 0; fi
+            if [ "$state" = "failure" ] || [ "$state" = "cancelled" ]; then echo "result=failed" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep 30
+          done
+          echo "result=timeout" >> "$GITHUB_OUTPUT"
+      - name: Smoke-test the live site
+        id: smoke
+        if: steps.deploy.outputs.result == 'ok'
+        env:
+          SHA: ${{ steps.merge.outputs.sha }}
+          BEFORE: ${{ steps.merge.outputs.before }}
+        run: |
+          today=$(date -u +%F); paths=""
+          for f in $(git diff --name-only --diff-filter=AM "$BEFORE" "$SHA" -- src/content/articles | grep -E '\.md$' | grep -v '/_' || true); do
+            pub=$(grep -m1 -E '^published:' "$f" | awk '{print $2}')
+            grep -qE '^draft: *true' "$f" && continue
+            [ -n "$pub" ] && [[ "$pub" > "$today" ]] && continue
+            paths="$paths /$(basename "$f" .md)/"
+          done
+          if node scripts/smoke.mjs "$SITE" $paths; then echo "result=ok" >> "$GITHUB_OUTPUT"; else echo "result=failed" >> "$GITHUB_OUTPUT"; fi
+      - name: Revert if the deploy or the live site broke
+        if: steps.deploy.outputs.result == 'failed' || steps.smoke.outputs.result == 'failed'
+        env:
+          SHA: ${{ steps.merge.outputs.sha }}
+          WHY: ${{ steps.deploy.outputs.result == 'failed' && 'the Cloudflare build failed' || 'the live smoke test failed' }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q main && git pull -q --rebase origin main
+          git revert --no-edit "$SHA"
+          git push origin HEAD:main
+          gh api -X POST "repos/$REPO/issues" -f title="Auto-merge of #$PR reverted: $WHY" \
+            -f body="PR #$PR merged as $SHA, then $WHY, so the merge was reverted automatically and the site is back on the previous version. Details: $RUN" \
+            -f 'labels[]=site-down' >/dev/null
+          exit 1
+      - name: Alert if Cloudflare never finished
+        if: steps.deploy.outputs.result == 'timeout'
+        env:
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh api -X POST "repos/$REPO/issues" -f title="Auto-merge of #$PR: Cloudflare deploy did not finish in 20 minutes" \
+            -f body="Not reverted, because the build may just be slow. Check the live site. Details: $RUN" -f 'labels[]=site-down' >/dev/null
+          exit 1
+      - name: Ping IndexNow
+        if: steps.smoke.outputs.result == 'ok'
+        continue-on-error: true
+        run: node scripts/indexnow.mjs "${{ steps.merge.outputs.before }}" "${{ steps.merge.outputs.sha }}"
