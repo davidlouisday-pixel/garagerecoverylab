@@ -10,3 +10,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-04: infrared-sauna-benefits
 - 2026-12-05: how-to-use-a-sauna
 - 2026-12-06: sauna-when-sick
+- 2026-12-07: what-is-a-smart-home-gym
