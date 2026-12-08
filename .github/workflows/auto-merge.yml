@@ -147,8 +147,11 @@ jobs:
         run: |
           today=$(date -u +%F); paths=""
           for f in $(git diff --name-only --diff-filter=AM "$BEFORE" "$SHA" -- src/content/articles | grep -E '\.md$' | grep -v '/_' || true); do
-            pub=$(grep -m1 -E '^published:' "$f" | awk '{print $2}')
-            grep -qE '^draft: *true' "$f" && continue
+            # Read the merged version: the runner's working tree is still the pre-merge checkout,
+            # so a new guide's file isn't on disk and its future date would be missed.
+            body=$(git show "$SHA:$f")
+            pub=$(echo "$body" | grep -m1 -E '^published:' | awk '{print $2}')
+            echo "$body" | grep -qE '^draft: *true' && continue
             [ -n "$pub" ] && [[ "$pub" > "$today" ]] && continue
             paths="$paths /$(basename "$f" .md)/"
           done
