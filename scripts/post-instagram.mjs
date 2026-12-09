@@ -7,6 +7,8 @@
 // A guide whose path already appears in a recent caption is not posted again, so reruns are safe.
 // Run: IG_TOKEN=... node scripts/post-instagram.mjs --slugs a,b [--site https://garagerecoverylab.com] [--dry-run]
 //      IG_TOKEN=... node scripts/post-instagram.mjs --backfill 1   (posts the oldest live guide not yet on Instagram)
+//      IG_TOKEN=... node scripts/post-instagram.mjs --queue [--now]   (posts the next fact post from ig/posts.yml
+//                   if this hour is one of today's slots under ig/ramp.json; --now ignores the slot)
 //      IG_TOKEN=... node scripts/post-instagram.mjs --refresh   (prints a renewed 60-day token)
 import fs from 'node:fs';
 
@@ -54,9 +56,68 @@ if (args.includes('--check')) {
   process.exit(0);
 }
 
-const recent = await call('GET', `${ME}/media`, { fields: 'caption', limit: '100' });
+// Queue mode decides from ig/ramp.json and the clock alone whether this hour posts, before any API call.
+const QUEUE = args.includes('--queue');
+let perDay = 1;
+if (QUEUE) {
+  // Ramp: ig/ramp.json perDay = total posts a day on this account, counting the daily release post.
+  // Fact posts fill perDay - 1 slots spread between 9 AM and 9 PM Eastern; the workflow runs hourly.
+  perDay = fs.existsSync('ig/ramp.json') ? Number(JSON.parse(fs.readFileSync('ig/ramp.json', 'utf8')).perDay) || 1 : 1;
+  const q = Math.max(0, Math.min(perDay, 25) - 1);
+  const hour = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
+  const slots = Array.from({ length: q }, (_, i) => 9 + Math.floor(((i + 0.5) * 12) / q));
+  if (!q) { console.log(`Ramp is ${perDay}/day: release post only.`); process.exit(0); }
+  if (!args.includes('--now') && !slots.includes(hour)) { console.log(`Hour ${hour} ET is not a slot (${slots.join(', ')}).`); process.exit(0); }
+}
+
+// Up to 300 recent captions, so a fact post isn't repeated even at several posts a day.
+const recent = { data: [] };
+for (let next = null, i = 0; i < 3; i++) {
+  const r = next ? await (await fetch(next)).json() : await call('GET', `${ME}/media`, { fields: 'caption', limit: '100' });
+  recent.data.push(...(r.data ?? []));
+  next = r.paging?.next;
+  if (!next) break;
+}
 const host = new URL(SITE).host;
 const posted = (slug) => recent.data.some((m) => m.caption?.includes(`${host}/${slug}/`));
+
+// Creates the carousel, waits for Instagram to fetch the slides, publishes. Returns the media id.
+async function publish(urls, caption) {
+  for (const u of urls) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`slide not live: ${u} (${r.status})`); }
+  const children = [];
+  for (const image_url of urls) children.push((await call('POST', `${ME}/media`, { image_url, is_carousel_item: 'true' })).id);
+  const { id } = await call('POST', `${ME}/media`, { media_type: 'CAROUSEL', children: children.join(','), caption });
+  for (let i = 0; i < 30; i++) {
+    const { status_code } = await call('GET', `/${id}`, { fields: 'status_code' });
+    if (status_code === 'FINISHED') break;
+    if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`container ${status_code}`);
+    await sleep(5000);
+  }
+  return (await call('POST', `${ME}/media_publish`, { creation_id: id })).id;
+}
+// Meta's "action is blocked" spam flag. The weekly run reads this line and steps the ramp back.
+const spam = (e) => /2207051/.test(e.message) && console.error('SPAM BLOCK (code 4 / 2207051): back off the ramp.');
+
+if (QUEUE) {
+  // Never go past the day's total, whatever else posted (Meta's own cap is 50 per rolling 24 hours).
+  const lim = await call('GET', `${ME}/content_publishing_limit`, { fields: 'quota_usage' });
+  const used = lim.data?.[0]?.quota_usage ?? 0;
+  if (used >= perDay) { console.log(`${used} posts in the last 24 hours, ramp allows ${perDay}; waiting.`); process.exit(0); }
+  const today = new Date().toISOString().slice(0, 10);
+  const YAML = (await import('yaml')).default;
+  const posts = (YAML.parse(fs.readFileSync('ig/posts.yml', 'utf8'))?.posts ?? []);
+  const next = posts.map((p) => ({ p, file: `public/ig/p/${p.id}/slides.json` }))
+    .filter(({ file }) => fs.existsSync(file))
+    .map(({ p, file }) => ({ p, meta: JSON.parse(fs.readFileSync(file, 'utf8')) }))
+    .find(({ p, meta }) => meta.published <= today && !recent.data.some((m) => m.caption?.startsWith(p.hook)));
+  if (!next) { console.log('Queue empty: every rendered fact post is already on Instagram.'); process.exit(0); }
+  const { p, meta } = next;
+  const urls = Array.from({ length: meta.count }, (_, i) => `${SITE}/ig/p/${p.id}/${i + 1}.jpg`);
+  if (DRY) { console.log(`${p.id}: would post ${urls.length} slides.\n${meta.caption}`); process.exit(0); }
+  try { console.log(`${p.id}: posted ${urls.length} slides, media ${await publish(urls, meta.caption)}.`); }
+  catch (e) { console.error(`${p.id}: ${e.message}`); spam(e); process.exit(1); }
+  process.exit(0);
+}
 
 let slugs = (opt('--slugs') ?? '').split(',').filter(Boolean);
 if (opt('--backfill')) {
@@ -83,21 +144,11 @@ for (const slug of slugs) {
     // The plain-text path (not clickable on Instagram) also marks the post so it is never posted twice.
     const caption = meta.caption.replace(/\n\n(#.*)$/, `\n\n${host}/${slug}/\n\n$1`);
     const urls = Array.from({ length: meta.count }, (_, i) => `${SITE}/ig/${slug}/${i + 1}.jpg`);
-    for (const u of urls) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`slide not live: ${u} (${r.status})`); }
     if (DRY) { console.log(`${slug}: would post ${urls.length} slides.\n${caption}`); continue; }
-    const children = [];
-    for (const image_url of urls) children.push((await call('POST', `${ME}/media`, { image_url, is_carousel_item: 'true' })).id);
-    const { id } = await call('POST', `${ME}/media`, { media_type: 'CAROUSEL', children: children.join(','), caption });
-    for (let i = 0; i < 30; i++) {
-      const { status_code } = await call('GET', `/${id}`, { fields: 'status_code' });
-      if (status_code === 'FINISHED') break;
-      if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`container ${status_code}`);
-      await sleep(5000);
-    }
-    const post = await call('POST', `${ME}/media_publish`, { creation_id: id });
-    console.log(`${slug}: posted ${urls.length} slides, media ${post.id}.`);
+    console.log(`${slug}: posted ${urls.length} slides, media ${await publish(urls, caption)}.`);
   } catch (e) {
     console.error(`${slug}: ${e.message}`);
+    spam(e);
     failed++;
   }
 }
