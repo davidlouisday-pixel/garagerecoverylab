@@ -2,6 +2,9 @@
 // plus public/ig/<slug>/slides.json (slide count + caption). Text comes only from the guide itself:
 // title, quickAnswer, FAQ and the Sources section, so every claim on a slide is already sourced on the page.
 // Only missing carousels are rendered unless --force. Runs in the daily release workflow next to the pins.
+// Hooks: ig/posts.yml can give a guide's carousel a hook for its first slide (covers:), and lists single-fact
+// carousels (posts:) that render to public/ig/p/<id>/ for the Instagram queue. Those facts are copied from the
+// guide by hand and must already be sourced there.
 // Run: node scripts/make-carousels.mjs [--force] [--only slug,slug] [--out dir] [--fake-photo] [--sheet]
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,6 +21,9 @@ const ONLY = opt('--only')?.split(',');
 const FAKE_PHOTO = flag('--fake-photo');
 const SITE = 'garagerecoverylab.com';
 const W = 1080, H = 1350;
+const IG = fs.existsSync('ig/posts.yml') ? YAML.parse(fs.readFileSync('ig/posts.yml', 'utf8')) ?? {} : {};
+const COVERS = IG.covers ?? {};
+const POSTS = IG.posts ?? [];
 
 const LABEL = {
   sauna: 'Home sauna', 'cold-plunge': 'Cold plunge', 'hot-tub': 'Hot tub', 'swim-spa': 'Swim spa',
@@ -57,13 +63,12 @@ function citations(body) {
 }
 
 function slidesFor(d, body) {
-  const [h, rest] = headline(d.title);
+  const hook = COVERS[d.slug];
+  const [h, rest] = hook ? [hook.hook, hook.sub ?? ''] : headline(d.title);
   const label = LABEL[d.category] ?? 'Guide';
   const id = d.hero.pexelsId;
   const s = [];
-  s.push(`<div class="cover"><img class="bg" src="${photo(id, W, H)}"><div class="fade"></div><div class="txt">
-    <span class="pill kick">${esc(label)} guide</span><h1 class="disp">${esc(clip(h, 70))}</h1>${rest ? `<p>${esc(clip(rest, 90))}</p>` : ''}
-    <div class="swipe kick">Swipe →</div></div><div class="foot">${brand}</div></div>`);
+  s.push(cover(id, `${esc(label)} guide`, h, rest));
   const answer = sentences(PRICED.has(d.type) ? d.description : d.quickAnswer, 420);
   s.push(card('The short answer', '', answer));
   const faqs = (d.faq ?? []).filter((f) => !(PRICED.has(d.type) && /\$\d/.test(f.a))).slice(0, 4);
@@ -78,6 +83,31 @@ function slidesFor(d, body) {
     <div class="foot">${brand}</div></div>`);
   return s.slice(0, 10); // API limit: 10 items per carousel
 }
+const cover = (id, pill, h, sub) => `<div class="cover"><img class="bg" src="${photo(id, W, H)}"><div class="fade"></div><div class="txt">
+    <span class="pill kick">${pill}</span><h1 class="disp">${esc(clip(h, 70))}</h1>${sub ? `<p>${esc(clip(sub, 90))}</p>` : ''}
+    <div class="swipe kick">Swipe →</div></div><div class="foot">${brand}</div></div>`;
+
+// A single-fact post: hook cover, 2 to 4 numbered fact slides, a "save this" takeaway, then the guide CTA.
+function factSlides(p, d) {
+  const n = p.slides.length + 2;
+  const src = `<div class="src">Source: ${esc(p.source)}</div>`;
+  const s = [cover(d.hero.pexelsId, esc(LABEL[d.category] ?? 'Recovery'), p.hook, p.sub)];
+  p.slides.forEach((f, i) => s.push(`<div class="card fact"><div class="bar"></div><div class="wrap"><div class="kick">${i + 2} / ${n}</div>
+    <div class="big disp">${esc(f.big)}</div><div class="ans">${esc(f.text)}</div>${src}</div><div class="foot">${brand}</div></div>`));
+  s.push(`<div class="card save"><div class="bar"></div><div class="wrap"><div class="kick">Save this for later</div>
+    <h2 class="disp">${esc(p.save)}</h2>${src}</div><div class="foot">${brand}</div></div>`);
+  s.push(`<div class="cta"><img class="bg" src="${photo(d.hero.pexelsId, W, H)}"><div class="fade full"></div><div class="mid">
+    <div class="kick">The full guide</div><h1 class="disp">Link in bio</h1>
+    <p>Every number here, and the source behind it.</p><div class="path">${SITE}/${esc(d.slug)}/</div></div>
+    <div class="foot">${brand}</div></div>`);
+  return s;
+}
+function factCaption(p, d) {
+  const facts = p.slides.map((f) => `${f.big}: ${f.text}`).join('\n\n');
+  const tags = TAGS[d.category] ?? '#recovery';
+  return clip(`${p.hook}\n\n${facts}\n\nSave this for later: ${p.save}\n\nSource: ${p.source}. The full guide, with every source linked, is at the link in bio.\n${SITE}/${d.slug}/\n\nBy Cole Garrison, GarageRecoveryLab\n\n${tags}`, 2200);
+}
+
 const card = (kick, q, a) => `<div class="card"><div class="bar"></div><div class="wrap"><div class="kick">${kick}</div>
   ${q ? `<h2 class="disp">${esc(clip(q, 90))}</h2>` : ''}<div class="ans${q ? '' : ' big'}">${esc(a)}</div></div><div class="foot">${brand}</div></div>`;
 
@@ -113,6 +143,11 @@ img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .card ul{margin-top:44px;list-style:none;font-size:44px;line-height:1.3}
 .card li{border-left:10px solid var(--c);padding:6px 0 6px 28px;margin-bottom:26px}
 .tight .card h2{font-size:84px}.tight .card .ans,.tight .card .ans.big{font-size:42px;padding:36px 40px}
+.fact .big{font-size:150px;color:var(--c);margin-top:18px}
+.fact .ans{margin-top:34px}
+.save h2{font-size:104px;margin-top:30px}
+.src{margin-top:40px;font-family:"Bricolage Grotesque";font-weight:500;font-size:28px;color:oklch(48% 0.010 75)}
+.tight .fact .big{font-size:120px}.tight .save h2{font-size:84px}
 .card .more{font-size:38px;color:oklch(48% 0.010 75)}
 .cta .mid{position:absolute;left:80px;right:80px;top:330px;color:#fff}
 .cta .kick{color:var(--soft)}
@@ -121,7 +156,7 @@ img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cta .path{margin-top:44px;font-family:"Bricolage Grotesque";font-weight:600;font-size:34px;border-bottom:4px solid var(--c);display:inline-block;padding-bottom:6px}`;
 
 function caption(d) {
-  const [h] = headline(d.title);
+  const [h] = COVERS[d.slug] ? [COVERS[d.slug].hook] : headline(d.title);
   const answer = sentences(PRICED.has(d.type) ? d.description : d.quickAnswer, 600);
   const tags = TAGS[d.category] ?? '#recovery';
   // Instagram: 2,200 characters and 30 hashtags at most; links in captions are not clickable.
@@ -129,29 +164,28 @@ function caption(d) {
 }
 
 const dir = 'src/content/articles';
-const guides = fs.readdirSync(dir).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => {
+const allGuides = fs.readdirSync(dir).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => {
   const raw = fs.readFileSync(path.join(dir, f), 'utf8');
   const [, fm, body] = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   const slug = f.replace(/\.md$/, '');
   return { slug, d: { ...YAML.parse(fm), slug }, body };
-}).filter(({ slug, d }) => d.hero && d.draft === false && (!ONLY || ONLY.includes(slug)));
+}).filter(({ d }) => d.hero && d.draft === false);
+const guides = allGuides.filter(({ slug }) => !ONLY || ONLY.includes(slug));
 
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: W, height: H } });
 let made = 0, failed = 0;
-for (const { slug, d, body } of guides) {
-  const gdir = path.join(OUT, slug);
-  if (fs.existsSync(path.join(gdir, 'slides.json')) && !flag('--force')) continue;
-  const slides = slidesFor(d, body);
+// Renders one carousel into gdir (via a temp dir, so a half-rendered set is never live) and writes slides.json.
+async function render(gdir, slides, cold, meta, label) {
   const tmp = gdir + '.tmp';
   fs.rmSync(tmp, { recursive: true, force: true });
   fs.mkdirSync(tmp, { recursive: true });
-  let ok = true;
   for (const [i, html] of slides.entries()) {
-   // A long answer first gets a smaller type size; only if that still overflows is the guide skipped.
+   let done = false;
+   // A long answer first gets a smaller type size; only if that still overflows is the carousel skipped.
    for (const tight of [false, true]) {
     await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head>
-      <body class="${COLD.has(d.category) ? 'cold' : 'heat'}${tight ? ' tight' : ''}">${html}</body></html>`, { waitUntil: 'networkidle' });
+      <body class="${cold ? 'cold' : 'heat'}${tight ? ' tight' : ''}">${html}</body></html>`, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
     const broken = await page.evaluate(() => [...document.images].some((im) => !im.complete || im.naturalWidth === 0));
     // Text running past the footer means a slide would be cut off; never post that.
@@ -160,27 +194,47 @@ for (const { slug, d, body } of guides) {
       const w = document.querySelector('.txt,.mid'); const f = document.querySelector('.foot');
       return w && f ? w.getBoundingClientRect().bottom > f.getBoundingClientRect().top - 10 : false; });
     if (overflow && !tight) continue;
-    if (broken || overflow) { console.log(`${broken ? 'photo failed' : 'text overflow'}, skipped`, slug, i + 1); ok = false; break; }
+    if (broken || overflow) { console.log(`${broken ? 'photo failed' : 'text overflow'}, skipped`, label, i + 1); break; }
     await page.screenshot({ path: path.join(tmp, `${i + 1}.jpg`), type: 'jpeg', quality: 85 });
+    done = true;
     break;
    }
-   if (!ok) break;
+   if (!done) { fs.rmSync(tmp, { recursive: true, force: true }); failed++; return; }
   }
-  if (!ok) { fs.rmSync(tmp, { recursive: true, force: true }); failed++; continue; }
-  fs.writeFileSync(path.join(tmp, 'slides.json'), JSON.stringify({ slug, published: String(d.published).slice(0, 10), count: slides.length, caption: caption(d) }, null, 2) + '\n');
+  fs.writeFileSync(path.join(tmp, 'slides.json'), JSON.stringify({ ...meta, count: slides.length }, null, 2) + '\n');
   fs.rmSync(gdir, { recursive: true, force: true });
   fs.renameSync(tmp, gdir);
   made++;
 }
+for (const { slug, d, body } of guides) {
+  const gdir = path.join(OUT, slug);
+  if (fs.existsSync(path.join(gdir, 'slides.json')) && !flag('--force')) continue;
+  await render(gdir, slidesFor(d, body), COLD.has(d.category),
+    { slug, published: String(d.published).slice(0, 10), caption: caption(d) }, slug);
+}
+// Fact posts render whenever their guide exists (the queue waits for the guide's date before posting).
+const bySlug = Object.fromEntries(allGuides.map((g) => [g.slug, g.d]));
+const POST_ONLY = opt('--posts')?.split(',');
+for (const p of POSTS) {
+  if (POST_ONLY && !POST_ONLY.includes(p.id)) continue;
+  if (ONLY && !POST_ONLY) continue;
+  const d = bySlug[p.slug];
+  if (!d) { console.log(`post ${p.id}: guide ${p.slug} not found, skipped`); failed++; continue; }
+  const gdir = path.join(OUT, 'p', p.id);
+  if (fs.existsSync(path.join(gdir, 'slides.json')) && !flag('--force')) continue;
+  fs.mkdirSync(path.join(OUT, 'p'), { recursive: true });
+  await render(gdir, factSlides(p, d), COLD.has(d.category),
+    { id: p.id, slug: p.slug, hook: p.hook, published: String(d.published).slice(0, 10), caption: factCaption(p, d) }, `post ${p.id}`);
+}
 if (flag('--sheet')) {
-  for (const { slug } of guides) {
+  for (const slug of [...guides.map((g) => g.slug), ...POSTS.map((p) => `p/${p.id}`)]) {
     const gdir = path.join(OUT, slug);
     if (!fs.existsSync(gdir)) continue;
     const files = fs.readdirSync(gdir).filter((f) => f.endsWith('.jpg')).sort((a, b) => parseInt(a) - parseInt(b));
     await page.setViewportSize({ width: 270 * 5, height: 338 * Math.ceil(files.length / 5) });
     await page.setContent(`<body style="margin:0;display:grid;grid-template-columns:repeat(5,270px)">${files.map((f) =>
       `<img style="width:270px;height:338px" src="data:image/jpeg;base64,${fs.readFileSync(path.join(gdir, f)).toString('base64')}">`).join('')}</body>`);
-    await page.screenshot({ path: path.join(OUT, `${slug}-sheet.png`) });
+    await page.screenshot({ path: path.join(OUT, `${slug.replace('/', '-')}-sheet.png`) });
   }
 }
 await browser.close();

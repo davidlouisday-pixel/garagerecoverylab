@@ -1,0 +1,169 @@
+# Instagram content that isn't generated from a guide automatically. Content, not code: Claude may edit it.
+# Every claim here must already be on the guide named in `slug`, with its source in that guide's Sources section.
+# No em-dashes, no prices (posted images can't be edited), no testing claims.
+#
+# covers: a hook for a guide's own carousel (posted on its release day). The hook replaces the guide title
+#         on the first slide and opens the caption. Keep hooks under about 60 characters.
+# posts:  single-fact carousels posted by the Instagram queue, oldest first, only once the guide is live.
+#         hook = first slide, sub = one line under it, slides = 2 to 4 facts ({big, text}),
+#         save = the one-line takeaway on the "save this" slide, source = short citation shown on the slides.
+
+covers:
+  dry-sauna-vs-wet-sauna:
+    hook: "Same sauna. Two very different rooms."
+    sub: "Dry, wet and steam, by the numbers"
+  sauna-for-weight-loss:
+    hook: "That pound you sweated out? It's coming back."
+    sub: "What 674 students on a scale showed"
+  sauna-etiquette:
+    hook: "Ask before you throw water on the stones."
+    sub: "Sauna manners, from the Finnish Sauna Society"
+  sauna-studies:
+    hook: "Most famous sauna stats come from one study."
+    sub: "What the Finnish KIHD cohort actually measured"
+  garage-gym-heater:
+    hook: "The heater that's a bad idea in your garage gym."
+    sub: "Electric vs propane, and why it matters"
+  speediance-vs-tonal:
+    hook: "250 lb vs 220 lb isn't the real difference."
+    sub: "Speediance vs Tonal, side by side"
+  hot-tub-electrical-requirements:
+    hook: "Your hot tub has a 5-foot rule."
+    sub: "What the electrical code asks for"
+  garage-sauna:
+    hook: "A real sauna fits in 4 by 6 feet of garage."
+    sub: "Size, power and the insulation most people skip"
+  sauna-benefits:
+    hook: "What 20 years of sauna research links it to."
+    sub: "And what it can't prove"
+  sauna-before-bed:
+    hook: "Warm up 1 to 2 hours before bed, not right before."
+    sub: "What the sleep research suggests"
+  contrast-therapy:
+    hook: "Hot then cold: better than resting. Better than cold alone?"
+    sub: "What a 2013 meta-analysis found"
+
+posts:
+  - id: cold-after-lifting
+    slug: cold-plunge-benefits
+    hook: "Your ice bath might be shrinking your gains."
+    sub: "A 12-week trial most plunge ads leave out"
+    slides:
+      - big: "12 weeks"
+        text: "21 active men strength trained twice a week. After each session, half sat in cold water for 10 minutes and half did a light active cool-down."
+      - big: "Less muscle"
+        text: "The active cool-down group gained more muscle mass and more strength. Cold water also blunted the signals that drive muscle growth after a workout."
+      - big: "Timing matters"
+        text: "Lifting for size or strength? Plunge on rest days or after cardio, not right after your session."
+    save: "Lift first. Plunge on a different day, or hours later."
+    source: "Roberts et al., The Journal of Physiology, 2015"
+
+  - id: sauna-4-to-7
+    slug: how-often-should-you-use-a-sauna
+    hook: "4 sauna sessions a week. 63% lower risk."
+    sub: "The Finnish number everyone quotes"
+    slides:
+      - big: "2,315 men"
+        text: "A Finnish study followed middle-aged men for about 20 years and grouped them by sauna sessions per week."
+      - big: "63% lower"
+        text: "Men who used a sauna 4 to 7 times a week had about a 63% lower risk of sudden cardiac death than men who went once a week."
+      - big: "The catch"
+        text: "It's observational. It shows a strong link, not proof the sauna caused it, and it was mostly men."
+    save: "2 to 3 sessions a week suits most people. Build up slowly."
+    source: "Laukkanen et al., JAMA Internal Medicine, 2015"
+
+  - id: sauna-water-weight
+    slug: sauna-for-weight-loss
+    hook: "A sauna won't melt fat. Here's what it does take off."
+    sub: "674 students, weighed before and after"
+    slides:
+      - big: "0.8 to 1.1 lb"
+        text: "Two 10-minute sessions at 194°F took off about 0.8 lb in women and 1.1 lb in men on average."
+      - big: "It's water"
+        text: "Almost all of that is sweat, and it comes back when you drink. No good study shows a sauna causes real fat loss on its own."
+    save: "Drink water after every session. The scale drop isn't fat."
+    source: "Podstawski et al., The Scientific World Journal, 2014"
+
+  - id: plunge-sweet-spot
+    slug: cold-plunge-temperature
+    hook: "Colder isn't better. The research found a sweet spot."
+    sub: "Cold plunge temperature, from a meta-analysis"
+    slides:
+      - big: "52 to 59°F"
+        text: "For muscle soreness, a 2016 meta-analysis found the best results with water at 52 to 59°F (11 to 15°C)."
+      - big: "50°F and below"
+        text: "Colder water did not show a clear extra benefit in that analysis."
+      - big: "Start short"
+        text: "Beginners: 1 to 3 minutes, a bit warmer, and never plunge alone."
+    save: "Aim for 52 to 59°F. Start at 1 to 3 minutes."
+    source: "Machado et al., Sports Medicine, 2016"
+
+  - id: sauna-after-training
+    slug: sauna-before-or-after-workout
+    hook: "15 minutes of sauna after training did this in 8 weeks."
+    sub: "A randomized trial from Finland"
+    slides:
+      - big: "3x a week"
+        text: "Everyone trained 50 minutes: 20 minutes of resistance work, then 30 minutes of cardio. One group added a 15-minute sauna after each session."
+      - big: "8 weeks later"
+        text: "The sauna group had bigger gains in cardiorespiratory fitness and bigger drops in systolic blood pressure and total cholesterol."
+      - big: "After, not before"
+        text: "Heat before training spends the sweat and heart rate you need for the session itself."
+    save: "Train first, then 15 to 20 minutes of heat. Drink water."
+    source: "Lee et al., 2022, University of Jyväskylä"
+
+  - id: plunge-noradrenaline
+    slug: cold-plunge-benefits
+    hook: "Why a cold plunge makes you feel so wired."
+    sub: "What cold water does to your brain chemistry"
+    slides:
+      - big: "530%"
+        text: "Young men sat in 57°F water up to the neck for an hour. Blood noradrenaline rose about 530%."
+      - big: "250%"
+        text: "Dopamine rose about 250%, and metabolic rate about 350%."
+      - big: "Short term"
+        text: "That's the response during the plunge. It isn't proof of long-term mood or weight benefits."
+    save: "The buzz is real. The long-term claims are less proven."
+    source: "Šrámek et al., European Journal of Applied Physiology, 2000"
+
+  - id: sauna-colds
+    slug: sauna-when-sick
+    hook: "Sauna users caught about half as many colds."
+    sub: "One small trial, and its limits"
+    slides:
+      - big: "25 vs 25"
+        text: "In a 1990 trial, 25 regular sauna users had significantly fewer colds than 25 people who didn't use one."
+      - big: "About half"
+        text: "In the last three months of the study, the sauna group had about half as many colds."
+      - big: "Not a cure"
+        text: "No good study shows a sauna shortens a cold you already have. Skip it with a fever or body aches."
+    save: "Prevention maybe. Cure no. Skip the sauna with a fever."
+    source: "Ernst et al., Annals of Medicine, 1990"
+
+  - id: steam-vs-sauna-research
+    slug: sauna-vs-steam-room
+    hook: "Steam room or sauna? Only one has the big studies."
+    sub: "Heat, humidity and the research behind each"
+    slides:
+      - big: "150 to 195°F"
+        text: "A sauna uses dry heat, usually under 20% humidity."
+      - big: "110 to 122°F"
+        text: "A steam room runs cooler, but the air is close to 100% humidity."
+      - big: "Dry wins on data"
+        text: "Almost all of the long-term health research, including the Finnish heart studies, was done in dry saunas."
+    save: "Want the studied benefits? Pick the dry sauna."
+    source: "Cleveland Clinic; Laukkanen et al., 2015"
+
+  - id: zero-gravity-nasa
+    slug: zero-gravity-massage-chair
+    hook: "\"Zero gravity\" massage chairs and the NASA claim."
+    sub: "What NASA actually says"
+    slides:
+      - big: "The pitch"
+        text: "Makers say the reclined, legs-up position is based on NASA research into the body's relaxed posture in space."
+      - big: "NASA's view"
+        text: "NASA says there's no single zero gravity posture, only a range."
+      - big: "Unproven"
+        text: "Claims that the position boosts circulation or recovery are mostly manufacturer claims, not tested in massage chair studies."
+    save: "Buy it for comfort, not for a recovery claim."
+    source: "NASA Spinoff, 2020"

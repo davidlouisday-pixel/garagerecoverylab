@@ -1,0 +1,33 @@
+# Posts single-fact carousels from ig/posts.yml between releases, ramped by ig/ramp.json (posts a day per
+# account, counting the release post). Runs hourly in the daytime; post-instagram.mjs --queue only posts when
+# the hour is one of the day's slots, a fact post's guide is live, and the day's total isn't reached.
+# The daily release workflow renders the slides (public/ig/p/<id>/), so this job never renders or pushes.
+name: Instagram queue
+on:
+  schedule:
+    - cron: '37 13-23 * * *' # 8:37 AM to 6:37 PM Eastern (standard time)
+    - cron: '37 0-2 * * *' # 7:37 PM to 9:37 PM Eastern
+  workflow_dispatch:
+    inputs:
+      now:
+        description: 'Post the next fact post now, ignoring the time slot'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: instagram-queue
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - name: Post the next fact post if this hour is a slot
+        run: node scripts/post-instagram.mjs --queue ${{ inputs.now && '--now' || '' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
