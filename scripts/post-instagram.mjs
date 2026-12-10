@@ -24,6 +24,11 @@ const ME = IG_USER_ID ? `/${IG_USER_ID}` : '/me';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 if (!TOKEN) { console.log('IG_TOKEN not set; skipping Instagram.'); process.exit(0); }
+// ig/ramp.json "pausedUntil": "YYYY-MM-DD" stops all posting (release and queue) until that date, e.g. after a spam block.
+const RAMP = fs.existsSync('ig/ramp.json') ? JSON.parse(fs.readFileSync('ig/ramp.json', 'utf8')) : {};
+if (RAMP.pausedUntil && new Date().toISOString().slice(0, 10) < RAMP.pausedUntil && !args.includes('--check')) {
+  console.log(`Instagram paused until ${RAMP.pausedUntil} (ig/ramp.json); nothing posted.`); process.exit(0);
+}
 if (!IG_LOGIN && !IG_USER_ID) { console.error('IG_USER_ID is required with a system-user token.'); process.exit(1); }
 
 async function call(method, path, params = {}) {
