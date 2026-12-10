@@ -13,3 +13,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-07: what-is-a-smart-home-gym
 - 2026-12-08: hot-tub-vs-sauna
 - 2026-12-09: outdoor-sauna
+- 2026-12-10: dry-sauna-vs-wet-sauna
