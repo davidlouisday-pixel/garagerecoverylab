@@ -98,7 +98,18 @@ async function publish(urls, caption) {
     if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`container ${status_code}`);
     await sleep(5000);
   }
-  return (await call('POST', `${ME}/media_publish`, { creation_id: id })).id;
+  try {
+    return (await call('POST', `${ME}/media_publish`, { creation_id: id })).id;
+  } catch (e) {
+    // Meta sometimes answers media_publish with code 4 / 2207051 ("action is blocked") yet publishes the post
+    // (seen Dec 6 to 10, 2026). Look for the caption before calling it a failure, so it isn't retried or counted as a block.
+    if (!/2207051/.test(e.message)) throw e;
+    await sleep(20000);
+    const latest = await call('GET', `${ME}/media`, { fields: 'id,caption', limit: '5' });
+    const live = latest.data?.find((m) => m.caption?.trim() === caption.trim());
+    if (live) { console.log(`Meta returned 2207051, but the post is live (media ${live.id}).`); return live.id; }
+    throw e;
+  }
 }
 // Meta's "action is blocked" spam flag. The weekly run reads this line and steps the ramp back.
 const spam = (e) => /2207051/.test(e.message) && console.error('SPAM BLOCK (code 4 / 2207051): back off the ramp.');
