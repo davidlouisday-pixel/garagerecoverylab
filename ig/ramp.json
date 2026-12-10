@@ -1,4 +1,4 @@
 {
   "perDay": 1,
-  "note": "Total Instagram posts a day on this account, counting the release post. Ramp: 1, 2, 3, 5, then 10, one clean week per step; any 2207051 spam block steps back one level for two weeks."
+  "note": "Total Instagram posts a day on this account, counting the release post. Ramp: 1, 2, 3, then 5 (David's cap), one clean week per step. A 2207051 only counts as a block when the post did not go live."
 }
