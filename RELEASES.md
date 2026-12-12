@@ -15,3 +15,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-09: outdoor-sauna
 - 2026-12-10: dry-sauna-vs-wet-sauna
 - 2026-12-11: sauna-for-weight-loss
+- 2026-12-12: sauna-etiquette,sauna-studies
