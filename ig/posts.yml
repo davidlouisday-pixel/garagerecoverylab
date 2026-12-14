@@ -42,6 +42,30 @@ covers:
   contrast-therapy:
     hook: "Hot then cold: better than resting. Better than cold alone?"
     sub: "What a 2013 meta-analysis found"
+  tonal-alternatives:
+    hook: "Tonal's biggest complaints, and 4 gyms that fix them."
+    sub: "Smart gyms without the wall mount"
+  sauna-and-blood-pressure:
+    hook: "One sauna session, 7 points off blood pressure."
+    sub: "What a 2018 study of 102 adults measured"
+  garage-gym-flooring:
+    hook: "Foam tiles and free weights don't mix."
+    sub: "Stall mats, tiles and rolls compared"
+  do-sauna-blankets-work:
+    hook: "Nobody has tested sauna blankets in a trial."
+    sub: "What they can and can't do"
+  massage-chair-for-back-pain:
+    hook: "Doctors list massage for back pain. Not chairs."
+    sub: "What the evidence actually covers"
+  tonal-cost:
+    hook: "The Tonal sticker isn't what you'll pay."
+    sub: "Buy, rent or refurbished, worked out"
+  hot-tub-maintenance:
+    hook: "3 numbers keep your hot tub water safe."
+    sub: "The CDC's chlorine, pH and heat limits"
+  hot-tub-pad:
+    hook: "A filled hot tub can weigh 8,000 pounds."
+    sub: "Concrete, pavers, gravel or deck"
 
 posts:
   - id: cold-after-lifting
@@ -167,3 +191,157 @@ posts:
         text: "Claims that the position boosts circulation or recovery are mostly manufacturer claims, not tested in massage chair studies."
     save: "Buy it for comfort, not for a recovery claim."
     source: "NASA Spinoff, 2020"
+
+  - id: sauna-174f
+    slug: how-hot-should-a-sauna-be
+    hook: "The famous sauna study ran at 174°F. Not hotter."
+    sub: "What the Finnish research actually used"
+    slides:
+      - big: "174°F"
+        text: "In the 20-year Finnish study of 2,315 men, the average sauna temperature was about 174°F (78.9°C)."
+      - big: "14 minutes"
+        text: "The average session in that study lasted about 14 minutes."
+      - big: "Not about heat"
+        text: "The study grouped men by how often and how long they went, not by temperature. It can't tell you 190°F beats 170°F."
+    save: "The research sessions were in the 170s °F, about 14 minutes."
+    source: "Laukkanen et al., JAMA Internal Medicine, 2015"
+
+  - id: sauna-19-minutes
+    slug: how-long-should-you-stay-in-a-sauna
+    hook: "Over 19 minutes vs under 11. The study saw a gap."
+    sub: "How long to stay in a sauna"
+    slides:
+      - big: "19+ minutes"
+        text: "In a 20-year Finnish study, sessions longer than 19 minutes were linked with lower risk of fatal heart disease than sessions under 11 minutes."
+      - big: "Association"
+        text: "It's observational. It shows a link, not proof that longer sessions caused it."
+      - big: "Start at 5"
+        text: "Cleveland Clinic suggests about 15 to 20 minutes, starting at 5 minutes if you're new and adding time gradually."
+    save: "New? Start at 5 minutes. Work up to 15 to 20."
+    source: "Laukkanen et al., JAMA Internal Medicine, 2015; Cleveland Clinic"
+
+  - id: infrared-jump
+    slug: sauna-for-muscle-recovery
+    hook: "20 minutes of sauna after lifting, 14 hours later."
+    sub: "A 2023 trial with 16 basketball players"
+    slides:
+      - big: "16 players"
+        text: "They did a hard strength and plyometric workout twice. After one they rested 20 minutes, after the other they sat in an infrared sauna at about 109°F."
+      - big: "14 hours later"
+        text: "Jump performance had dropped less after the sauna session, soreness was lower, and players rated their recovery higher."
+      - big: "Small study"
+        text: "16 men and one workout. Promising, not the final word."
+    save: "Heat after training, not before. 15 to 20 minutes."
+    source: "Ahokas et al., Biology of Sport, 2023"
+
+  - id: sauna-plasma
+    slug: sauna-for-muscle-recovery
+    hook: "Runners added sauna after training. Endurance jumped 32%."
+    sub: "A small 2007 study on heat and blood volume"
+    slides:
+      - big: "3 weeks"
+        text: "Six runners sat in a sauna for about 30 minutes after training, roughly 13 times over three weeks."
+      - big: "+7% plasma"
+        text: "Plasma volume rose by about 7%, and time to exhaustion went up by 32%."
+      - big: "Six people"
+        text: "A tiny study. More plasma volume is one likely reason heat helps endurance."
+    save: "Heat after training may help endurance. Drink water."
+    source: "Scoon et al., Journal of Science and Medicine in Sport, 2007"
+
+  - id: heat-timing
+    slug: sauna-for-muscle-recovery
+    hook: "Heat helps sore legs. But timing changed the result."
+    sub: "60 adults, sore on purpose"
+    slides:
+      - big: "60 adults"
+        text: "They did hard squat sets to make their legs sore. One group wore low-level heat wraps for 8 hours right after."
+      - big: "Right after"
+        text: "The heat group had less soreness than the group that got no heat. Heat applied 24 hours later helped less."
+      - big: "Not a sauna"
+        text: "This used heat wraps, not a sauna. It points to the same idea: warm the muscles soon after training."
+    save: "Warm the muscles soon after training, not the next day."
+    source: "Petrofsky et al., Clinical Journal of Sport Medicine, 2017"
+
+  - id: massage-chair-trial
+    slug: are-massage-chairs-good-for-you
+    hook: "15 minutes in a massage chair, 3 times a week."
+    sub: "What a 2025 randomized trial found"
+    slides:
+      - big: "4 weeks"
+        text: "Hospital workers used an automated massage chair for 15 minutes, 3 times a week, for 4 weeks."
+      - big: "Less stress"
+        text: "The authors found the chair eased depression, stress and musculoskeletal pain compared with relaxation audio in the same chair, switched off."
+      - big: "24 people"
+        text: "A small, short trial in people picked for high stress. Benefits showed up over 6 to 12 sessions, not one."
+    save: "Short, regular sessions. Start gentle."
+    source: "Ong et al., Health Science Reports, 2025"
+
+  - id: infrared-review
+    slug: infrared-sauna-benefits
+    hook: "40 sauna studies. Only 13 were randomized."
+    sub: "How strong the dry sauna evidence really is"
+    slides:
+      - big: "3,855 people"
+        text: "A 2018 systematic review found 40 clinical studies of regular dry sauna use, infrared and traditional, with 3,855 participants."
+      - big: "13 RCTs"
+        text: "Only 13 were randomized controlled trials, and most studies were small, often under 40 people."
+      - big: "Mostly mild"
+        text: "Side effects were mostly mild, such as discomfort with the heat."
+    save: "Promising research, but mostly small studies."
+    source: "Hussain and Cohen, Evidence-Based Complementary and Alternative Medicine, 2018"
+
+  - id: infrared-heart-rate
+    slug: infrared-sauna-benefits
+    hook: "Infrared vs traditional: what your heart rate did."
+    sub: "From a 2015 Finnish trial"
+    slides:
+      - big: "71 bpm"
+        text: "Heart rate after a far-infrared sauna session averaged 71 beats per minute."
+      - big: "92 bpm"
+        text: "After a traditional sauna session in the same study, it averaged 92."
+      - big: "Lighter load"
+        text: "The researchers called infrared a very light load on the body. The study had 10 men and was partly funded by a sauna maker."
+    save: "Infrared is the gentler heat. Traditional works harder."
+    source: "Mero et al., SpringerPlus, 2015"
+
+  - id: hot-bath-arteries
+    slug: hot-tub-vs-sauna
+    hook: "8 weeks of hot baths nearly doubled one heart measure."
+    sub: "A 2016 study in sedentary adults"
+    slides:
+      - big: "105°F, 60 min"
+        text: "20 young, sedentary adults soaked 4 to 5 times a week for 8 weeks. The hot group sat in 105°F water for 60 minutes a session."
+      - big: "5.6% to 10.9%"
+        text: "Blood vessel function (flow-mediated dilation) rose from 5.6% to 10.9% compared with a lukewarm bath group."
+      - big: "Not your hot tub"
+        text: "The water was hotter than the 104°F consumer limit, for a full hour, supervised. A 15 minute soak is a much smaller dose."
+    save: "Promising, but home hot tubs stop at 104°F for a reason."
+    source: "Brunt et al., The Journal of Physiology, 2016"
+
+  - id: hot-tub-limits
+    slug: hot-tub-vs-sauna
+    hook: "Your hot tub has a hard limit: 104°F."
+    sub: "The numbers from the CDC and CPSC"
+    slides:
+      - big: "104°F max"
+        text: "The CDC says hot tub water should not exceed 104°F. The CPSC gives the same limit and calls 100°F safe for a healthy adult."
+      - big: "Pregnancy"
+        text: "The CPSC warns that soaking above 102°F can harm a fetus in the first three months, and advises 100°F or below."
+      - big: "77 to 113°F"
+        text: "The CDC notes that range is ideal for Legionella growth. Keeping sanitizer levels right is what controls it."
+    save: "Never above 104°F. Keep sanitizer in range."
+    source: "CDC; U.S. Consumer Product Safety Commission"
+
+  - id: sauna-dementia
+    slug: hot-tub-vs-sauna
+    hook: "4 to 7 saunas a week, 66% lower dementia risk."
+    sub: "From the same Finnish men, followed 20 years"
+    slides:
+      - big: "2,315 men"
+        text: "The Kuopio study in eastern Finland followed middle-aged men for about 20 years."
+      - big: "66% lower"
+        text: "4 to 7 sauna sessions a week was linked to about a 66% lower risk of dementia than one session a week."
+      - big: "The catch"
+        text: "It's observational and only men. It shows a link, not proof the sauna caused it."
+    save: "A strong link, not proof. 2 to 3 sessions suits most people."
+    source: "Laukkanen et al., Age and Ageing, 2017"
