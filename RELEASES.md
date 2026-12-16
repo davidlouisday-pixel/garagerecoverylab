@@ -19,3 +19,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-13: garage-gym-heater
 - 2026-12-14: speediance-vs-tonal
 - 2026-12-15: hot-tub-electrical-requirements
+- 2026-12-16: garage-sauna
