@@ -20,3 +20,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-14: speediance-vs-tonal
 - 2026-12-15: hot-tub-electrical-requirements
 - 2026-12-16: garage-sauna
+- 2026-12-17: how-much-does-a-massage-chair-cost
