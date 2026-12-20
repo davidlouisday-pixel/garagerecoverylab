@@ -23,3 +23,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-17: how-much-does-a-massage-chair-cost
 - 2026-12-18: sauna-benefits
 - 2026-12-19: sauna-before-bed
+- 2026-12-20: contrast-therapy
