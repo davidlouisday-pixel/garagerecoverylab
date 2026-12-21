@@ -9,6 +9,9 @@
 #         save = the one-line takeaway on the "save this" slide, source = short citation shown on the slides.
 
 covers:
+  hot-tub-temperature:
+    hook: "104°F is the ceiling, not the setting."
+    sub: "Hot tub temperature and soak time"
   dry-sauna-vs-wet-sauna:
     hook: "Same sauna. Two very different rooms."
     sub: "Dry, wet and steam, by the numbers"
