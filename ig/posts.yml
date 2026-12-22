@@ -9,6 +9,12 @@
 #         save = the one-line takeaway on the "save this" slide, source = short citation shown on the slides.
 
 covers:
+  clearlight-vs-sunlighten:
+    hook: "Lifetime parts or 7 years. That's the real Clearlight vs Sunlighten gap."
+    sub: "Two 2-person infrared saunas, side by side"
+  inflatable-hot-tub:
+    hook: "One reviewer waited 48 hours for an inflatable hot tub to hit 104°F."
+    sub: "Are inflatable hot tubs worth it?"
   hot-tub-temperature:
     hook: "104°F is the ceiling, not the setting."
     sub: "Hot tub temperature and soak time"
