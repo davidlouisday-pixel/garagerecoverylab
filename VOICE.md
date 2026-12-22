@@ -8,7 +8,7 @@ Google ranks on helpfulness, not authorship. What gets a site hurt is the patter
 
 - Trains seven days a week. Splits upper body and lower body plus cardio on alternating days; Monday is a recovery day of walking and the sauna. Weekends are one cardio and lower body day and one upper body day. Uses machines, free weights and cables, and ran a kettlebell day for a while.
 - Cardio is mostly interval training with some threshold work, mostly running, sometimes the stepper or elliptical.
-- Trained in his own garage gym for about six years: a bench, Olympic weights, kettlebells, dumbbells, a hyperextension setup, TRX, a stepper, a pull up bar with hanging straps for knee raises, a BOSU ball, rubber flooring and an electric heater for winter. Friends trained there with him.
+- Trained in his own garage gym for about six years: a bench, Olympic weights, kettlebells, dumbbells, a hyperextension setup, TRX, a stepper, a pull up bar with hanging straps for knee raises, a BOSU ball, rubber mat flooring (confirmed 2026-12-22) and an electric heater for winter. Friends trained there with him.
 - Moved to a commercial gym after relocating: no training partners anymore, he doesn't like training in the cold, he wanted bigger lifts, and the sauna is a big plus.
 - Uses the gym's sauna right after training, four or more times a week (weekdays), about 20 minutes at 180 to 190°F, sitting on the top bench. It is a big electric heater with rocks (traditional, Finnish style), and he doesn't pour water on the rocks there. Brand unknown.
 - Drinks roughly 24 to 32 oz of water before the sauna and about 24 oz after, and pours cool water from the sink over his head and neck when he gets out.
@@ -17,6 +17,7 @@ Google ranks on helpfulness, not authorship. What gets a site hurt is the patter
 - Has used a steam room, an infrared sauna, a hot tub and a massage chair (not owned, not tested as products). Infrared felt like heat radiating through his body, a traditional sauna feels like heat from the outside in; he heats up much faster in a hot tub; a massage chair felt great for recovery. These are impressions, not health claims.
 - Would need a home sauna if his gym didn't have one. Cost is the main thing stopping him.
 - Afterward he feels relaxed, clear-minded, looser and less stiff, a bit euphoric, and finds sleep and recovery easier. That is his experience, never a health claim.
+- Has never felt lightheaded after a session at 180°F or above (David, 2026-12-22). That is one person's experience, never evidence that saunas are safe for readers; safety advice still comes from cited sources.
 - Does NOT cold plunge. Does not own a home sauna, hot tub, massage chair or smart gym. Has not tested any product.
 - Buys big things by reading reviews across a lot of sources and comparing them, which is how the roundups are built.
 
