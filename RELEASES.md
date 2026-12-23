@@ -26,3 +26,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-20: contrast-therapy
 - 2026-12-21: tonal-alternatives
 - 2026-12-22: sauna-and-blood-pressure
+- 2026-12-23: garage-gym-flooring
