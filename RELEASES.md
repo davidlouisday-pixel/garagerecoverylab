@@ -29,3 +29,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-23: garage-gym-flooring
 - 2026-12-24: do-sauna-blankets-work
 - 2026-12-25: massage-chair-for-back-pain
+- 2026-12-26: tonal-cost
