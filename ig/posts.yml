@@ -9,6 +9,12 @@
 #         save = the one-line takeaway on the "save this" slide, source = short citation shown on the slides.
 
 covers:
+  best-smart-home-gym:
+    hook: "The cheapest smart gym to own isn't the cheapest to buy."
+    sub: "Five machines ranked by 3-year cost"
+  sauna-heater:
+    hook: "A 7 kW sauna heater needs a bigger breaker than a 6 kW one."
+    sub: "Electric, wood or infrared, and the wiring"
   clearlight-vs-sunlighten:
     hook: "Lifetime parts or 7 years. That's the real Clearlight vs Sunlighten gap."
     sub: "Two 2-person infrared saunas, side by side"
@@ -354,3 +360,133 @@ posts:
         text: "It's observational and only men. It shows a link, not proof the sauna caused it."
     save: "A strong link, not proof. 2 to 3 sessions suits most people."
     source: "Laukkanen et al., Age and Ageing, 2017"
+  - id: stall-mats
+    slug: garage-gym-flooring
+    hook: "The best garage gym floor comes from a farm store."
+    sub: "Why rubber stall mats win"
+    slides:
+      - big: "3/4 inch"
+        text: "Rubber stall mats 3/4 inch thick are the usual value pick for a garage gym floor."
+      - big: "24 sq ft"
+        text: "Each 4 by 6 foot mat covers 24 square feet and weighs about 100 pounds."
+      - big: "No foam"
+        text: "Foam tiles aren't suitable under free weights."
+    save: "Stall mats for weights. Foam for stretching only."
+    source: "GarageRecoveryLab flooring guide"
+  - id: blanket-trials
+    slug: do-sauna-blankets-work
+    hook: "Sauna blanket benefits come from studies of real saunas."
+    sub: "What the research actually tested"
+    slides:
+      - big: "0 trials"
+        text: "I found no published trials testing sauna blankets themselves."
+      - big: "Finnish saunas"
+        text: "The health findings people quote come from traditional saunas used for years."
+      - big: "Water weight"
+        text: "Weight lost in a blanket is sweat. It comes back when you drink."
+    save: "A blanket makes you sweat. That's what's proven."
+    source: "2018 systematic review of dry sauna studies"
+  - id: chair-back-pain
+    slug: massage-chair-for-back-pain
+    hook: "Doctors list massage for back pain. Not massage chairs."
+    sub: "What the guideline and the review say"
+    slides:
+      - big: "First choice"
+        text: "The American College of Physicians lists massage, alongside heat, among first options for acute and subacute low back pain."
+      - big: "Low confidence"
+        text: "A 2015 Cochrane review had very little confidence in massage overall."
+      - big: "Hands, not chairs"
+        text: "Those studies used hands-on massage, not chairs. New, severe or worsening pain needs a doctor."
+    save: "A chair is a comfort tool, not a treatment."
+    source: "ACP guideline, Cochrane 2015"
+  - id: tub-numbers
+    slug: hot-tub-maintenance
+    hook: "Three numbers keep a hot tub safe. Most owners guess them."
+    sub: "The CDC's hot tub targets"
+    slides:
+      - big: "3 ppm"
+        text: "Free chlorine of at least 3 ppm, or bromine of 4 to 8 ppm."
+      - big: "7.0 to 7.8"
+        text: "Keep pH between 7.0 and 7.8."
+      - big: "104°F"
+        text: "Water no hotter than 104°F."
+      - big: "Test first"
+        text: "Test before you soak, and shock after heavy use."
+    save: "Chlorine 3+, pH 7.0 to 7.8, 104°F max."
+    source: "CDC"
+  - id: pad-weight
+    slug: hot-tub-pad
+    hook: "A filled hot tub can weigh up to 8,000 pounds."
+    sub: "What it needs underneath"
+    slides:
+      - big: "Up to 8,000 lb"
+        text: "A filled hot tub weighs roughly 2,000 to 8,000 pounds."
+      - big: "4 inches"
+        text: "Master Spas, Caldera and Bullfrog all name a reinforced concrete slab at least 4 inches thick as the standard."
+      - big: "120 lb"
+        text: "Caldera specifies a slab that supports at least 120 pounds per square foot."
+    save: "Never on grass. A deck needs an engineer."
+    source: "Manufacturer installation guides"
+  - id: bp-one-session
+    slug: sauna-and-blood-pressure
+    hook: "One 30-minute sauna dropped blood pressure 7 points."
+    sub: "A 2018 study of 102 adults"
+    slides:
+      - big: "137 to 130"
+        text: "Average systolic pressure fell from 137 to 130 mmHg after one 30-minute session at about 163°F."
+      - big: "30 minutes later"
+        text: "It was still lower 30 minutes after the session."
+      - big: "24.7 years"
+        text: "A Finnish study following 1,621 men linked 4 to 7 sessions a week with about half the risk of high blood pressure. An association, not proof."
+    save: "Uncontrolled blood pressure? Ask a doctor first."
+    source: "Zaccardi et al. 2018; Kuopio cohort"
+  - id: contrast-meta
+    slug: contrast-therapy
+    hook: "Hot and cold beat sitting still. Not much else."
+    sub: "What a 2013 meta-analysis found"
+    slides:
+      - big: "Less soreness"
+        text: "Contrast water therapy reduced soreness and strength loss better than passive rest."
+      - big: "A tie"
+        text: "It wasn't clearly better than cold water alone, compression or active recovery."
+    save: "Lifting for size? Keep the cold away from training."
+    source: "Bieuzen et al. 2013 meta-analysis"
+  - id: heat-before-bed
+    slug: sauna-before-bed
+    hook: "Heat 1 to 2 hours before bed. Fall asleep 10 minutes faster."
+    sub: "The closest evidence on sauna and sleep"
+    slides:
+      - big: "1 to 2 hours"
+        text: "A 2019 meta-analysis of warm baths and showers found heating the body 1 to 2 hours before bed helped sleep."
+      - big: "10 minutes"
+        text: "People fell asleep about 10 minutes faster."
+      - big: "Not saunas"
+        text: "There's little direct research on saunas and sleep. That bath study is the nearest thing."
+    save: "Finish an hour before bed, cool down, drink water."
+    source: "Haghayegh et al. 2019"
+  - id: garage-heat-door
+    slug: garage-gym-heater
+    hook: "The best garage gym heater upgrade might be the door."
+    sub: "Heating a garage gym safely"
+    slides:
+      - big: "1,500 W"
+        text: "A 1,500-watt plug-in heater suits a small, insulated space. A two-car garage usually needs a hardwired 240-volt unit."
+      - big: "No unvented"
+        text: "The Department of Energy doesn't recommend unvented combustion heaters indoors because of carbon monoxide."
+      - big: "Insulate"
+        text: "Insulating the garage door often matters more than the heater."
+    save: "Electric heat, insulated door."
+    source: "US Department of Energy"
+  - id: heater-amps
+    slug: sauna-heater
+    hook: "A 6 kW sauna heater pulls 25 amps."
+    sub: "What a sauna heater needs from your panel"
+    slides:
+      - big: "240V"
+        text: "Most traditional electric sauna heaters need their own 240-volt circuit."
+      - big: "25 A"
+        text: "A 6,000 watt heater draws about 25 amps on a 30 amp breaker with 10 AWG wire."
+      - big: "40 A"
+        text: "At 7,000 watts the chart moves to a 40 amp breaker and 8 AWG wire."
+    save: "Get the electrician's quote before you pick the heater."
+    source: "Sauna Heater Supply wiring chart"
