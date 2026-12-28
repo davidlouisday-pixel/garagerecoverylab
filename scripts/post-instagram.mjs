@@ -72,13 +72,15 @@ if (QUEUE) {
   const hour = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
   const slots = Array.from({ length: q }, (_, i) => 9 + Math.floor(((i + 0.5) * 12) / q));
   if (!q) { console.log(`Ramp is ${perDay}/day: release post only.`); process.exit(0); }
-  if (!args.includes('--now') && !slots.includes(hour)) { console.log(`Hour ${hour} ET is not a slot (${slots.join(', ')}).`); process.exit(0); }
+  // GitHub skips many hourly cron runs, so a missed slot is caught up by the next run that does fire.
+  var due = args.includes('--now') ? q : slots.filter((s) => hour >= s).length;
+  if (!due || hour > 21) { console.log(`Hour ${hour} ET: no slot due yet (${slots.join(', ')}).`); process.exit(0); }
 }
 
 // Up to 300 recent captions, so a fact post isn't repeated even at several posts a day.
 const recent = { data: [] };
 for (let next = null, i = 0; i < 3; i++) {
-  const r = next ? await (await fetch(next)).json() : await call('GET', `${ME}/media`, { fields: 'caption', limit: '100' });
+  const r = next ? await (await fetch(next)).json() : await call('GET', `${ME}/media`, { fields: 'caption,timestamp', limit: '100' });
   recent.data.push(...(r.data ?? []));
   next = r.paging?.next;
   if (!next) break;
@@ -119,6 +121,10 @@ if (QUEUE) {
   const lim = await call('GET', `${ME}/content_publishing_limit`, { fields: 'quota_usage' });
   const used = lim.data?.[0]?.quota_usage ?? 0;
   if (used >= perDay) { console.log(`${used} posts in the last 24 hours, ramp allows ${perDay}; waiting.`); process.exit(0); }
+  // At most one post per due slot today (plus the release post), so a catch-up never bursts.
+  const etDay = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(d);
+  const postsToday = recent.data.filter((m) => m.timestamp && etDay(new Date(m.timestamp)) === etDay(new Date())).length;
+  if (postsToday >= due + 1) { console.log(`${postsToday} posts today, ${due} fact slot(s) due; waiting.`); process.exit(0); }
   const today = new Date().toISOString().slice(0, 10);
   const YAML = (await import('yaml')).default;
   const posts = (YAML.parse(fs.readFileSync('ig/posts.yml', 'utf8'))?.posts ?? []);
