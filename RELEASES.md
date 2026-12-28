@@ -31,3 +31,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-25: massage-chair-for-back-pain
 - 2026-12-26: tonal-cost
 - 2026-12-27: hot-tub-maintenance
+- 2026-12-28: hot-tub-pad
