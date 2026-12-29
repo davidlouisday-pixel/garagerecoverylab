@@ -32,3 +32,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-26: tonal-cost
 - 2026-12-27: hot-tub-maintenance
 - 2026-12-28: hot-tub-pad
+- 2026-12-29: speediance-gym-monster-2-review
