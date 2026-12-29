@@ -9,6 +9,9 @@
 #         save = the one-line takeaway on the "save this" slide, source = short citation shown on the slides.
 
 covers:
+  hot-tub-chemicals:
+    hook: "A retailer's bromine chart and the CDC's barely overlap."
+    sub: "Hot tub chemicals, and whose numbers to trust"
   best-smart-home-gym:
     hook: "The cheapest smart gym to own isn't the cheapest to buy."
     sub: "Five machines ranked by 3-year cost"
