@@ -35,3 +35,4 @@ Written by .github/workflows/release.yml each day a scheduled guide goes live.
 - 2026-12-29: speediance-gym-monster-2-review
 - 2026-12-30: infrared-sauna-vs-red-light-therapy
 - 2026-12-31: cold-plunge-before-or-after-workout
+- 2027-01-01: hot-tub-temperature
