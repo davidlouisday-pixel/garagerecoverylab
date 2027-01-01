@@ -15,6 +15,7 @@ Google ranks on helpfulness, not authorship. What gets a site hurt is the patter
 - Sometimes cuts a session a few minutes short: when the room feels hotter than usual, or when his heart rate starts high after cardio and stays high. That is his own judgment, never medical advice.
 - Skips the sauna on weekends because the gym opens at 8 and the sauna isn't fully hot by the time he finishes around 9. Also skips weekdays when he runs out of time before work.
 - Has used a steam room, an infrared sauna, a hot tub and a massage chair (not owned, not tested as products). Infrared felt like heat radiating through his body, a traditional sauna feels like heat from the outside in; he heats up much faster in a hot tub; a massage chair felt great for recovery. These are impressions, not health claims.
+- In a hot tub he stays about 10 minutes at a time, usually two rounds of 10 minutes with a cooling break in between. He does not know the water temperature; it just felt right (David, 2027-01-01). Never attribute a temperature number to him.
 - Would need a home sauna if his gym didn't have one. Cost is the main thing stopping him.
 - Afterward he feels relaxed, clear-minded, looser and less stiff, a bit euphoric, and finds sleep and recovery easier. That is his experience, never a health claim.
 - Has never felt lightheaded after a session at 180°F or above (David, 2026-12-22). That is one person's experience, never evidence that saunas are safe for readers; safety advice still comes from cited sources.
